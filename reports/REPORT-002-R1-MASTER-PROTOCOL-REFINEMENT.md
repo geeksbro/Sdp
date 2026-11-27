@@ -75,4 +75,12 @@ S01–S10 riprendono condizioni e decisioni originali. S11–S16 esercitano i qu
 
 Il controllo del delta ha rilevato 6 Markdown aggiornati e 2 creati. Un controllo strutturale ha confrontato gli identificativi con la baseline, le 18 clausole cambiate con le rispettive righe di audit, i 16 scenari con le clausole citate e i 62 collegamenti interni con destinazioni e 12 ancore. I 12 domini e i 26 identificativi di clausola coincidono con quelli della prima consegna. `git diff --cached --check` ha restituito esito 0. Il confronto con il blob storico del REPORT-002 ha confermato l’identità byte per byte.
 
-L’hash della consegna e il riscontro dell’archivio sono registrati nel commit di riscontro.
+| Riscontro | Esito |
+| --- | --- |
+| Commit locale della revisione | `302fb0b6c0e5afceb32510bf7e1fd01902d48619`. Un commit successivo registra il presente riscontro. |
+| Stato Git | Ramo `main`, working tree pulita, zero remote. |
+| Archivio | `SDP-0.1.0-WP-002-R1-review.zip`, generato da Git con `core.autocrlf=false` per il singolo comando. |
+| Verifica dell’archivio | 12 Markdown identici ai blob Git, verificati confrontando il SHA-256 delle voci con i file su disco e ogni file su disco con il relativo blob. Nessuna directory `.git`. |
+| Conservazione storica | ZIP della prima consegna con SHA-256 invariato. REPORT-002 storico identico byte per byte al blob della baseline. |
+
+La revisione indipendente di WP-002-R1 e l’approvazione sono in sospeso.
