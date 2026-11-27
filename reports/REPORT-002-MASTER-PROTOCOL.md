@@ -124,4 +124,11 @@ Gli esiti indicano la prontezza documentale per la revisione di WP-002.
 
 La consegna usa il ramo locale `main`. I controlli sul delta in staging hanno riscontrato 3 nuovi documenti e 6 documenti aggiornati. `git diff --cached --check` è passato dopo la rimozione di due spaziature finali nel documento del Work Package. Il controllo strutturale ha verificato 10 file Markdown leggibili in UTF-8, 51 collegamenti interni di cui 12 con ancore, 12 domini, 26 clausole con identificativi univoci, 10 scenari e 12 righe di accettazione.
 
-L’hash della consegna e il riscontro dell’archivio sono registrati nel commit di riscontro.
+| Voce | Riscontro |
+| --- | --- |
+| Commit della consegna | `57166b7d8f30e1f9bb3b5639110b045939fb995e` |
+| Stato alla verifica | Ramo `main`, working tree pulita e 0 remote. |
+| Archivio di revisione | `SDP-0.1.0-WP-002-review.zip`. Generato dai documenti tracciati con `git -c core.autocrlf=false archive` e rigenerato dopo il commit che registra questo riscontro. |
+| Controllo dell’archivio | 10 file Markdown corrispondenti all’inventario Git, con SHA-256 uguale alle copie di lavoro e senza `.git`. La prima generazione applicava la conversione delle terminazioni di riga e il confronto byte per byte l’ha rilevata. La generazione finale usa un’impostazione limitata al comando. |
+
+Il commit della consegna identifica il testo normativo e i documenti modificati. Un commit successivo aggiunge al rapporto questo riscontro. Il suo identificativo è comunicato con la consegna.
