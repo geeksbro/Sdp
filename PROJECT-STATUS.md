@@ -4,14 +4,15 @@
 | --- | --- |
 | Versione | 0.1.0 (Foundation) |
 | WP-001 | Approvato in revisione documentale con osservazioni non bloccanti, come comunicato nel mandato di WP-002 del 27 novembre 2026. |
-| WP-002 | [Master Protocol](work-packages/WP-002-MASTER-PROTOCOL.md) consegnato per revisione documentale. Approvazione e adozione in sospeso. |
-| Mandato | Limitato al WP-002. Ogni Work Package successivo richiede autorizzazione esplicita. |
+| WP-002 | Prima consegna revisionata indipendentemente con esito **CHANGES REQUESTED** e quattro rilievi. [Rapporto storico](reports/REPORT-002-MASTER-PROTOCOL.md) |
+| WP-002-R1 | [Revisione correttiva](work-packages/WP-002-R1-MASTER-PROTOCOL-REFINEMENT.md) consegnata per nuova revisione indipendente. Approvazione e adozione in sospeso. |
+| Mandato | Limitato a WP-002-R1. Ogni Work Package successivo richiede autorizzazione esplicita. |
 
 ## Disponibile
 
 - Repository Git locale e fondazioni documentali. [Rapporto WP-001](reports/REPORT-001-REPOSITORY-INITIALIZATION.md)
-- Testo candidato del Master Protocol e verifica documentale di implementazione. [Master Protocol](MASTER-PROTOCOL.md) · [Rapporto WP-002](reports/REPORT-002-MASTER-PROTOCOL.md)
+- Testo candidato revisionato e verifica documentale. [Master Protocol](MASTER-PROTOCOL.md) · [Rapporto WP-002-R1](reports/REPORT-002-R1-MASTER-PROTOCOL-REFINEMENT.md)
 
 ## Previsto
 
-Revisione del WP-002. Seguiranno, su mandato esplicito, i protocolli del ciclo di vita e i successivi elementi di governo. Motori di esecuzione e automazioni restano da valutare.
+Revisione indipendente di WP-002-R1. Seguiranno, su mandato esplicito, i protocolli del ciclo di vita e i successivi elementi di governo. Motori di esecuzione e automazioni restano da valutare.

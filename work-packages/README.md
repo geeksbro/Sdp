@@ -1,10 +1,11 @@
 # Indice dei Work Package
 
-Un Work Package è un’unità di lavoro con mandato e criteri di accettazione propri. Assegnare gli identificativi in ordine crescente a partire da `WP-001`. Usare `WP-NNN` nell’indice e `REPORT-NNN-TITOLO.md` per il rapporto corrispondente. Conservare gli identificativi già assegnati.
+Un Work Package è un’unità di lavoro con mandato e criteri di accettazione propri. Assegnare gli identificativi in ordine crescente a partire da `WP-001`. Usare `WP-NNN` nell’indice e `REPORT-NNN-TITOLO.md` per il rapporto corrispondente. Conservare gli identificativi già assegnati. Per le revisioni correttive usare il suffisso `-R<n>` sull’identificativo originale e il suffisso corrispondente sul numero del rapporto.
 
 | ID | Titolo | Versione | Rapporto |
 | --- | --- | --- | --- |
 | WP-001 | Repository Initialization | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-001-REPOSITORY-INITIALIZATION.md) |
 | WP-002 | [Master Protocol](WP-002-MASTER-PROTOCOL.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-002-MASTER-PROTOCOL.md) |
+| WP-002-R1 | [Master Protocol Refinement](WP-002-R1-MASTER-PROTOCOL-REFINEMENT.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-002-R1-MASTER-PROTOCOL-REFINEMENT.md) |
 
 Lo [stato del progetto](../PROJECT-STATUS.md) indica il Work Package corrente e il confine dell’autorizzazione.
