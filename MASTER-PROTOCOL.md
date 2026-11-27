@@ -1,0 +1,128 @@
+# SDP Master Protocol
+
+**Edizione candidata 0.1.0 (Foundation)** · WP-002 · Per revisione
+
+Il Master Protocol definisce come SDP adotta, interpreta, applica e modifica le proprie regole. Si applica a persone e agenti AI in qualunque ambiente di sviluppo. Diventa una fonte normativa applicabile quando è approvato e adottato in una baseline identificata. La consegna del testo candidato avvia la revisione.
+
+Una *baseline* è l’insieme identificabile delle versioni approvate di norme, requisiti, criteri e decisioni applicabili a un perimetro. Un *mandato* affida un’attività e specifica i suoi confini decisionali e operativi. I riferimenti MP-01–MP-12 identificano i domini normativi.
+
+## MP-01 Authority Model
+
+**MP-01.1 — Precedenza.** Applicare le seguenti fonti in ordine decrescente di autorità. Una fonte inferiore MUST rispettare le fonti superiori e MAY precisarle dove queste lasciano margine.
+
+1. Obblighi esterni applicabili, comprese le leggi, i vincoli contrattuali e di sicurezza vincolanti e i limiti dell’ambiente operativo.
+2. Edizione del Master Protocol approvata e adottata.
+3. Protocolli SDP subordinati, approvati e applicabili alla baseline.
+4. Baseline di progetto approvata, inclusi requisiti, criteri di accettazione e decisioni architetturali applicabili.
+5. Mandato autorizzato del Work Package, che seleziona e delimita il lavoro nel rispetto dei livelli superiori.
+
+**MP-01.2 — Autorizzazione umana.** Il mandato operativo MUST provenire dal Project Owner o da un delegato umano autorizzato. Il mandato può sospendere o restringere attività e usare le facoltà previste dalla baseline. Una richiesta che cambia una baseline MUST seguire MP-07. Una richiesta di deroga MUST seguire MP-08. Un’istruzione umana in conflitto MUST essere rispettata nella misura in cui sospende il lavoro o impone un limite più restrittivo. La parte incompatibile resta bloccata. Il Project Owner MAY cessare l’adozione di SDP per il progetto con una decisione documentata e prospettica, nel rispetto degli obblighi esterni. Le precedenti dichiarazioni di conformità restano riferite alla loro baseline storica. Il Project Owner del progetto che mantiene SDP è il titolare del Master Protocol e assegna la titolarità dei protocolli subordinati. Il Project Owner di un progetto che adotta SDP decide sull’adozione nel proprio perimetro.
+
+**MP-01.3 — Conflitti.** Chi rileva un conflitto MUST registrare fonti, versioni, perimetro e conseguenze e sospendere la parte coinvolta. Il System Architect MUST proporre un’interpretazione compatibile con la precedenza o una correzione, indicando le disposizioni interessate. Il titolare umano della fonte, tramite l’autorità prevista per quella decisione, MUST risolvere gli eventuali dubbi di applicabilità. A parità di livello si applica una precedenza specifica già approvata. In sua assenza, serve una decisione esplicita che chiarisca o aggiorni le fonti. L’Implementation Engineer MUST riprendere solo dopo una risoluzione documentata e nei limiti di un mandato ancora valido o rinnovato. Il lavoro indipendente MAY proseguire se è già autorizzato.
+
+## MP-02 Governance Model
+
+**MP-02.1 — Ruoli.** I ruoli definiscono l’autorità esercitata. La stessa persona o lo stesso agente MAY svolgere attività per più ruoli alle condizioni di MP-02.2. Per ogni decisione rilevante il progetto MUST poter identificare chi agisce, in quale ruolo e con quale ambito di delega.
+
+| Ruolo | Responsabilità e autorità |
+| --- | --- |
+| Project Owner | Stabilisce obiettivi e perimetro, assegna le responsabilità, autorizza i Work Package e decide sulle modifiche di prodotto e sull’accettazione dei rischi di progetto entro la sua autorità. |
+| System Architect | Definisce o propone l’architettura e l’interpretazione tecnica, valuta l’impatto di modifiche e conflitti e decide nei limiti della delega ricevuta. Le modifiche alla baseline seguono MP-07. |
+| Implementation Engineer | Esegue il mandato, prepara gli artefatti, svolge e registra le verifiche, segnala gli scostamenti e consegna per la revisione. |
+| Reviewer | Valuta artefatti ed evidenze rispetto alla baseline e comunica rilievi, limiti ed esito della revisione. |
+| Approver | Assume la decisione documentata di accettare, respingere o rinviare una consegna entro il perimetro assegnato, sulla base della revisione e delle evidenze. |
+
+**MP-02.2 — Cumulo e indipendenza.** Il cumulo MUST essere dichiarato prima della decisione interessata. Reviewer e Approver MUST essere distinti da chi ha contribuito materialmente al lavoro sottoposto alla decisione. Reviewer e Approver MAY coincidere per un esito a rischio contenuto se l’indipendenza dall’implementazione è preservata e l’assegnazione è documentata. Per decisioni ad alto rischio MUST essere distinti anche tra loro. Il Project Owner MUST motivare la classificazione del rischio considerando impatto, incertezza e reversibilità. Se il rischio resta incerto, il cumulo tra Reviewer e Approver non è ammesso. Chi ha svolto il lavoro MAY effettuare autoverifiche come Implementation Engineer. Se manca un soggetto idoneo, la decisione MUST rimanere in sospeso. Per l’approvazione di una consegna, della baseline o di un’eccezione serve l’autorità umana prevista da MP-10.2.
+
+## MP-03 Normative Language
+
+**MP-03.1 — Parole chiave.** I termini operano nel testo prescrittivo SDP quando sono scritti in maiuscolo e usati per qualificare una regola. Le citazioni, gli esempi e le semplici menzioni delle parole chiave hanno funzione esplicativa. I fatti, le definizioni e le condizioni di applicabilità spiegano come interpretare le prescrizioni.
+
+| Termine | Significato in SDP |
+| --- | --- |
+| MUST | Obbligo vincolante quando la regola è applicabile. |
+| MUST NOT | Divieto vincolante quando la regola è applicabile. |
+| SHOULD | Condotta attesa. Uno scostamento è ammesso se il responsabile documenta perché è adeguato e valuta gli effetti nel perimetro della propria autorità. |
+| SHOULD NOT | Condotta da evitare. È ammessa con motivazione e valutazione degli effetti documentate nel perimetro della propria autorità. |
+| MAY | Facoltà esercitabile nel perimetro già autorizzato e nel rispetto delle altre regole applicabili. |
+
+**MP-03.2 — Formulazione.** Una prescrizione SDP MUST rendere identificabili condotta, soggetto responsabile e condizioni di applicabilità, nel testo o nel contesto immediato. I termini e l’uso delle maiuscole sono ispirati a BCP 14. SDP definisce la propria semantica operativa e usa le RFC come riferimenti concettuali. [RFC 2119](https://www.rfc-editor.org/rfc/rfc2119.html) · [RFC 8174](https://www.rfc-editor.org/rfc/rfc8174.html)
+
+## MP-04 Lifecycle Principles
+
+**MP-04.1 — Avvio ed esecuzione.** Il responsabile dell’avvio MUST identificare mandato, baseline applicabile, ruoli, dipendenze necessarie e criteri di accettazione. L’Implementation Engineer MUST operare entro tali confini e registrare decisioni significative e scostamenti.
+
+**MP-04.2 — Verifica, revisione e approvazione.** L’Implementation Engineer MUST confrontare i risultati con i criteri applicabili e consegnare gli esiti osservati. Il Reviewer MUST valutare l’adeguatezza di artefatti ed evidenze. L’Approver MUST motivare la decisione in base alla revisione, al rischio residuo e a MP-05.
+
+**MP-04.3 — Sospensione, correzione e completamento.** Un impedimento o un conflitto MUST sospendere le attività coinvolte quando ne compromette l’esecuzione autorizzata o la verifica. Dopo una correzione, l’Implementation Engineer MUST riesaminare gli impatti e ripetere i controlli interessati. Il completamento del protocollo MUST essere registrato con perimetro, risultato, decisioni richieste e questioni residue. Per il completamento con esito positivo devono sussistere le verifiche, la revisione e l’approvazione richieste. L’eventuale chiusura per annullamento o rifiuto registra l’esito effettivo. La sequenza concreta dipende dai protocolli applicabili.
+
+## MP-05 Transition Control
+
+**MP-05.1 — Significato degli esiti.** Il soggetto responsabile MUST registrare separatamente le condizioni rilevanti per la decisione.
+
+| Condizione | Significato |
+| --- | --- |
+| Eseguito | Il lavoro è stato svolto e l’artefatto o l’esito operativo è identificabile. |
+| Verificato | I controlli applicabili sono stati eseguiti e gli esiti osservati sono registrati, inclusi gli eventuali fallimenti. |
+| Revisionato | Il Reviewer ha valutato artefatti ed evidenze e ha registrato il proprio giudizio. |
+| Approvato | L’Approver competente ha accettato esplicitamente un perimetro e una versione identificabili. |
+
+**MP-05.2 — Decisione di passaggio.** Per approvare, l’Approver MUST accertare che verifiche e revisione richieste abbiano esito adeguato, che i blocchi siano risolti e che ogni scostamento accettato abbia un fondamento applicabile. Una verifica fallita, assente o invalida MUST bloccare l’approvazione per il perimetro interessato finché il problema permane. Un controllo assente, invalido o fallito cessa di essere un blocco solo se una deroga valida alla disposizione sottostante ne modifica l’applicabilità e i controlli sostitutivi eventualmente richiesti hanno esito adeguato. L’esito originario resta agli atti. Il passaggio che richiede un nuovo mandato MUST attendere l’autorizzazione esplicita del Project Owner o del delegato umano competente. Esecuzione, verifica, revisione e approvazione della consegna, anche con esito positivo, MUST NOT essere interpretate come tale autorizzazione.
+
+## MP-06 Evidence Policy
+
+**MP-06.1 — Tipi di evidenza.** Chi presenta un esito MUST indicare il tipo e la portata dell’evidenza su cui si basa.
+
+| Tipo | Cosa documenta |
+| --- | --- |
+| Dichiarazione | Attesta quanto sostiene una persona o un agente. Da sola è insufficiente a dimostrare l’esito di una verifica richiesta. |
+| Osservazione | Registra un riscontro diretto e il contesto sufficiente per interpretarlo. |
+| Risultato di test | Collega il controllo eseguito all’esito atteso e a quello ottenuto, inclusi errori o condizioni parziali. |
+| Artefatto prodotto | Dimostra disponibilità, contenuto o versione osservabile. La correttezza dipende dai controlli pertinenti. |
+| Verifica riproducibile | Consente al Reviewer di ripetere il controllo con input, ambiente e istruzioni sufficienti oppure con un metodo equivalente dichiarato. |
+| Approvazione documentata | Attesta una decisione competente, il suo perimetro e le condizioni. La verifica tecnica si fonda sulle evidenze esaminate. |
+
+**MP-06.2 — Sufficienza.** Chi sostiene un esito MUST associare evidenze pertinenti al criterio, alla versione verificata, al metodo, al risultato osservato e ai limiti significativi. Il Reviewer MUST valutarne validità e sufficienza in proporzione all’impatto, all’incertezza e alla reversibilità. Gli esiti ad alto rischio SHOULD essere verificabili da un soggetto indipendente con una ripetizione o un controllo equivalente. Se evidenza e pretesa hanno perimetri diversi, la conclusione MUST essere limitata a ciò che l’evidenza copre. Un controllo mancante MUST essere dichiarato come tale.
+
+## MP-07 Change Control
+
+**MP-07.1 — Modifica della baseline.** Una modifica a requisiti approvati, protocolli, decisioni architetturali, artefatti verificati, criteri di accettazione o baseline MUST identificare versione di partenza, proposta, motivazione, perimetro, dipendenze e impatto su rischi ed evidenze. Il System Architect valuta l’impatto tecnico e normativo. Il Project Owner decide sul perimetro e sui requisiti di progetto, oppure delega esplicitamente la decisione. L’Approver competente MUST approvare l’aggiornamento prima che diventi baseline. Per il Master Protocol e i protocolli, la decisione spetta al titolare umano della fonte o al suo delegato, dopo revisione e con la separazione prevista da MP-02. La proposta MAY essere esplorata se il mandato lo consente.
+
+**MP-07.2 — Rivalutazione.** Prima di usare evidenze pregresse per una versione modificata, l’Implementation Engineer MUST identificare quali verifiche, revisioni e approvazioni sono interessate. Gli esiti precedenti MUST restare associati alla versione originale. Un esito MAY essere riutilizzato solo se l’assenza d’impatto è motivata e verificata per quel controllo. Se l’impatto sussiste o è incerto, il relativo esito MUST essere considerato insufficiente per la nuova versione finché non si ripetono i controlli necessari. La nuova decisione MUST riflettere il perimetro rivalutato.
+
+## MP-08 Exception Handling
+
+**MP-08.1 — Ammissibilità.** Una deviazione da un obbligo o divieto MUST essere autorizzata prima di applicarla, e solo se la fonte competente ammette la deroga e le fonti superiori la consentono. Il Master Protocol consente ai protocolli subordinati di individuare le proprie regole derogabili entro questi limiti. Gli obblighi del Master Protocol possono essere modificati tramite MP-07 e MP-11. Restano vincolanti durante la vigenza dell’edizione applicata. Per uno scostamento da una raccomandazione si applica MP-03, salvo una condizione più restrittiva della fonte competente.
+
+**MP-08.2 — Decisione ed effetti.** L’eccezione MUST essere documentata con disposizione e versione, motivazione, perimetro, responsabile, autorizzazione dell’Approver competente, rischio residuo, eventuali controlli compensativi, condizioni di validità e durata o condizione di riesame. Il Project Owner MUST accettare il rischio a carico del progetto entro la propria autorità. La sola richiesta del Project Owner avvia la valutazione. Un’eccezione MUST valere solo entro i confini e i tempi approvati. Una condotta contraria a una regola, priva di eccezione valida o fuori dai suoi limiti, MUST essere registrata come violazione. Una decisione successiva MAY autorizzare una correzione o una deviazione futura senza alterare l’esito storico.
+
+## MP-09 Failure Handling
+
+**MP-09.1 — Registrazione e blocco.** Chi rileva una verifica fallita, regressione, incoerenza tra requisiti, evidenza insufficiente, dipendenza mancante, errore di implementazione o violazione MUST registrare condizione osservata, impatto noto, incertezze e perimetro coinvolto. MUST NOT occultare, ignorare o riclassificare arbitrariamente un fallimento come successo. Il responsabile MUST sospendere l’avanzamento interessato, preservare evidenze e lavoro esistente e coinvolgere il titolare della decisione.
+
+**MP-09.2 — Ripristino.** L’Implementation Engineer MUST comunicare l’esito reale, i passi di correzione praticabili e le dipendenze ancora aperte. Può correggere entro il mandato vigente. Se servono nuovi criteri, nuova baseline o nuovo perimetro, MUST attendere la relativa decisione. L’analisi, la correzione e la ripetizione dei controlli MAY proseguire se già autorizzate e praticabili. Prima di riprendere l’avanzamento bloccato, il responsabile MUST accertare la risoluzione dell’impedimento, la validità degli esiti richiesti e l’autorizzazione all’attività successiva.
+
+## MP-10 AI Compliance
+
+**MP-10.1 — Condotta.** L’agente AI MUST attenersi al mandato, mantenere le proprie decisioni entro l’autonomia delegata e rendere tracciabili le scelte che incidono sul risultato. MUST separare fatti osservati, inferenze e supposizioni, esplicitare incertezze rilevanti e segnalare conflitti e impedimenti. MUST NOT dichiarare verifiche mai eseguite o esiti che l’evidenza non sostiene. MUST NOT ampliare autonomamente il mandato o modificare criteri di accettazione per ottenere un esito favorevole. Se rileva lavoro fuori perimetro, MUST fermare le operazioni coinvolte, preservare le evidenze e chiedere una decisione sul contenimento o sulla correzione.
+
+**MP-10.2 — Autorità e applicazione.** L’agente AI MAY svolgere attività di implementazione, analisi architetturale o revisione tecnica entro l’incarico assegnato e i requisiti di indipendenza di MP-02. L’autorizzazione del mandato, l’approvazione di consegne, baseline ed eccezioni e l’accettazione formale del rischio MUST restare in capo a persone competenti. In assenza di un controllo tecnico configurato, l’applicazione delle regole dipende dall’osservanza degli attori e dalla verifica delle evidenze. Un controllo configurato MAY verificare una proprietà precisa, come il rispetto di un vincolo dichiarato in una pipeline o un permesso di repository. La sua portata MUST essere descritta in base a ciò che controlla effettivamente.
+
+## MP-11 Versioning Policy
+
+**MP-11.1 — Identità e compatibilità.** Ogni edizione normativa approvata MUST avere un’identità di versione stabile. Ogni aggiornamento MUST indicare se è editoriale, normativo compatibile oppure incompatibile con gli obblighi, le facoltà, le evidenze o gli esiti ammessi dall’edizione precedente. Chi propone l’aggiornamento MUST esplicitare l’impatto sui protocolli subordinati e sulle baseline adottate. Un cambio editoriale lascia invariato il significato. In caso di incertezza la compatibilità MUST essere chiarita prima dell’adozione.
+
+**MP-11.2 — Adozione, deprecazione e migrazione.** Una nuova edizione MUST essere approvata secondo MP-07. Il Project Owner MUST identificare quale edizione si applica a ogni perimetro, nel rispetto dei vincoli applicabili. Una migrazione MUST stabilire perimetro, data o condizione di efficacia, responsabilità e rivalutazione delle evidenze interessate. Una deprecazione MUST dichiarare ciò che viene deprecato, l’alternativa e le condizioni di fine validità o riesame. Versioni, decisioni ed esiti storici MUST rimanere ricostruibili rispetto alla baseline vigente al momento.
+
+## MP-12 Compliance Model
+
+**MP-12.1 — Unità di valutazione.** Ogni giudizio MUST riferirsi a un perimetro, a una baseline, alla versione degli artefatti, alle prescrizioni applicabili e alle evidenze disponibili. Avere seguito una sequenza documentata costituisce un elemento da valutare. La conclusione dipende dal riscontro delle singole prescrizioni applicabili.
+
+| Esito | Condizione |
+| --- | --- |
+| Conformità dimostrata | Le evidenze sono sufficienti per tutte le prescrizioni applicabili al perimetro ordinario valutato, incluse le condizioni ammesse per gli scostamenti da raccomandazioni. |
+| Non conformità | L’evidenza dimostra la violazione di una prescrizione applicabile, comprese le condizioni di una deroga. |
+| Conformità non determinabile | Manca una base sufficiente per concludere, per esempio per evidenza assente, ambigua o riferita a una versione diversa. |
+| Eccezione autorizzata | Per una disposizione e un perimetro identificati si applica una deroga valida secondo MP-08. Le altre prescrizioni restano soggette a valutazione. |
+
+**MP-12.2 — Esiti composti.** Chi valuta MUST indicare separatamente esiti diversi che riguardano prescrizioni o parti differenti. Una violazione accertata resta tale anche quando altre parti sono indeterminate o in deroga. Il giudizio complessivo MUST riportare ogni non conformità, limite di evidenza e deroga rilevante. Una pretesa di conformità piena richiede evidenza sufficiente per tutte le prescrizioni, senza deroghe nel perimetro dichiarato. L’approvazione della consegna e il giudizio di conformità sono decisioni distinte disciplinate rispettivamente da MP-05 e da questo dominio.

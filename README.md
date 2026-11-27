@@ -4,10 +4,11 @@ Software Development Protocol (SDP) è un progetto per definire uno standard ope
 
 SDP mira a ridurre errori metodologici, regressioni, implementazioni incoerenti, decisioni non documentate e passaggi prematuri tra le fasi di sviluppo.
 
-La versione **0.1.0 (Foundation)** consiste nella struttura documentale e nei registri del progetto. La definizione del Master Protocol e dei protocolli del ciclo di vita è prevista nelle fasi successive. Eventuali strumenti di esecuzione saranno valutati quando la direzione del progetto sarà definita.
+La versione **0.1.0 (Foundation)** comprende le fondazioni documentali e il testo candidato del Master Protocol. La sua approvazione e adozione sono in sospeso. I protocolli del ciclo di vita saranno oggetto di mandati successivi.
 
 ## Riferimenti
 
+- [Master Protocol — testo candidato](MASTER-PROTOCOL.md)
 - [Stato del progetto](PROJECT-STATUS.md)
 - [Istruzioni operative per gli agenti AI](AGENTS.md)
 - [Registro delle decisioni](DECISIONS.md)

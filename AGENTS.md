@@ -4,8 +4,8 @@ Gli agenti operano come Implementation Engineer. La direzione architetturale e m
 
 ## Prima di intervenire
 
-1. Leggere [lo stato del progetto](PROJECT-STATUS.md) e [l’indice dei Work Package](work-packages/README.md). Individuare il mandato esplicito applicabile e consultare le decisioni pertinenti nel [registro](DECISIONS.md).
-2. Verificare la directory e lo stato Git. Preservare il lavoro esistente e operare entro i confini del mandato.
+1. Leggere [lo stato del progetto](PROJECT-STATUS.md) e [l’indice dei Work Package](work-packages/README.md). Individuare il mandato esplicito applicabile e consultare le decisioni pertinenti nel [registro](DECISIONS.md). Consultare il [Master Protocol](MASTER-PROTOCOL.md) e applicare l’edizione adottata quando indicata nella baseline di progetto.
+2. Verificare la radice Git effettiva e lo stato della working tree. Eseguire le operazioni Git esplicitando la directory di SDP. Preservare il lavoro esistente e operare entro i confini del mandato.
 3. Chiedere chiarimenti se il mandato lascia irrisolto un conflitto di scope che impedisce di procedere. L’apertura di un nuovo Work Package richiede autorizzazione esplicita.
 
 ## Durante l’implementazione
