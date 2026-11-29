@@ -4,15 +4,17 @@
 | --- | --- |
 | Versione | 0.1.0 (Foundation) |
 | WP-001 | Approvato in revisione documentale con osservazioni non bloccanti, come comunicato nel mandato di WP-002 del 27 novembre 2026. |
-| WP-002 | Prima consegna revisionata indipendentemente con esito **CHANGES REQUESTED** e quattro rilievi. [Rapporto storico](reports/REPORT-002-MASTER-PROTOCOL.md) |
-| WP-002-R1 | **READY FOR REVIEW**. [Revisione correttiva](work-packages/WP-002-R1-MASTER-PROTOCOL-REFINEMENT.md) pronta per la revisione indipendente. Approvazione e adozione in sospeso. |
-| Mandato | Limitato a WP-002-R1. Ogni Work Package successivo richiede autorizzazione esplicita. |
+| WP-002 | Approvato tramite WP-002-R1. La prima consegna aveva ricevuto **CHANGES REQUESTED**. [Rapporto storico](reports/REPORT-002-MASTER-PROTOCOL.md) |
+| WP-002-R1 | **APPROVATO** dal Project Owner dopo revisione indipendente, come comunicato nel mandato WP-003. [Rapporto della revisione correttiva](reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md) |
+| Baseline | Master Protocol **0.1.0, testo WP-002-R1**, adottato per SDP Foundation 0.1.0 secondo DEC-019. [Registro delle decisioni](DECISIONS.md) |
+| WP-003 | **AUTORIZZATO**. [Mandato](work-packages/WP-003-PROTOCOL-STANDARD.md) |
+| Confine del mandato | WP-003. WP-004 e i successivi richiedono autorizzazioni separate. |
 
 ## Disponibile
 
 - Repository Git locale e fondazioni documentali. [Rapporto WP-001](reports/REPORT-001-REPOSITORY-INITIALIZATION.md)
-- Testo candidato e verifica documentale. [Master Protocol](MASTER-PROTOCOL.md) · [Rapporto WP-002-R1](reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md)
+- Testo normativo adottato. Il file conserva l’intestazione storica della consegna R1. DEC-019 registra l’adozione della versione identificata dal commit e dal blob. [Master Protocol](MASTER-PROTOCOL.md) · [Registro delle decisioni](DECISIONS.md)
 
 ## Previsto
 
-Revisione indipendente di WP-002-R1. Seguiranno, su mandato esplicito, i protocolli del ciclo di vita e i successivi elementi di governo. Motori di esecuzione e automazioni restano da valutare.
+Consegna e revisione dello standard e del template di protocollo. I successivi elementi di governo dipendono dai rispettivi mandati.

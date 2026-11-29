@@ -7,5 +7,6 @@ Un Work Package è un’unità di lavoro con mandato e criteri di accettazione p
 | WP-001 | Repository Initialization | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-001-REPOSITORY-INITIALIZATION.md) |
 | WP-002 | [Master Protocol](WP-002-MASTER-PROTOCOL.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-002-MASTER-PROTOCOL.md) |
 | WP-002-R1 | [Master Protocol Revision](WP-002-R1-MASTER-PROTOCOL-REFINEMENT.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md) |
+| WP-003 | [Protocol Standard & Template](WP-003-PROTOCOL-STANDARD.md) | 0.1.0 (Foundation) | In preparazione |
 
 Lo [stato del progetto](../PROJECT-STATUS.md) indica il Work Package corrente e il confine dell’autorizzazione.

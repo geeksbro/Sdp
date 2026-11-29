@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### Adozione del Master Protocol · 2026-11-29
+
+- Registrate l’approvazione di WP-002-R1, l’adozione del testo 0.1.0 nella baseline Foundation e l’autorizzazione di WP-003. [Decisione e mandato](work-packages/WP-003-PROTOCOL-STANDARD.md#mandato-del-project-owner)
+
 ### WP-002-R1 — Master Protocol Revision · 2026-11-29
 
 - Precisate la prova di indipendenza, le responsabilità nella rimozione dei blocchi e le condizioni per modificare le assegnazioni e i vincoli di mandato.
