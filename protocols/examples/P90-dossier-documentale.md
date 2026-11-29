@@ -7,14 +7,14 @@
 | ID | P90 |
 | Titolo | Preparazione di un dossier documentale |
 | Versione | 0.1.0 |
-| Revisione della proposta | P90-ILL-1 |
+| Revisione della proposta | P90-ILL-2 |
 | Stato redazionale | Per revisione |
 | Titolare e assegnazione | Project Owner del caso illustrativo, assegnato in M-ILL |
-| Standard applicato | Protocol Standard 0.1.0, proposta WP-003 |
+| Standard applicato | Protocol Standard 0.1.0, candidato WP-003-R1 |
 | Fonti normative applicabili | Master Protocol 0.1.0, testo WP-002-R1, identificato in DEC-019 |
 | Decisione e attivazione | Non applicabile — la proposta illustrativa è priva di decisione e attivazione |
 
-**Contesto illustrativo M-ILL.** Le assegnazioni e l’esecuzione sottostante sono dati fittizi di lettura. Il Project Owner del caso assegna P90 e la sua titolarità, nomina chi cura avvio e avanzamento e assegna redazione, verifica e revisione nei perimetri della sezione 05. Il file rappresenta il candidato da collocare in `protocols/P90-dossier-documentale.md` in quel caso. L’assegnazione illustrativa lascia disponibile P90 per eventuali assegnazioni reali. [Protocol Standard](../PROTOCOL-STANDARD.md) · [Master Protocol](../../MASTER-PROTOCOL.md) · [Registro delle decisioni](../../DECISIONS.md)
+**Contesto illustrativo M-ILL.** Le assegnazioni e l’esecuzione sono fittizie. L’esempio ha funzione didattica. Il Project Owner del caso assegna P90 e la sua titolarità, nomina chi cura avvio e avanzamento e assegna redazione, verifica, revisione e decisione sul documento nei perimetri della sezione 05. Il file rappresenta il candidato da collocare in `protocols/P90-dossier-documentale.md` in quel caso. L’assegnazione illustrativa lascia disponibile P90 per eventuali assegnazioni reali. [Protocol Standard](../PROTOCOL-STANDARD.md) · [Master Protocol](../../MASTER-PROTOCOL.md) · [Registro delle decisioni](../../DECISIONS.md)
 
 ## 02 Obiettivo e applicabilità
 
@@ -25,9 +25,13 @@
 
 ## 03 Prerequisiti, dipendenze e ingresso
 
+**Prerequisiti e dipendenze**
+
 | Prerequisito o dipendenza | Fonte o fornitore | Versione o condizione di disponibilità | Ramo | Ruolo che verifica |
 | --- | --- | --- | --- | --- |
 | Registro documenti accessibile | Referente documentale indicato in M-ILL | Istantanea R1 in sola lettura con un titolo e una versione per ID | Tutte le esecuzioni | Responsabile dell’avvio |
+
+**Condizioni di ingresso**
 
 | Condizione | Riscontro di ingresso | Ruolo che verifica |
 | --- | --- | --- |
@@ -40,6 +44,8 @@
 | --- | --- | --- | --- | --- | --- |
 | IN-01 Richiesta | O | Gruppo di lavoro tramite M-ILL | ID e revisione della richiesta, lista di ID documentali | Responsabile dell’avvio verifica lista popolata con ID distinti tutti risolti in IN-02 | IN-01 valido e risolvibile in IN-02 |
 | IN-02 Registro | O | Referente documentale di M-ILL | Istantanea R1 con righe ID, titolo, versione | Responsabile dell’avvio verifica presenza dell’istantanea e per ciascun ID richiesto una sola riga con titolo e versione valorizzati | IN-01 valido e risolvibile in IN-02 |
+
+**Input condizionali** Non applicabile — la richiesta e il registro bastano per l’unico percorso locale.
 
 ## 05 Ruoli e responsabilità
 
@@ -75,12 +81,16 @@ Dopo la creazione di OUT-01, l’Implementation Engineer MUST eseguire CA-01 e r
 | --- | --- | --- | --- | --- | --- |
 | OUT-01 Dossier | O | Implementation Engineer | Riferimenti a IN-01 e IN-02 e tabella ID, titolo, versione | ID di esecuzione e revisione immutabile del dossier | Gruppo di lavoro tramite il registro dell’esecuzione |
 
+**Output condizionali** Non applicabile — l’unico output locale è il dossier.
+
 ## 08 Uscita e accettazione
 
 | Conclusione | Condizioni, output e criteri applicabili | Decisioni richieste | Chi accerta e registra |
 | --- | --- | --- | --- |
-| Positiva | OUT-01 identificato, CA-01 soddisfatto con EV-01 e blocchi risolti secondo MP-09 | Nessuna decisione aggiuntiva prevista per l’esecuzione nel mandato illustrativo | Responsabile dell’avanzamento |
-| Alternativa | Non applicabile — il protocollo non prescrive percorsi locali per rifiuto o annullamento. Si applica MP-04.3 | — | Responsabile dell’avanzamento secondo MP-04.3 |
+| Positiva | OUT-01 identificato, CA-01 soddisfatto con EV-01 e blocchi risolti secondo MP-09 | — | Responsabile dell’avanzamento |
+| Alternativa | Non applicabile — il caso ha una sola conclusione locale. Per rifiuto o annullamento si applica MP-04.3 | — | — |
+
+**Decisioni aggiuntive** Non applicabile — M-ILL affida la sola registrazione dell’uscita al responsabile dell’avanzamento.
 
 | ID | Applicabilità | Oggetto e versione | Metodo o confronto | Esito atteso osservabile | Ruolo che verifica | Evidenze |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -88,9 +98,11 @@ Dopo la creazione di OUT-01, l’Implementation Engineer MUST eseguire CA-01 e r
 
 ## 09 Evidenze e tracciabilità
 
-| ID e tipo MP-06.1 | Criterio, controllo e condizione | Contenuto minimo | Ruolo produttore | Reperimento |
-| --- | --- | --- | --- | --- |
-| EV-01 Risultato di test | CA-01, confronto documentale per OUT-01 | Riferimenti a dossier e input, confronto riga per riga, esito atteso e osservato, limiti significativi | Implementation Engineer | Scheda CA-01 nel registro dell’esecuzione identificato in M-ILL |
+| ID e tipo MP-06.1 | Categoria e condizione | Criterio o controllo | Contenuto minimo | Ruolo produttore | Reperimento |
+| --- | --- | --- | --- | --- | --- |
+| EV-01 Risultato di test | O | CA-01, confronto documentale per OUT-01 | Riferimenti a dossier e input, confronto riga per riga, esito atteso e osservato, limiti significativi | Implementation Engineer | Scheda CA-01 nel registro dell’esecuzione identificato in M-ILL |
+
+**Evidenze condizionali** Non applicabile — EV-01 copre la verifica dell’unico percorso locale.
 
 | Clausola locale | Criterio o verifica | Evidenza richiesta |
 | --- | --- | --- |
@@ -113,18 +125,19 @@ Per il controllo CA-01, il riscontro EV-01 `E-01/CA-01/r1` registra l’ordine o
 ## 10 Impedimenti ed eccezioni
 
 - **Impedimenti** Il responsabile dell’avanzamento riceve le segnalazioni e registra blocco e ripresa nel registro dell’esecuzione. Il registro associa l’ID di esecuzione, le versioni degli input e del dossier e il relativo EV-01 se disponibile. Si applicano MP-09 e, per conflitti di fonte, MP-01.3.
+- **Impedimenti specifici** Non applicabile — il caso rinvia alla gestione generale di MP-09 per i blocchi.
 - **Derogabilità** Il protocollo dichiara tutte le proprie prescrizioni locali prive di derogabilità.
 - **Deroga locale** Non applicabile — il caso non ammette deroghe alle prescrizioni locali.
 
 ## 11 Revisione e approvazione
 
-- **Perimetro e titolare** Documento P90 0.1.0, proposta P90-ILL-1, con titolare indicato in M-ILL. Il giudizio riguarda il documento.
+- **Perimetro e titolare** Documento P90 0.1.0, proposta P90-ILL-2, con titolare indicato in M-ILL. Il giudizio riguarda il documento.
 - **Controlli e decisioni sul documento** L’Implementation Engineer compila la checklist, il Reviewer valuta il candidato e i riscontri e l’Approver umano decide secondo MP-02, MP-04, MP-05 e MP-10.2. I dettagli di assegnazione sono in M-ILL.
 - **Mantenimento e registrazione** Il titolare cura il mantenimento. La scheda del documento in M-ILL identifica i verbali. Se intervengono, approvazione e adozione si registrano nella baseline illustrativa.
 - **Riscontro** Non applicabile — la proposta illustrativa è in revisione.
 
 ## 12 Storico delle modifiche
 
-| Versione e data | Classificazione | Sintesi e clausole | Decisioni, impatti e migrazione |
+| Versione e data | Classificazione | Sintesi e clausole | Atti, edizione precedente e impatti |
 | --- | --- | --- | --- |
-| 0.1.0 · 2026-11-29 | Prima edizione | Definizione del dossier e della sua verifica, P90.1 e P90.2 | Non applicabile — prima proposta, senza precedente edizione o decisioni |
+| 0.1.0 · 2026-11-29 | Prima edizione | Definizione del dossier e della verifica, P90.1 e P90.2. La revisione P90-ILL-2 esplicita i campi condizionali | Non applicabile — proposta della prima edizione, senza precedenti edizioni, atti di revisione o decisioni |

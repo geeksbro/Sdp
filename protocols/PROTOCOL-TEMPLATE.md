@@ -12,7 +12,7 @@
 | Titolare e assegnazione | {{Ruolo o autorità e relativo riferimento}} |
 | Standard applicato | {{Riferimento ed edizione dello standard}} |
 | Fonti normative applicabili | {{Master Protocol e altre fonti applicabili, con edizione o baseline risolutiva}} |
-| Decisione e attivazione [C] | {{Riferimenti e data o condizione di efficacia quando disponibili}} |
+| Decisione e attivazione [C] | {{Riferimento alla decisione e data o condizione di efficacia. Motiva le parti inattive secondo PS-02}} |
 
 ## 02 Obiettivo e applicabilità
 
@@ -41,6 +41,8 @@
 | --- | --- | --- | --- | --- | --- |
 | {{IN-01 Nome}} | {{O, C con condizione, o F}} | {{Fonte}} | {{Contenuto}} | {{Regola e ruolo}} | {{Controllo per O o C attivo}} |
 
+**Input condizionali** {{Solo se la tabella non contiene voci C, scrivi Non applicabile — motivo. Altrimenti elimina questa riga di compilazione}}
+
 ## 05 Ruoli e responsabilità
 
 | Ruolo | Compiti, controlli o decisioni | Riferimento di assegnazione |
@@ -65,12 +67,16 @@
 | --- | --- | --- | --- | --- | --- |
 | {{OUT-01 Nome}} | {{O, C con condizione, o F}} | {{Ruolo}} | {{Contenuto}} | {{Riferimento a versione o identificativo dell’esito}} | {{Destinazione}} |
 
+**Output condizionali** {{Solo se la tabella non contiene voci C, scrivi Non applicabile — motivo. Altrimenti elimina questa riga di compilazione}}
+
 ## 08 Uscita e accettazione
 
 | Conclusione | Condizioni, output e criteri applicabili | Decisioni richieste | Chi accerta e registra |
 | --- | --- | --- | --- |
-| Positiva | {{OUT, CA, esito, blocchi e limiti locali}} | {{Decisioni e relativo riferimento}} | {{Ruolo}} |
-| Alternativa [C] | {{Condizione, OUT e CA del ramo}} | {{Decisioni o condizione di chiusura}} | {{Ruolo}} |
+| Positiva | {{OUT, CA, esito, blocchi e limiti locali}} | {{Decisioni del ramo, se attive}} | {{Ruolo}} |
+| Alternativa [C] | {{Condizione, OUT e CA del ramo o Non applicabile — motivo}} | {{Decisioni del ramo, se attive}} | {{Ruolo del ramo, se attivo}} |
+
+**Decisioni aggiuntive [C]** {{Riferimenti alle decisioni per l’esecuzione e ai rami interessati, oppure Non applicabile — motivo}}
 
 | ID | Applicabilità | Oggetto e versione | Metodo o confronto | Esito atteso osservabile | Ruolo che verifica | Evidenze |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -78,9 +84,11 @@
 
 ## 09 Evidenze e tracciabilità
 
-| ID e tipo MP-06.1 | Criterio, controllo e condizione | Contenuto minimo | Ruolo produttore | Reperimento |
-| --- | --- | --- | --- | --- |
-| {{EV-01 Tipo}} | {{CA-01 e condizione}} | {{Dati e risultato da registrare}} | {{Ruolo}} | {{Archivio o riferimento}} |
+| ID e tipo MP-06.1 | Categoria e condizione | Criterio o controllo | Contenuto minimo | Ruolo produttore | Reperimento |
+| --- | --- | --- | --- | --- | --- |
+| {{EV-01 Tipo}} | {{O oppure C con condizione}} | {{CA-01 o altro controllo}} | {{Dati e risultato da registrare}} | {{Ruolo}} | {{Archivio o riferimento}} |
+
+**Evidenze condizionali** {{Solo se la tabella non contiene voci C, scrivi Non applicabile — motivo. Altrimenti elimina questa riga di compilazione}}
 
 | Clausola locale | Criterio o verifica | Evidenza richiesta |
 | --- | --- | --- |
@@ -91,6 +99,7 @@
 ## 10 Impedimenti ed eccezioni
 
 - **Impedimenti** {{Destinatario della segnalazione, responsabile dell’avanzamento, registro per blocco e ripresa e riscontri locali da associare. Richiamare MP-09 e MP-01.3 per i conflitti}}
+- **Impedimenti specifici [C]** {{Fatto osservabile, perimetro, responsabile e condizione di ripresa con riscontri, oppure Non applicabile — motivo}}
 - **Derogabilità** {{Dichiarazione esplicita sulle prescrizioni locali derogabili}}
 - **Deroga locale [C]** {{Se ammessa, clausola, base di ammissibilità, perimetro, condizioni, eventuali controlli compensativi e richiamo alle decisioni previste da MP-08, MP-09.2 e MP-10.2}}
 
@@ -103,6 +112,6 @@
 
 ## 12 Storico delle modifiche
 
-| Versione e data | Classificazione | Sintesi e clausole | Decisioni, impatti e migrazione [C] |
+| Versione e data | Classificazione | Sintesi e clausole | Atti, edizione precedente e impatti [C] |
 | --- | --- | --- | --- |
 | {{Edizione e data}} | {{Prima edizione, editoriale, normativa compatibile o incompatibile}} | {{Sintesi e ID coinvolti}} | {{Riscontri disponibili, edizione sostituita, impatti, ID ritirati, adozione, migrazione e deprecazione secondo applicabilità}} |

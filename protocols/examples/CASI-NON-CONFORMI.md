@@ -1,6 +1,6 @@
 # Casi di non conformità e controlli di confine
 
-Ogni caso parte da una copia nuova del [protocollo illustrativo P90](P90-dossier-documentale.md). Applica solo il delta della riga e usa la [checklist](../COMPILAZIONE-E-VALIDAZIONE.md#checklist-di-validazione-strutturale), partendo dal controllo indicato. I casi di documento riguardano la struttura e il contenuto della proposta. N07 e N09b esercitano anche i riscontri di un’esecuzione illustrativa. Gli esiti attesi appartengono agli esercizi documentali.
+Salvo indicazione diversa, ogni caso parte da una copia di [P90, revisione P90-ILL-2](P90-dossier-documentale.md). Per i casi indicati usa [P91, revisione P91-ILL-1](P91-verifica-pacchetto.md). Applica il delta e usa la [checklist](../COMPILAZIONE-E-VALIDAZIONE.md#checklist-di-validazione-strutturale), partendo dal controllo indicato. Ogni sottovariante parte da una copia pulita. Questi sono esiti attesi degli esercizi documentali. Gli esiti osservati sono nel [registro di riesecuzione](../../reports/evidence/WP-003-R1-CASI-VALIDAZIONE.md).
 
 ## Nove difetti richiesti
 
@@ -27,3 +27,16 @@ Ogni caso parte da una copia nuova del [protocollo illustrativo P90](P90-dossier
 | N13 · Percorso senza conclusione | In 06 aggiungi un ramo `Registro R1 incompleto dopo l’ingresso. Il responsabile dell’avvio verifica l’anomalia e passa a Fase sospesa.` Lascia assente una clausola o un rinvio che definisca dove prosegue quel ramo. | **V09 / PS-05.** Il ramo ha una condizione e un ruolo, ma la destinazione nominata non permette di ricostruire prosecuzione o termine. |
 | C01 · Campo facoltativo omesso | Leggi P90 base, che è privo di sommario e note editoriali. | **V01 / PS-02.** La proposta resta completa. I campi F omessi non costituiscono un rilievo. |
 | C02 · Esito negativo da dati osservabili | Nel solo dossier E-01 sostituisci la versione di D-01 con `1.1.0`. Ricalcola il confronto anziché riusare il risultato già scritto. | **V12, V13 / PS-06, PS-07.** Una differenza di versione su due righe. CA-01 fallisce. Il riscontro e il motivo rimangono associati alla versione valutata e l’uscita positiva è bloccata. |
+
+## Condizionali dopo WP-003-R1
+
+| Caso | Delta da applicare | Controllo e riscontro atteso |
+| --- | --- | --- |
+| C03 · Condizionale attivo e compilato | Leggi P91 E-12. Segui IN-03, OUT-03 ed EV-03 dalle tabelle al profilo e al riscontro. In E-11 segui EV-04 dal fatto G1 alla ripresa. | **V01, V07, V10, V13, V14.** Le voci C si attivano nei casi previsti. Il fatto registrato rende ricostruibili anche i C inattivi in ciascuna esecuzione. |
+| C04 · Condizionale inattivo e motivato | Leggi P90 senza modifiche. Individua le note di famiglia nelle sezioni 04, 07 e 09 e i due campi C in 10. | **V01, V14.** Tre famiglie vuote con una sola nota motivata ciascuna. Impedimenti specifici e deroghe locali hanno motivazioni distinte. |
+| C05 · Condizionale applicabile ma mancante | In P91 elimina, in tre sottovarianti indipendenti, la riga IN-03, OUT-03 o EV-03. Conserva il ramo RESTITUISCI. | **V01 e V07, V10 o V13.** Il ramo rende la voce applicabile. L’assenza viola il contratto della sezione anche se altre voci C rimangono presenti. |
+| C06 · Condizione indeterminabile | In P91 sostituisci, separatamente per IN-03, OUT-03 o EV-03, la cella della categoria e condizione con `C — quando utile`. | **V01 e V07, V10 o V13.** La presenza della riga e della lettera C è insufficiente. «Quando utile» è priva di un fatto determinabile o di un riferimento risolvibile. |
+| C07 · Famiglia vuota senza dichiarazione | In P90 elimina, separatamente, la nota Input condizionali, Output condizionali o Evidenze condizionali. | **V01 / PS-02.** Una tabella con sole voci O è insufficiente per concludere che la famiglia C sia vuota. |
+| C08 · Riscontro mancante nel ramo attivo | In P91 E-12 elimina la riga del riscontro EV-03, lasciando definizione, profilo e record d’ingresso. | **V13, V11 / PS-07, MP-05.2.** Il profilo rende EV-03 applicabile. L’assenza del riscontro blocca la conclusione alternativa e non equivale a inattività. |
+| C09 · Impedimento specifico taciuto | In P91 elimina il campo Impedimenti specifici in 10, lasciando P91.3–P91.6 e il caso G1. | **V01, V14 / PS-02, PS-08.** Il testo operativo rende la condizione specifica determinabile. Il campo deve almeno rimandare alla procedura e al riscontro. |
+| C10 · Attivazione ancora inattiva | In P90 01 sostituisci soltanto il valore Decisione e attivazione con `Decisione fittizia DEC-ILL-90`. Considera disponibile la decisione nel contesto del caso e l’attivazione ancora priva di atto. Valuta solo quel campo. Ripeti aggiungendo `Attivazione Non applicabile — l’adozione è in attesa`. | **V01, V02 / PS-02, PS-03.** Il campo parzialmente compilato senza motivazione è incompleto. Il dato e la motivazione rendono conto di entrambe le parti nel secondo passaggio. |

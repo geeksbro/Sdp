@@ -4,6 +4,11 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### WP-003-R1 — Protocol Standard Refinement & Compliance Validation · 2026-11-30
+
+- Allineati i campi obbligatori, condizionali e facoltativi di standard, template, guida, checklist ed esempi.
+- Consegnati la matrice dei campi, i riscontri individuali V01–V16, la riesecuzione dei casi negativi e l’esempio illustrativo a due rami P91. [Rapporto WP-003-R1](reports/REPORT-003-R1-PROTOCOL-STANDARD-REFINEMENT.md)
+
 ### WP-003 — Protocol Standard & Template · 2026-11-29
 
 - Consegnati per revisione lo standard strutturale, il template Markdown, la guida con checklist e gli esercizi documentali. [Rapporto WP-003](reports/REPORT-003-PROTOCOL-STANDARD.md)

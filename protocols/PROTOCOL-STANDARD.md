@@ -1,6 +1,6 @@
 # SDP Protocol Standard
 
-**Edizione proposta 0.1.0** · WP-003 · Per revisione
+**Edizione proposta 0.1.0** · Revisione WP-003-R1 · Per revisione
 
 Questo standard disciplina la redazione, la revisione e la manutenzione dei protocolli operativi subordinati di SDP, dopo approvazione e adozione. La fonte superiore è il Master Protocol identificato nella baseline applicabile. Le clausole PS regolano la struttura del documento e i riferimenti necessari per applicarlo. [Master Protocol](../MASTER-PROTOCOL.md) · [Baseline Foundation](../PROJECT-STATUS.md)
 
@@ -12,26 +12,30 @@ L’autore MUST identificare il Master Protocol applicabile e usare le parole ch
 
 L’autore MUST usare un titolo di livello 1 nella forma `Pnn — Titolo operativo` e includere, in ordine, i dodici titoli di livello 2 della seguente tabella. I titoli e le classificazioni sono la struttura canonica. Il [template](PROTOCOL-TEMPLATE.md) ne fornisce la copia da compilare.
 
-- **O** indica un blocco obbligatorio per ogni protocollo.
-- **C** indica un blocco condizionale. La tabella indica il fatto che lo rende applicabile. Se la condizione è falsa, l’autore MUST dichiarare `Non applicabile` con motivo nel relativo blocco o sottocampo.
-- **F** indica un campo facoltativo. L’autore MAY ometterlo.
+- **O** indica un campo obbligatorio per ogni protocollo. L’autore MUST compilarlo con informazioni verificabili. Nelle famiglie ripetibili delle sezioni 04, 07 e 09 l’autore MUST dichiarare almeno una voce O, comune alle applicazioni previste.
+- **C** indica un campo o una famiglia condizionale. L’autore MUST verificare la condizione applicabile indicata nella tabella e nelle clausole di dettaglio.
+- **F** indica un campo facoltativo. L’autore MAY ometterlo senza motivazione.
 
 | Titolo canonico | O | C | F |
 | --- | --- | --- | --- |
-| 01 Metadati | Identità, stato redazionale, titolarità, fonti applicabili | Identità della revisione per le proposte. Decisione e attivazione quando ricevute | Sommario |
+| 01 Metadati | Identità, stato redazionale, titolarità e assegnazione, standard e fonti applicabili | Revisione se il testo è una proposta. Decisione o attivazione per ogni atto disponibile | Sommario |
 | 02 Obiettivo e applicabilità | Obiettivo, applicabilità, esclusioni | Definizioni locali se il protocollo usa termini con significato specifico | Esempi esplicativi |
 | 03 Prerequisiti, dipendenze e ingresso | Condizioni di ingresso | Prerequisiti oltre al contesto di avvio e dipendenze specifiche quando necessari | — |
-| 04 Input | Input richiesti per applicare il protocollo | Input richiesti solo in un ramo o condizione | Input di supporto |
+| 04 Input | Input comuni richiesti | Famiglia di input richiesti solo in determinati rami o condizioni | Input di supporto |
 | 05 Ruoli e responsabilità | Ruoli, compiti e punti decisionali | Ruoli aggiuntivi per attività condizionali | — |
 | 06 Procedura operativa | Prescrizioni operative, ordine e conclusione delle attività | Rami alternativi se il protocollo prevede percorsi differenti | Esempi esplicativi |
-| 07 Output e artefatti | Output richiesti | Output prodotti solo in determinati rami, inclusa la chiusura senza esito positivo se prevista | Output di supporto |
-| 08 Uscita e accettazione | Condizioni di uscita, criteri e responsabilità della decisione | Condizioni per rami alternativi e decisioni aggiuntive quando previste | — |
-| 09 Evidenze e tracciabilità | Specifiche delle evidenze, legami con prescrizioni e criteri, regola di registrazione per esecuzione | Riscontri ulteriori per rami o rischi specifici | — |
-| 10 Impedimenti ed eccezioni | Blocco, escalation e ripresa con richiamo al Master, dichiarazione di derogabilità | Regole locali per le deroghe ammesse e impedimenti specifici se rilevanti | Esempi esplicativi |
+| 07 Output e artefatti | Output comuni richiesti | Famiglia di output richiesti solo in determinati rami, inclusa la chiusura senza esito positivo se prevista | Output di supporto |
+| 08 Uscita e accettazione | Condizioni di uscita, criteri e responsabilità della decisione | Conclusioni alternative se definite. Decisioni aggiuntive quando il protocollo le richiede | — |
+| 09 Evidenze e tracciabilità | Specifiche delle evidenze comuni, legami con prescrizioni e criteri, regola di registrazione per esecuzione | Famiglia di evidenze richieste solo per determinati rami, rischi o impedimenti | — |
+| 10 Impedimenti ed eccezioni | Blocco, escalation e ripresa con richiamo al Master, dichiarazione di derogabilità | Impedimenti specifici se richiedono una gestione locale. Regole locali per le deroghe ammesse | Esempi esplicativi |
 | 11 Revisione e approvazione | Riferimenti e responsabilità per la revisione del documento, mantenimento e decisione | Riferimento alla revisione o decisione quando disponibile | Note per i revisori |
-| 12 Storico delle modifiche | Riga per l’edizione proposta e per le edizioni precedenti | Impatti, migrazione e deprecazione quando applicabili | Note editoriali |
+| 12 Storico delle modifiche | Riga per l’edizione proposta e per le edizioni precedenti | Decisioni e altri riscontri disponibili, edizione sostituita, impatti, ID ritirati, adozione, migrazione e deprecazione, secondo PS-09 | Note editoriali |
 
-L’autore MUST compilare i blocchi O con informazioni verificabili e usare condizioni osservabili per i C. Una variante condizionale con almeno un caso applicabile contiene la relativa condizione e i dati richiesti, anche se quella variante potrebbe restare inattiva in singole esecuzioni. L’autore MAY mantenere tabelle brevi o usare elenchi equivalenti, conservando i campi richiesti, i riferimenti e le dodici sezioni. L’autore MAY aggiungere spiegazioni o esempi riconoscibili nella sezione pertinente. Per dati comuni a più righe è sufficiente un riferimento univoco alla loro fonte.
+Per un **campo C esplicito**, l’autore MUST compilare il dato o indicare `Non applicabile — motivo` nel campo. Se il campo raggruppa più condizioni, l’autore MUST dare conto delle parti attive e di quelle inattive. L’autore MAY usare una sola motivazione quando copre tutte le parti citate.
+
+Per ciascuna **famiglia C ripetibile** nelle sezioni 04, 07 e 09 l’autore MUST inserire le voci C previste oppure, se la famiglia è vuota, una sola dichiarazione `Non applicabile — motivo` sotto la tabella della famiglia, con la relativa etichetta del template. Una voce C MUST riportare una condizione osservabile o il riferimento univoco a una condizione osservabile già definita. Una voce prevista nella definizione del protocollo MUST essere presente anche quando in una singola esecuzione la sua condizione è falsa. L’inapplicabilità in esecuzione si registra secondo PS-07. Il silenzio, una cella vuota e una condizione indeterminabile non dimostrano l’inapplicabilità.
+
+L’autore MAY mantenere tabelle brevi o usare elenchi equivalenti, conservando i campi richiesti, i riferimenti e le dodici sezioni. L’autore MAY aggiungere spiegazioni o esempi riconoscibili nella sezione pertinente. L’autore MAY usare un riferimento univoco alla fonte quando lo stesso dato serve in più campi.
 
 ## PS-03 — Identità, versioni e riferimenti
 
@@ -65,19 +69,19 @@ Per ogni criterio di accettazione l’autore MUST indicare ID locale `CA-nn`, co
 
 ## PS-07 — Evidenze e tracciabilità
 
-L’autore MUST definire quali evidenze servono per ciascun criterio e in quali condizioni. Ogni specifica di evidenza MUST indicare ID locale `EV-nn`, tipo secondo MP-06.1, esito o controllo documentato, contenuto minimo, produttore e luogo o modalità di reperimento. Il protocollo MUST indicare come registrare, per un’esecuzione, versione effettivamente valutata, metodo, risultato osservato, limiti significativi e riferimento al riscontro secondo MP-06.2. Un risultato atteso o uno schema da compilare descrive l’evidenza richiesta. Il riscontro dell’esecuzione documenta quella effettivamente acquisita.
+L’autore MUST definire quali evidenze servono per ciascun criterio e in quali condizioni. Ogni specifica di evidenza MUST indicare ID locale `EV-nn`, tipo secondo MP-06.1, categoria O o C, condizione per C, esito o controllo documentato, contenuto minimo, produttore e luogo o modalità di reperimento. Il protocollo MUST indicare come registrare, per un’esecuzione, versione effettivamente valutata, metodo, risultato osservato, limiti significativi e riferimento al riscontro secondo MP-06.2. Un risultato atteso o uno schema da compilare descrive l’evidenza richiesta. Il riscontro dell’esecuzione documenta quella effettivamente acquisita.
 
-L’autore MUST rendere navigabile il collegamento da ogni prescrizione locale applicabile al criterio o alla modalità di verifica e alle evidenze richieste, e da ciascun criterio alle prescrizioni corrispondenti. Una stessa riga MAY coprire più clausole quando il controllo le distingue quanto basta per attribuire l’esito. Per un divieto, la verifica riguarda l’osservanza del divieto. Per una raccomandazione, riguarda la condotta prevista o il trattamento dello scostamento secondo MP-03. Per una facoltà, riguarda le sue condizioni quando esercitata. Il protocollo MUST consentire di distinguere il motivo per cui un ramo è inapplicabile dall’assenza del riscontro in un ramo applicabile. Gli ID locali IN, OUT, CA ed EV usano un numero positivo con almeno due cifre, unico per il relativo prefisso nello stesso protocollo.
+L’autore MUST rendere navigabile il collegamento da ogni prescrizione locale applicabile al criterio o alla modalità di verifica e alle evidenze richieste, e da ciascun criterio alle prescrizioni corrispondenti. Una stessa riga MAY coprire più clausole quando il controllo le distingue quanto basta per attribuire l’esito. Per un divieto, la verifica riguarda l’osservanza del divieto. Per una raccomandazione, riguarda la condotta prevista o il trattamento dello scostamento secondo MP-03. Per una facoltà, riguarda le sue condizioni quando esercitata. L’autore MUST indicare come registrare il fatto osservato che rende inattivo un ramo o riscontro C nell’esecuzione. Il responsabile della registrazione MAY riferire più voci allo stesso fatto osservato quando è identificabile a quali voci si applica. L’assenza di un riscontro in un ramo applicabile rimane un risultato mancante secondo MP-06.2. Gli ID locali IN, OUT, CA ed EV usano un numero positivo con almeno due cifre, unico per il relativo prefisso nello stesso protocollo.
 
 ## PS-08 — Impedimenti ed eccezioni
 
-L’autore MUST indicare chi riceve le segnalazioni, chi gestisce il perimetro bloccato, dove sono registrati impedimento e ripresa e quali riscontri locali servono per applicare MP-09. Per i conflitti di fonte si applica MP-01.3. L’autore MUST dichiarare se esistono prescrizioni locali derogabili secondo la fonte competente. Per ciascuna deroga ammissibile, l’autore MUST identificare la clausola locale, la base di ammissibilità, il campo, le condizioni e gli eventuali riscontri compensativi da verificare. L’ammissibilità nel protocollo è un presupposto per la valutazione dell’eccezione. Autorizzazione preventiva, rischio residuo, validità e decisione per il singolo caso seguono MP-08, MP-09.2 e MP-10.2.
+L’autore MUST indicare chi riceve le segnalazioni, chi gestisce il perimetro bloccato, dove sono registrati impedimento e ripresa e quali riscontri locali servono per applicare MP-09. Un impedimento richiede gestione specifica quando il protocollo stabilisce un accertamento, un intervento o un prerequisito di ripresa ulteriore rispetto alla gestione generale di MP-09. Per quel caso l’autore MUST specificare il fatto osservabile, il perimetro bloccato, il responsabile e la condizione documentata di ripresa, anche tramite riferimenti alle sezioni operative e ai riscontri. Per i conflitti di fonte si applica MP-01.3. L’autore MUST dichiarare se esistono prescrizioni locali derogabili secondo la fonte competente. Per ciascuna deroga ammissibile, l’autore MUST identificare la clausola locale, la base di ammissibilità, il campo, le condizioni e gli eventuali riscontri compensativi da verificare. L’ammissibilità nel protocollo è un presupposto per la valutazione dell’eccezione. Autorizzazione preventiva, rischio residuo, validità e decisione per il singolo caso seguono MP-08, MP-09.2 e MP-10.2.
 
 ## PS-09 — Revisione, approvazione e storico
 
 L’autore MUST identificare nell’edizione il titolare, il perimetro sottoposto a revisione, le responsabilità per verifica strutturale, revisione e approvazione e il luogo o riferimento dei verbali e delle decisioni. La verifica strutturale e la revisione del testo sono prerequisiti per la decisione di approvazione dell’edizione. Prima della revisione, il responsabile della verifica strutturale MUST applicare PS-01–PS-09 e le fonti pertinenti alla versione sottoposta a giudizio e registrare gli esiti. Il Reviewer MUST esaminare il testo e i riscontri della verifica strutturale per quella versione. Le decisioni e l’indipendenza seguono MP-02, MP-04, MP-05 e MP-10.2. L’autore MUST distinguere la revisione del documento dai controlli e dalle decisioni su un’esecuzione. L’efficacia normativa di un protocollo dipende da approvazione e applicabilità nella baseline secondo MP-01, MP-07 e MP-11.
 
-Per ogni edizione l’autore MUST mantenere nello storico la versione, data, classificazione o prima edizione, sintesi e clausole coinvolte. Quando applicabile MUST collegare esito di revisione, decisione di approvazione, edizione sostituita, impatti, corrispondenza con gli ID ritirati, adozione, migrazione e deprecazione secondo MP-07 e MP-11. La [checklist](COMPILAZIONE-E-VALIDAZIONE.md) guida il riesame della struttura e il [rapporto WP-003](../reports/REPORT-003-PROTOCOL-STANDARD.md) documenta i riscontri del Work Package.
+Per ogni edizione l’autore MUST mantenere nello storico la versione, data, classificazione o prima edizione, sintesi e clausole coinvolte. L’autore MUST collegare gli atti di revisione, approvazione e adozione disponibili. Per un aggiornamento rispetto a una precedente edizione, l’autore MUST identificare l’edizione sostituita e l’impatto sui protocolli subordinati e sulle baseline, collegare eventuali ID ritirati e documentare gli atti di migrazione o deprecazione quando previsti secondo MP-07 e MP-11. La [checklist](COMPILAZIONE-E-VALIDAZIONE.md) guida il riesame della struttura e il [rapporto WP-003-R1](../reports/REPORT-003-R1-PROTOCOL-STANDARD-REFINEMENT.md) documenta i riscontri del candidato.
 
 ## Interfacce documentali per i mandati successivi
 
