@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### WP-003 — Protocol Standard & Template · 2026-11-29
+
+- Consegnati per revisione lo standard strutturale, il template Markdown, la guida con checklist e gli esercizi documentali. [Rapporto WP-003](reports/REPORT-003-PROTOCOL-STANDARD.md)
+
 ### Adozione del Master Protocol · 2026-11-29
 
 - Registrate l’approvazione di WP-002-R1, l’adozione del testo 0.1.0 nella baseline Foundation e l’autorizzazione di WP-003. [Decisione e mandato](work-packages/WP-003-PROTOCOL-STANDARD.md#mandato-del-project-owner)
