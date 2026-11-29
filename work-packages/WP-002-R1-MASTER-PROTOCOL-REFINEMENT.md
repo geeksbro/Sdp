@@ -1,4 +1,4 @@
-# WP-002-R1 — Master Protocol Refinement
+# WP-002-R1 — Master Protocol Revision
 
 **Versione obiettivo** 0.1.0 (Foundation) · **Ambito** Revisione correttiva di WP-002
 
@@ -16,7 +16,7 @@ Il Reviewer ha esaminato direttamente lo ZIP della prima consegna del WP-002 e h
 ## Consegna e verifica
 
 - [Master Protocol revisionato](../MASTER-PROTOCOL.md) con i riferimenti normativi esistenti.
-- [Rapporto WP-002-R1](../reports/REPORT-002-R1-MASTER-PROTOCOL-REFINEMENT.md) con il confronto clausola per clausola, S01–S16 e i riscontri Git e ZIP.
+- [Rapporto WP-002-R1](../reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md) con il confronto clausola per clausola, gli scenari di verifica e le istruzioni per riprodurre i controlli.
 - Registri aggiornati e archivio `SDP-0.1.0-WP-002-R1-review.zip`. Il [rapporto WP-002](../reports/REPORT-002-MASTER-PROTOCOL.md) è la testimonianza storica della prima consegna.
 
-Il mandato esclude l’implementazione di una classificazione completa del rischio, le modifiche al repository padre e l’introduzione di automazioni o dipendenze. WP-003–WP-006 restano fuori perimetro. La consegna è soggetta a revisione indipendente e approvazione umana.
+Il mandato esclude l’implementazione di una classificazione completa del rischio, le modifiche al repository padre e l’introduzione di automazioni o dipendenze nel progetto. WP-003 e i pacchetti successivi richiedono un nuovo mandato. La consegna è soggetta a revisione indipendente e approvazione umana.

@@ -4,10 +4,15 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### WP-002-R1 — Master Protocol Revision · 2026-11-29
+
+- Precisate la prova di indipendenza, le responsabilità nella rimozione dei blocchi e le condizioni per modificare le assegnazioni e i vincoli di mandato.
+- Completata la consegna con la matrice di accettazione, i controlli riproducibili e il testo WP-002 originale nel pacchetto di revisione. [Rapporto WP-002-R1](reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md)
+
 ### WP-002-R1 — Master Protocol Refinement · 2026-11-27
 
 - Consegnata per revisione la correzione dei quattro rilievi su indipendenza dei ruoli, formulazioni normative, rimozione dei blocchi e modifiche interne al mandato.
-- Riesaminati i dieci scenari originali e valutati i sei scenari aggiuntivi. [Rapporto WP-002-R1](reports/REPORT-002-R1-MASTER-PROTOCOL-REFINEMENT.md)
+- Riesaminati i dieci scenari originali e valutati sei scenari aggiuntivi. Il rapporto della prima consegna R1 è registrato al commit `319266d44c6ba69899d33337035c29471f6e4642`.
 
 ### WP-002 — Master Protocol · 2026-11-27
 
