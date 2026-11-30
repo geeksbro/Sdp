@@ -249,9 +249,13 @@ def main():
     else:
         for label in ("Riferimenti","Struttura","Adozioni","Storia Git","Python 3.10"):
             record(label,"NON_ESEGUITO",["Manifest non verificato"])
-    for label, path, lines in VALIDATORS:
-        check(label,lambda: harness(label,path,lines))
-    check("Integrazioni",exercises)
+    if bodies is None:
+        for label in [entry[0] for entry in VALIDATORS] + ["Integrazioni"]:
+            record(label,"NON_ESEGUITO",["Integrità dei file da eseguire non verificata"])
+    else:
+        for label, path, lines in VALIDATORS:
+            check(label,lambda: harness(label,path,lines))
+        check("Integrazioni",exercises)
     record("Atti reali e piattaforme aggiuntive","INDETERMINATO",
            ["Gli esercizi sono simulati. Gli atti umani e le piattaforme senza esecuzione richiedono riscontro proprio"])
     if options.json:

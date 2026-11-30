@@ -35,4 +35,15 @@ Dalla radice usare `python tools/validate_foundation.py` su Windows e `python3 t
 
 Il pacchetto è lo ZIP locale di revisione. Il suo commento identifica il commit. CRC, SHA-256 e ripetizione su copia estratta verificano l’artefatto. Il manifest inventaria i file da verificare e omette solo il proprio digest per evitare l’autoreferenza. Git o Python verificano l’identità delle fonti a seconda che la storia sia presente.
 
+| Verifica | Risultato osservato |
+| --- | --- |
+| Suite Windows in repository e clone pulito | Codice 0. 112 digest, 684 link interni di cui 137 con ancora, 51 ID normativi, 52 decisioni, 7 identità e atti Git, 8 script con sintassi Python 3.10 e import standard |
+| Regressioni e integrazioni | 152 scenari dei quattro validatori, 15 mutazioni P00, 3 percorsi integrati, 25 tentativi avversariali e 5 esiti di autorità. Ricezione E2E-003 in un processo distinto |
+| Copia estratta | Codice 0. Storia Git dichiarata NON_ESEGUITO. I 113 file sono confrontati con i blob Git e l’archivio supera la prova CRC |
+| Prove della suite | Codice 1 con contenuto alterato. Codice 1 per un collegamento con grafia errata anche con manifest aggiornato nella copia di prova |
+| Audit sul clone e sul repository | Codice 3 in entrambi. Lo stesso contatto storico resta presente. Le firme di credenziali usate dall’audit non hanno prodotto riscontri |
+| Preservazione | Fonti adottate e reperti precedenti intatti. Verificati CRC e SHA-256 di otto ZIP storici. Repository pulito dopo i controlli |
+
+Il riesame dell’accesso iniziale è partito da README, Quick Start, DEC-047 e manifest, poi ha seguito template, materiali Codex/Claude e controllo locale. L’esercizio E2E-001 ha negato l’operazione successiva fuori mandato. E2E-003 ha ricostruito l’arresto e le condizioni di ripresa. Le istruzioni sono state verificate sui documenti e sui comandi locali. La sessione non ha esercitato provider AI distinti.
+
 **Stato di progetto.** WP-001–007 hanno approvazione registrata. WP-008 ha consegna di validazione con AN-008-01 aperta. L’implementazione degli artefatti è 8/8. Revisione conclusa e approvazione sono entrambe 7/8 (87,5%) per conteggio semplice. Pubblicazione, destinazione, visibilità, licenza e ogni intervento sulla storia richiedono i rispettivi atti. Questa consegna non è una release approvata.

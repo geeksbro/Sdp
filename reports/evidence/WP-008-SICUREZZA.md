@@ -8,7 +8,7 @@
 
 | Controllo | Osservazione |
 | --- | --- |
-| Metadati Git | Identificato un contatto d’autore o committer non pseudonimizzato. Nella ricognizione alla base di adozione compare in 18 commit su 19 contando anche il reflog. La storia raggiungibile da HEAD contiene lo stesso rilievo |
+| Metadati Git | Identificato un contatto d’autore o committer non pseudonimizzato. Rilevato in 17 commit del clone pulito e in 18 commit nel repository locale includendo il reflog. Nessun valore esposto |
 | Percorsi | Otto file correnti riportano locazioni storiche del workspace, nove nomi ricorrono contando i blob storici. L’ispezione li ha ricondotti a vecchi ambienti di prova. Gli script correnti non li utilizzano |
 | Credenziali e segreti | Nessun riscontro delle firme usate per chiavi private, token, password assegnate, URL autenticati e percorsi di profilo personale. Nessun file con nomi di configurazione sensibile o log è stato individuato nel materiale tracciato |
 | Materiali distribuiti | Fonte, report, template, dati sintetici e configurazione di convalida. Gli ZIP storici sono locali ed esclusi. La storia non mostra binari distribuiti nel perimetro ispezionato |
@@ -16,7 +16,7 @@
 
 L’audit automatico non attribuisce lo stato pubblico o privato di un contatto e non riconosce tutti i possibili segreti. Il riesame ha considerato gli esempi dichiaratamente sintetici, i documenti e i percorsi dei rapporti storici. Il blocco deriva dall’assenza di una base che consenta di trasferire il dato identificativo. .gitignore previene alcune nuove inclusioni e non modifica gli oggetti Git esistenti.
 
-## Condizioni di risoluzione
+## RM-008-02 · Condizioni di risoluzione
 
 1. Il Project Owner accerta provenienza, titolarità e possibilità di distribuzione dell’identità storica senza copiarla in comunicazioni o note. Se il dato va protetto, il trasferimento della storia corrente resta bloccato.
 2. Se occorre sanitizzare, serve un mandato separato. Alternative da deliberare sono una copia di pubblicazione con storia sanificata oppure una nuova storia di distribuzione redatta, con la storia originale conservata separatamente in custodia. Qualsiasi cambio di commit compromette i riferimenti di adozione se manca una mappatura verificabile tra blob e atti originali. Verificare anche i rapporti con locazioni storiche e mantenerne la traccia autorizzata.
