@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### WP-005 — Quality Gate System · 2026-11-30
+
+- Consegnati per revisione standard, template, risultati, integrazione delle guardie, catalogo, esempi e verifiche dei Quality Gate. [Rapporto WP-005](reports/REPORT-005-QUALITY-GATE-SYSTEM.md)
+
 ### Adozione del Lifecycle & State Machine · 2026-11-30
 
 - Registrati REVIEW PASSED, approvazione WP-004, adozione del Lifecycle 0.1.0 e autorizzazione WP-005. [Mandato del Project Owner](work-packages/WP-005-QUALITY-GATE-SYSTEM.md#mandato-del-project-owner)

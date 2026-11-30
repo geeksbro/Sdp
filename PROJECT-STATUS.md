@@ -10,7 +10,7 @@
 | WP-003 | La revisione indipendente della prima consegna ha comunicato **CHANGES REQUESTED**. [Mandato originale](work-packages/WP-003-PROTOCOL-STANDARD.md) · [Rapporto storico](reports/REPORT-003-PROTOCOL-STANDARD.md) |
 | WP-003-R1 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Rapporto storico](reports/REPORT-003-R1-PROTOCOL-STANDARD-REFINEMENT.md) |
 | WP-004 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-004-LIFECYCLE-STATE-MACHINE.md) · [Rapporto storico](reports/REPORT-004-LIFECYCLE-STATE-MACHINE.md) |
-| WP-005 | **AUTORIZZATO**. [Mandato](work-packages/WP-005-QUALITY-GATE-SYSTEM.md) |
+| WP-005 | **READY FOR REVIEW**. Quality Gate System candidato consegnato per revisione indipendente. [Mandato](work-packages/WP-005-QUALITY-GATE-SYSTEM.md) · [Rapporto](reports/REPORT-005-QUALITY-GATE-SYSTEM.md) |
 | Confine del mandato | WP-005. WP-006 e i successivi richiedono autorizzazioni separate. |
 
 ## Disponibile
@@ -19,7 +19,8 @@
 - Testo normativo adottato. Il file conserva l’intestazione storica della consegna R1. DEC-019 registra l’adozione della versione identificata dal commit e dal blob. [Master Protocol](MASTER-PROTOCOL.md) · [Registro delle decisioni](DECISIONS.md)
 - Standard strutturale adottato per i protocolli subordinati secondo DEC-026. Il file conserva l’intestazione della consegna sottoposta a revisione. [Standard](protocols/PROTOCOL-STANDARD.md) · [Template](protocols/PROTOCOL-TEMPLATE.md) · [Istruzioni e checklist](protocols/COMPILAZIONE-E-VALIDAZIONE.md)
 - Lifecycle adottato secondo DEC-031. L’intestazione del file identifica la consegna sottoposta a revisione. [Lifecycle](lifecycle/LIFECYCLE.md)
+- Candidato Quality Gate System, con strutture canoniche, matrice, esempi e verifiche. [Quality Gate System](quality/QUALITY-GATE-SYSTEM.md)
 
 ## Previsto
 
-Consegna del Quality Gate System per revisione indipendente. I successivi elementi di governo dipendono dai rispettivi mandati.
+Revisione indipendente del WP-005 e decisione del Project Owner. I successivi elementi di governo dipendono dai rispettivi mandati.
