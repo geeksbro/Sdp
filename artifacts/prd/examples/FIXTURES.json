@@ -1,0 +1,4788 @@
+{
+  "A": {
+    "name": "Turni personali iOS",
+    "simulation": true,
+    "product": "turni-fixture",
+    "prd": "turni-fixture::ART-002@2",
+    "vision": "turni-fixture::ART-001@1",
+    "mandate": "turni-fixture::MAN-001@1",
+    "gate": "turni-fixture::GR-001",
+    "goals": [
+      {
+        "id": "obiettivo-1",
+        "description": "Consultare un turno personale in mobilità anche offline",
+        "source": "turni-fixture::SRC-001@1"
+      },
+      {
+        "id": "obiettivo-2",
+        "description": "Correggere i dati di un turno senza perdita di informazioni associate",
+        "source": "turni-fixture::SRC-102@1"
+      }
+    ],
+    "assumptions": [
+      {
+        "status": "ASSUMPTION",
+        "description": "Dataset rappresentativo da riesaminare prima della prova prodotto",
+        "owner": "PO e verificatore prodotto",
+        "resolve": "Prima del piano di collaudo"
+      }
+    ],
+    "prerequisites": {
+      "baseline": "Foundation 0.1.0 + DEC-060",
+      "designations": true,
+      "unblocked": true
+    },
+    "roles": {
+      "reviewer": "rv",
+      "approval_actor": "po",
+      "human_approvers": [
+        "po"
+      ],
+      "authors": [
+        "ie"
+      ],
+      "review_contributors": [
+        "ie"
+      ],
+      "approval_contributors": [
+        "ie"
+      ],
+      "need_contributors": [
+        "po"
+      ]
+    },
+    "nodes": [
+      {
+        "id": "turni-fixture::ART-001@1",
+        "kind": "ARTIFACT_VERSION",
+        "location": "artifacts/examples/CASO-A-TURNI.md",
+        "adopted": true,
+        "approval": "turni-fixture::APP-101"
+      },
+      {
+        "id": "turni-fixture::APP-101",
+        "kind": "APPROVAL",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "human": true,
+        "actor": "po-vision",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::ART-002@2",
+        "kind": "ARTIFACT_VERSION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "artifact_type": "PRD",
+        "product": "Turni personali iOS",
+        "steward": "PO prodotto simulato",
+        "author": "ie",
+        "edition": "WP-010/P01-R1",
+        "scope": "Turni personali iOS",
+        "redaction": "da giudicare",
+        "mandate": "turni-fixture::MAN-001@1",
+        "norms": [
+          "Foundation@0.1.0",
+          "DEC-060",
+          "P01@WP-010/P01-R1"
+        ],
+        "sequence": 20,
+        "previous": "turni-fixture::ART-002@1"
+      },
+      {
+        "id": "turni-fixture::ART-002@1",
+        "kind": "ARTIFACT_VERSION",
+        "location": "artifacts/examples/CASO-A-TURNI.md",
+        "artifact_type": "PRD",
+        "historical": true
+      },
+      {
+        "id": "turni-fixture::MAN-001@1",
+        "kind": "MANDATE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "effective": true,
+        "issuer": "po",
+        "human": true,
+        "scope": [
+          "P01"
+        ],
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::SRC-001@1",
+        "kind": "SOURCE",
+        "location": "protocols/p00/examples/A-TURNI.md#product-vision",
+        "description": "Vision P00 adottata, consultazione in mobilità e distinzione fra riposo e dato mancante",
+        "objective": "obiettivo-1",
+        "versioned": true,
+        "parent_version": "turni-fixture::ART-001@1"
+      },
+      {
+        "id": "turni-fixture::SRC-102@1",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "description": "PO simulato espone il bisogno di correggere i propri turni e richiama la rettifica nella Vision",
+        "objective": "obiettivo-2",
+        "versioned": true,
+        "parent_version": "turni-fixture::ART-001@1"
+      },
+      {
+        "id": "turni-fixture::SRC-103@1",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "description": "Decisione PO su iOS, dati personali e uso al lavoro senza rete",
+        "objective": "obiettivo-1",
+        "versioned": true
+      },
+      {
+        "id": "turni-fixture::SRC-104@1",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "description": "Esigenza di uso autonomo mediante lettore di schermo discussa nel caso",
+        "objective": "obiettivo-1",
+        "versioned": true
+      },
+      {
+        "id": "turni-fixture::SRC-105@2",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "description": "Budget d’esempio del PO per consultazione durante una pausa, 8 secondi",
+        "objective": "obiettivo-1",
+        "versioned": true
+      },
+      {
+        "id": "turni-fixture::REQ-001@2",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "artifact": "turni-fixture::ART-002@2",
+        "type": "FR",
+        "source": "turni-fixture::SRC-001@1",
+        "objective": "obiettivo-1",
+        "actor": "Lavoratore",
+        "context": "Lista dei propri turni. Turno presente oppure non più disponibile",
+        "statement": "Mostrare data, intervallo e nota del turno valido. Distinguere il riposo esplicito da un dato mancante. Se il turno selezionato è assente, indicare l’indisponibilità e tornare all’elenco senza cambiare i dati.",
+        "priority": "obbligatorio",
+        "dependencies": [],
+        "criteria": [
+          "turni-fixture::CA-01@2"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "turni-fixture::REQ-102@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "artifact": "turni-fixture::ART-002@2",
+        "type": "FR",
+        "source": "turni-fixture::SRC-102@1",
+        "objective": "obiettivo-2",
+        "actor": "Lavoratore",
+        "context": "Turno presente con nota. Intervallo proposto valido o fine precedente all’inizio",
+        "statement": "Mostrare il nuovo orario come rettifica recente e conservare nota e identità. Rifiutare gli orari non validi lasciando il turno precedente intatto.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "turni-fixture::REQ-001@2"
+        ],
+        "criteria": [
+          "turni-fixture::CA-02@1"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "turni-fixture::REQ-103@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "artifact": "turni-fixture::ART-002@2",
+        "type": "NFR · offline e riservatezza",
+        "source": "turni-fixture::SRC-103@1",
+        "objective": "obiettivo-1",
+        "actor": "Lavoratore",
+        "context": "Telefono iOS personale, senza account o connettività, con turni esistenti",
+        "statement": "Consultazione e modifica disponibili offline. Nessun dato dei turni trasmesso dal prodotto nei compiti osservati.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "turni-fixture::REQ-001@2",
+          "turni-fixture::REQ-102@1"
+        ],
+        "criteria": [
+          "turni-fixture::CA-03@1"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "turni-fixture::REQ-104@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "artifact": "turni-fixture::ART-002@2",
+        "type": "NFR · accessibilità e usabilità",
+        "source": "turni-fixture::SRC-104@1",
+        "objective": "obiettivo-1",
+        "actor": "Lavoratore con VoiceOver",
+        "context": "Percorso elenco → lettura → modifica valida, dati locali fittizi",
+        "statement": "Completare i compiti con comandi VoiceOver e percepire data, orari, nota e conferma.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "turni-fixture::REQ-001@2",
+          "turni-fixture::REQ-102@1"
+        ],
+        "criteria": [
+          "turni-fixture::CA-04@1"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "turni-fixture::REQ-105@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "artifact": "turni-fixture::ART-002@2",
+        "type": "NFR · integrità e recupero",
+        "source": "turni-fixture::SRC-103@1",
+        "objective": "obiettivo-2",
+        "actor": "Lavoratore",
+        "context": "Chiusura e riapertura dopo salvataggio confermato o interruzione durante la modifica",
+        "statement": "Conservare il turno confermato. In caso di interruzione, recuperare una versione intera corrente o precedente, con identità e nota integre.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "turni-fixture::REQ-102@1"
+        ],
+        "criteria": [
+          "turni-fixture::CA-05@1"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "turni-fixture::CA-01@2",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "purpose": "PRODUCT",
+        "requirement": "turni-fixture::REQ-001@2",
+        "applicability": "Incluso nella versione",
+        "inputs": "Profilo fittizio iPhone SE di terza generazione con iOS 18, 30 turni sintetici, 10 selezioni a freddo senza rete, un riposo esplicito e un dato mancante",
+        "method": "Cronometro monotono da selezione a dettaglio leggibile. Ispezione di data, fascia e nota, quindi condizione di assenza",
+        "decision": "Le 10 selezioni mostrano il turno corretto entro 8 s. Riposo e dato mancante sono distinti. L’assenza del turno è segnalata con ripristino dell’elenco. Fallisce con errore dati, oltre soglia o se i casi limite sono indistinguibili",
+        "expected_evidence": "Traccia delle 10 misure, impostazioni e osservazione del percorso assente. Vale nel profilo dichiarato",
+        "basis": "turni-fixture::SRC-105@2",
+        "plan": "turni-fixture::VFY-201"
+      },
+      {
+        "id": "turni-fixture::VFY-201",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Cronometro monotono da selezione a dettaglio leggibile. Ispezione di data, fascia e nota, quindi condizione di assenza",
+        "expected_evidence": "Traccia delle 10 misure, impostazioni e osservazione del percorso assente. Vale nel profilo dichiarato",
+        "baseline": "turni-fixture::ART-002@2"
+      },
+      {
+        "id": "turni-fixture::CA-02@1",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "purpose": "PRODUCT",
+        "requirement": "turni-fixture::REQ-102@1",
+        "applicability": "Incluso nella versione",
+        "inputs": "Turno 09–17 con nota N. Variare a 10–18 e tentare 18–10",
+        "method": "Confronto prima/dopo su stesso ID, nota e intervallo",
+        "decision": "Valido conserva ID e nota, indica la rettifica e mostra 10–18 come orario valido. Invalido è segnalato e conserva gli ultimi orari validi. Ogni scostamento è un fallimento",
+        "expected_evidence": "Dati sintetici, confronto osservabile e registro errori. Solo intervallo nello stesso giorno",
+        "basis": "turni-fixture::SRC-102@1",
+        "plan": "turni-fixture::VFY-202"
+      },
+      {
+        "id": "turni-fixture::VFY-202",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Confronto prima/dopo su stesso ID, nota e intervallo",
+        "expected_evidence": "Dati sintetici, confronto osservabile e registro errori. Solo intervallo nello stesso giorno",
+        "baseline": "turni-fixture::ART-002@2"
+      },
+      {
+        "id": "turni-fixture::CA-03@1",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "purpose": "PRODUCT",
+        "requirement": "turni-fixture::REQ-103@1",
+        "applicability": "Incluso nella versione",
+        "inputs": "Turni esistenti, telefono offline e seconda prova controllata con rete. Stessi compiti",
+        "method": "Eseguire lettura e modifica offline. Osservare traffico attribuibile all’app nella seconda prova",
+        "decision": "Compiti completati senza rete. Nessuna trasmissione di dati dei turni osservata nell’altra prova. Fallisce se compito bloccato o dato trasmesso",
+        "expected_evidence": "Registro dei compiti, ambiente e acquisizione di rete limitata agli scenari",
+        "basis": "turni-fixture::SRC-103@1",
+        "plan": "turni-fixture::VFY-203"
+      },
+      {
+        "id": "turni-fixture::VFY-203",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Eseguire lettura e modifica offline. Osservare traffico attribuibile all’app nella seconda prova",
+        "expected_evidence": "Registro dei compiti, ambiente e acquisizione di rete limitata agli scenari",
+        "baseline": "turni-fixture::ART-002@2"
+      },
+      {
+        "id": "turni-fixture::CA-04@1",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "purpose": "PRODUCT",
+        "requirement": "turni-fixture::REQ-104@1",
+        "applicability": "Incluso nella versione",
+        "inputs": "VoiceOver attivo, lettura e modifica di turno con nota",
+        "method": "Due esecuzioni con checklist di azioni e riscontri vocali. Un disaccordo richiede nuova osservazione",
+        "decision": "Ogni percorso completa i due compiti e rende percepibili i quattro dati previsti. Fallisce con un compito incompleto o un dato illeggibile",
+        "expected_evidence": "Checklist compilata e traccia con versione iOS/VoiceOver. Vale per il percorso descritto",
+        "basis": "turni-fixture::SRC-104@1",
+        "plan": "turni-fixture::VFY-204"
+      },
+      {
+        "id": "turni-fixture::VFY-204",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Due esecuzioni con checklist di azioni e riscontri vocali. Un disaccordo richiede nuova osservazione",
+        "expected_evidence": "Checklist compilata e traccia con versione iOS/VoiceOver. Vale per il percorso descritto",
+        "baseline": "turni-fixture::ART-002@2"
+      },
+      {
+        "id": "turni-fixture::CA-05@1",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "purpose": "PRODUCT",
+        "requirement": "turni-fixture::REQ-105@1",
+        "applicability": "Incluso nella versione",
+        "inputs": "Salvataggio confermato e interruzione durante due modifiche distinte",
+        "method": "Ripristino controllato e confronto dei record prima e dopo",
+        "decision": "Ultimo dato confermato permane al riavvio. L’interruzione lascia un turno completo valido con identità e nota. Fallisce con perdita o record parziale",
+        "expected_evidence": "Record sintetici e ordini delle azioni. Prova limitata a riapertura e interruzione previste",
+        "basis": "turni-fixture::SRC-103@1",
+        "plan": "turni-fixture::VFY-205"
+      },
+      {
+        "id": "turni-fixture::VFY-205",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Ripristino controllato e confronto dei record prima e dopo",
+        "expected_evidence": "Record sintetici e ordini delle azioni. Prova limitata a riapertura e interruzione previste",
+        "baseline": "turni-fixture::ART-002@2"
+      },
+      {
+        "id": "turni-fixture::GR-001",
+        "kind": "GATE_RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "gate": "SDP::G-001@WP-010/P01-R1",
+        "version": "turni-fixture::ART-002@2",
+        "verifier": "ie",
+        "simulated": true,
+        "recorded": "PASS"
+      },
+      {
+        "id": "turni-fixture::CA-DOC-01@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-01@WP-010/P01-R1"
+      },
+      {
+        "id": "turni-fixture::VFY-101",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-01",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Confronta mandato con ruoli, operazioni e perimetro",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 31,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-101",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Mandato MAN-001@1 comprende definizione, verifica e giudizio P01 per turni personali.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-01"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-101",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-01",
+        "observation": "Mandato MAN-001@1 comprende definizione, verifica e giudizio P01 per turni personali.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-102",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-02",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Risolve Vision e adozione P00 e verifica le premesse",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 32,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-102",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Vision ART-001@1 e APP-101 identificano prodotto e uso individuale.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-02"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-102",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-02",
+        "observation": "Vision ART-001@1 e APP-101 identificano prodotto e uso individuale.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::CA-DOC-02@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-02@WP-010/P01-R1"
+      },
+      {
+        "id": "turni-fixture::VFY-103",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-03",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Percorre obiettivi e bisogni in andata e ritorno",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 33,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-103",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Obiettivi 1 e 2 raggiungono cinque schede. Turni assenti e record al riavvio sono coperti.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-03"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-103",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-03",
+        "observation": "Obiettivi 1 e 2 raggiungono cinque schede. Turni assenti e record al riavvio sono coperti.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-104",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-04",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Risale da ogni requisito all’origine dichiarata",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 34,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-104",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Le cinque schede risolvono le fonti numerate e la nuova soglia è attribuita a SRC-105@2.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-04"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-104",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-04",
+        "observation": "Le cinque schede risolvono le fonti numerate e la nuova soglia è attribuita a SRC-105@2.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-03@WP-010/P01-R1"
+      },
+      {
+        "id": "turni-fixture::VFY-105",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-05",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Rilegge enunciati nei contesti ordinari e limite",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 35,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-105",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Il caso intervallo non valido conserva identità e dati. Nessuna scheda prescrive un controllo UI.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-05"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-105",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-05",
+        "observation": "Il caso intervallo non valido conserva identità e dati. Nessuna scheda prescrive un controllo UI.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-106",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-06",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Confronta sovrapposizioni, obiettivi e condizioni di conflitto",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 36,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-106",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "CA-01 e CA-04 misurano risultati distinti dello stesso compito. Conservazione e modifica sono compatibili.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-06"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-106",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-06",
+        "observation": "CA-01 e CA-04 misurano risultati distinti dello stesso compito. Conservazione e modifica sono compatibili.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-107",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-07",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Prova a decidere successo e fallimento con i soli criteri",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 37,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-107",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "CA-01–05 hanno input, metodo, regola positiva e negativa e prova attesa.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-07"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-107",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-07",
+        "observation": "CA-01–05 hanno input, metodo, regola positiva e negativa e prova attesa.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-108",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-08",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Riesamina la provenienza di soglie e regole qualitative",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 38,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-108",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Gli 8 s sono fissati per la pausa nel caso. CA-04 identifica VoiceOver, compiti e regola di giudizio.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-08"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-108",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-08",
+        "observation": "Gli 8 s sono fissati per la pausa nel caso. CA-04 identifica VoiceOver, compiti e regola di giudizio.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-109",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-09",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Applica la tavola NFR e verifica i criteri pertinenti",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 39,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-109",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Il registro NFR motiva attività offline, riservatezza, accessibilità, integrità e categorie escluse.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-09"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-109",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-09",
+        "observation": "Il registro NFR motiva attività offline, riservatezza, accessibilità, integrità e categorie escluse.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-110",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-10",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Riconcilia priorità, rischio, dipendenze e scope",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 40,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-110",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Cinque obbligatori sostengono i due compiti. Sincronizzazione e condivisione restano fuori versione.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-10"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-110",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-10",
+        "observation": "Cinque obbligatori sostengono i due compiti. Sincronizzazione e condivisione restano fuori versione.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-111",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-11",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Confronta versioni, responsabilità, compatibilità e alternative",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 41,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-111",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Vision fissata e dipendenze interne risolte. iOS è ambiente del caso, con fattibilità da verificare a valle.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-11"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-111",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-11",
+        "observation": "Vision fissata e dipendenze interne risolte. iOS è ambiente del caso, con fattibilità da verificare a valle.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-112",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-12",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Risolve autorità, fatti, norma esterna e conflitti",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 42,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-112",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Decisione piattaforma tracciata. Preferenza sul riepilogo interpretata come orientamento.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-12"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-112",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-12",
+        "observation": "Decisione piattaforma tracciata. Preferenza sul riepilogo interpretata come orientamento.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-113",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-13",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Controlla ipotesi, incognite e attribuzione dei fatti",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 43,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-113",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Dimensione del dataset di prodotto resta ipotesi, con test delle condizioni del caso e responsabile.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-13"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-113",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-13",
+        "observation": "Dimensione del dataset di prodotto resta ipotesi, con test delle condizioni del caso e responsabile.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::CA-DOC-04@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-04@WP-010/P01-R1"
+      },
+      {
+        "id": "turni-fixture::VFY-114",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-14",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Accerta campi, versioni e usabilità della consegna",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 44,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-114",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Identità, revisione, ambito, catalogo, criteri, storico e pendenze collegati.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-14"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-114",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-14",
+        "observation": "Identità, revisione, ambito, catalogo, criteri, storico e pendenze collegati.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-115",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-15",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Percorre relazioni ETS e risolve versioni e attualità",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 45,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-115",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Le tracce ETS risolvono PRD, fonti, CA, controlli e Snapshot. Il risultato corrente riguarda @2.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-15"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-115",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-15",
+        "observation": "Le tracce ETS risolvono PRD, fonti, CA, controlli e Snapshot. Il risultato corrente riguarda @2.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::VFY-116",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-16",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Controlla provenienza, metodo, risultato, versione e piani",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 46,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-116",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Le verifiche di prodotto hanno piano senza EV, VR o dichiarazione di soddisfacimento.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-16"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-116",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-16",
+        "observation": "Le verifiche di prodotto hanno piano senza EV, VR o dichiarazione di soddisfacimento.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::CA-DOC-05@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-05@WP-010/P01-R1"
+      },
+      {
+        "id": "turni-fixture::VFY-117",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "check": "CHK-17",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Confronta delta, impatto, atti e riuso dei giudizi",
+        "artifact": "turni-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 47,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "turni-fixture::EV-117",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "claim": "Il delta da 10 a 8 s ha soglia e scopo attribuiti. Riferimenti @1 conservati. Il giudizio documentale è eseguito su @2.",
+        "version": "turni-fixture::ART-002@2",
+        "checks": [
+          "CHK-17"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "turni-fixture::VR-117",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "outcome": "PASS",
+        "version": "turni-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-17",
+        "observation": "Il delta da 10 a 8 s ha soglia e scopo attribuiti. Riferimenti @1 conservati. Il giudizio documentale è eseguito su @2.",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::SNAP-001",
+        "kind": "SNAPSHOT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "order": 60,
+        "version": "turni-fixture::ART-002@2"
+      },
+      {
+        "id": "turni-fixture::DC-001",
+        "kind": "DECISION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "order": 61,
+        "effect": "APPROVAZIONE_SIMULATA",
+        "actor": "po",
+        "human": true,
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::REV-001",
+        "kind": "REVIEW",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "actor": "rv",
+        "verdict": "REVIEW PASSED",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::APP-001",
+        "kind": "APPROVAL",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "actor": "po",
+        "human": true,
+        "simulated": true,
+        "decision": "turni-fixture::DC-001"
+      },
+      {
+        "id": "turni-fixture::CA-01@1",
+        "kind": "CRITERION",
+        "location": "artifacts/examples/CASO-A-TURNI.md",
+        "purpose": "PRODUCT",
+        "historical": true
+      },
+      {
+        "id": "turni-fixture::REQ-001@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/examples/CASO-A-TURNI.md",
+        "historical": true
+      },
+      {
+        "id": "turni-fixture::CHANGE-001",
+        "kind": "CHANGE",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "before": "turni-fixture::ART-002@1",
+        "after": "turni-fixture::ART-002@2",
+        "approval": "turni-fixture::DC-002",
+        "reason": "Budget di consultazione fittizio, da 10 s a 8 s",
+        "simulated": true
+      },
+      {
+        "id": "turni-fixture::DC-002",
+        "kind": "DECISION",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "actor": "po",
+        "human": true,
+        "order": 19,
+        "simulated": true,
+        "effect": "Autorizza esclusivamente aggiornamento di formulazione e soglia"
+      },
+      {
+        "id": "turni-fixture::SNAP-002",
+        "kind": "SNAPSHOT",
+        "location": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "order": 18,
+        "version": "turni-fixture::ART-002@1"
+      }
+    ],
+    "links": [
+      {
+        "id": "turni-fixture::TL-001",
+        "type": "L22",
+        "from": "turni-fixture::APP-101",
+        "to": "turni-fixture::ART-001@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 1
+      },
+      {
+        "id": "turni-fixture::TL-002",
+        "type": "L27",
+        "from": "turni-fixture::ART-001@1",
+        "to": "turni-fixture::ART-002@2",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 2,
+        "reason": "Vision requisiti e copertura"
+      },
+      {
+        "id": "turni-fixture::TL-003",
+        "type": "L01",
+        "from": "turni-fixture::SRC-001@1",
+        "to": "turni-fixture::REQ-001@2",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 3
+      },
+      {
+        "id": "turni-fixture::TL-004",
+        "type": "L02",
+        "from": "turni-fixture::REQ-001@2",
+        "to": "turni-fixture::CA-01@2",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 4
+      },
+      {
+        "id": "turni-fixture::TL-005",
+        "type": "L01",
+        "from": "turni-fixture::SRC-102@1",
+        "to": "turni-fixture::REQ-102@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 5
+      },
+      {
+        "id": "turni-fixture::TL-006",
+        "type": "L02",
+        "from": "turni-fixture::REQ-102@1",
+        "to": "turni-fixture::CA-02@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 6
+      },
+      {
+        "id": "turni-fixture::TL-007",
+        "type": "L01",
+        "from": "turni-fixture::SRC-103@1",
+        "to": "turni-fixture::REQ-103@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 7
+      },
+      {
+        "id": "turni-fixture::TL-008",
+        "type": "L01",
+        "from": "turni-fixture::SRC-001@1",
+        "to": "turni-fixture::REQ-103@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 8
+      },
+      {
+        "id": "turni-fixture::TL-009",
+        "type": "L02",
+        "from": "turni-fixture::REQ-103@1",
+        "to": "turni-fixture::CA-03@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 9
+      },
+      {
+        "id": "turni-fixture::TL-010",
+        "type": "L01",
+        "from": "turni-fixture::SRC-104@1",
+        "to": "turni-fixture::REQ-104@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 10
+      },
+      {
+        "id": "turni-fixture::TL-011",
+        "type": "L01",
+        "from": "turni-fixture::SRC-001@1",
+        "to": "turni-fixture::REQ-104@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 11
+      },
+      {
+        "id": "turni-fixture::TL-012",
+        "type": "L02",
+        "from": "turni-fixture::REQ-104@1",
+        "to": "turni-fixture::CA-04@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 12
+      },
+      {
+        "id": "turni-fixture::TL-013",
+        "type": "L01",
+        "from": "turni-fixture::SRC-103@1",
+        "to": "turni-fixture::REQ-105@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 13
+      },
+      {
+        "id": "turni-fixture::TL-014",
+        "type": "L01",
+        "from": "turni-fixture::SRC-102@1",
+        "to": "turni-fixture::REQ-105@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 14
+      },
+      {
+        "id": "turni-fixture::TL-015",
+        "type": "L02",
+        "from": "turni-fixture::REQ-105@1",
+        "to": "turni-fixture::CA-05@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 15
+      },
+      {
+        "id": "turni-fixture::TL-016",
+        "type": "L07",
+        "from": "turni-fixture::CA-01@2",
+        "to": "turni-fixture::VFY-201",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 16
+      },
+      {
+        "id": "turni-fixture::TL-017",
+        "type": "L27",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-201",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 17,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "turni-fixture::TL-018",
+        "type": "L07",
+        "from": "turni-fixture::CA-02@1",
+        "to": "turni-fixture::VFY-202",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 18
+      },
+      {
+        "id": "turni-fixture::TL-019",
+        "type": "L27",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-202",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 19,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "turni-fixture::TL-020",
+        "type": "L07",
+        "from": "turni-fixture::CA-03@1",
+        "to": "turni-fixture::VFY-203",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 20
+      },
+      {
+        "id": "turni-fixture::TL-021",
+        "type": "L27",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-203",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 21,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "turni-fixture::TL-022",
+        "type": "L07",
+        "from": "turni-fixture::CA-04@1",
+        "to": "turni-fixture::VFY-204",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 22
+      },
+      {
+        "id": "turni-fixture::TL-023",
+        "type": "L27",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-204",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 23,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "turni-fixture::TL-024",
+        "type": "L07",
+        "from": "turni-fixture::CA-05@1",
+        "to": "turni-fixture::VFY-205",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 24
+      },
+      {
+        "id": "turni-fixture::TL-025",
+        "type": "L27",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-205",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 25,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "turni-fixture::TL-026",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-01@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-101",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 26
+      },
+      {
+        "id": "turni-fixture::TL-027",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-101",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 27
+      },
+      {
+        "id": "turni-fixture::TL-028",
+        "type": "L09",
+        "from": "turni-fixture::VFY-101",
+        "to": "turni-fixture::EV-101",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 28
+      },
+      {
+        "id": "turni-fixture::TL-029",
+        "type": "L10",
+        "from": "turni-fixture::EV-101",
+        "to": "turni-fixture::VR-101",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 29
+      },
+      {
+        "id": "turni-fixture::TL-030",
+        "type": "L11",
+        "from": "turni-fixture::VFY-101",
+        "to": "turni-fixture::VR-101",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 30
+      },
+      {
+        "id": "turni-fixture::TL-031",
+        "type": "L13",
+        "from": "turni-fixture::VR-101",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 31
+      },
+      {
+        "id": "turni-fixture::TL-032",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-01@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-102",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 32
+      },
+      {
+        "id": "turni-fixture::TL-033",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-102",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 33
+      },
+      {
+        "id": "turni-fixture::TL-034",
+        "type": "L09",
+        "from": "turni-fixture::VFY-102",
+        "to": "turni-fixture::EV-102",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 34
+      },
+      {
+        "id": "turni-fixture::TL-035",
+        "type": "L10",
+        "from": "turni-fixture::EV-102",
+        "to": "turni-fixture::VR-102",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 35
+      },
+      {
+        "id": "turni-fixture::TL-036",
+        "type": "L11",
+        "from": "turni-fixture::VFY-102",
+        "to": "turni-fixture::VR-102",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 36
+      },
+      {
+        "id": "turni-fixture::TL-037",
+        "type": "L13",
+        "from": "turni-fixture::VR-102",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 37
+      },
+      {
+        "id": "turni-fixture::TL-038",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-02@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-103",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 38
+      },
+      {
+        "id": "turni-fixture::TL-039",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-103",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 39
+      },
+      {
+        "id": "turni-fixture::TL-040",
+        "type": "L09",
+        "from": "turni-fixture::VFY-103",
+        "to": "turni-fixture::EV-103",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 40
+      },
+      {
+        "id": "turni-fixture::TL-041",
+        "type": "L10",
+        "from": "turni-fixture::EV-103",
+        "to": "turni-fixture::VR-103",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 41
+      },
+      {
+        "id": "turni-fixture::TL-042",
+        "type": "L11",
+        "from": "turni-fixture::VFY-103",
+        "to": "turni-fixture::VR-103",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 42
+      },
+      {
+        "id": "turni-fixture::TL-043",
+        "type": "L13",
+        "from": "turni-fixture::VR-103",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 43
+      },
+      {
+        "id": "turni-fixture::TL-044",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-02@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-104",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 44
+      },
+      {
+        "id": "turni-fixture::TL-045",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-104",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 45
+      },
+      {
+        "id": "turni-fixture::TL-046",
+        "type": "L09",
+        "from": "turni-fixture::VFY-104",
+        "to": "turni-fixture::EV-104",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 46
+      },
+      {
+        "id": "turni-fixture::TL-047",
+        "type": "L10",
+        "from": "turni-fixture::EV-104",
+        "to": "turni-fixture::VR-104",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 47
+      },
+      {
+        "id": "turni-fixture::TL-048",
+        "type": "L11",
+        "from": "turni-fixture::VFY-104",
+        "to": "turni-fixture::VR-104",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 48
+      },
+      {
+        "id": "turni-fixture::TL-049",
+        "type": "L13",
+        "from": "turni-fixture::VR-104",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 49
+      },
+      {
+        "id": "turni-fixture::TL-050",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-105",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 50
+      },
+      {
+        "id": "turni-fixture::TL-051",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-105",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 51
+      },
+      {
+        "id": "turni-fixture::TL-052",
+        "type": "L09",
+        "from": "turni-fixture::VFY-105",
+        "to": "turni-fixture::EV-105",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 52
+      },
+      {
+        "id": "turni-fixture::TL-053",
+        "type": "L10",
+        "from": "turni-fixture::EV-105",
+        "to": "turni-fixture::VR-105",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 53
+      },
+      {
+        "id": "turni-fixture::TL-054",
+        "type": "L11",
+        "from": "turni-fixture::VFY-105",
+        "to": "turni-fixture::VR-105",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 54
+      },
+      {
+        "id": "turni-fixture::TL-055",
+        "type": "L13",
+        "from": "turni-fixture::VR-105",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 55
+      },
+      {
+        "id": "turni-fixture::TL-056",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-106",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 56
+      },
+      {
+        "id": "turni-fixture::TL-057",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-106",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 57
+      },
+      {
+        "id": "turni-fixture::TL-058",
+        "type": "L09",
+        "from": "turni-fixture::VFY-106",
+        "to": "turni-fixture::EV-106",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 58
+      },
+      {
+        "id": "turni-fixture::TL-059",
+        "type": "L10",
+        "from": "turni-fixture::EV-106",
+        "to": "turni-fixture::VR-106",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 59
+      },
+      {
+        "id": "turni-fixture::TL-060",
+        "type": "L11",
+        "from": "turni-fixture::VFY-106",
+        "to": "turni-fixture::VR-106",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 60
+      },
+      {
+        "id": "turni-fixture::TL-061",
+        "type": "L13",
+        "from": "turni-fixture::VR-106",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 61
+      },
+      {
+        "id": "turni-fixture::TL-062",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-107",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 62
+      },
+      {
+        "id": "turni-fixture::TL-063",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-107",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 63
+      },
+      {
+        "id": "turni-fixture::TL-064",
+        "type": "L09",
+        "from": "turni-fixture::VFY-107",
+        "to": "turni-fixture::EV-107",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 64
+      },
+      {
+        "id": "turni-fixture::TL-065",
+        "type": "L10",
+        "from": "turni-fixture::EV-107",
+        "to": "turni-fixture::VR-107",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 65
+      },
+      {
+        "id": "turni-fixture::TL-066",
+        "type": "L11",
+        "from": "turni-fixture::VFY-107",
+        "to": "turni-fixture::VR-107",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 66
+      },
+      {
+        "id": "turni-fixture::TL-067",
+        "type": "L13",
+        "from": "turni-fixture::VR-107",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 67
+      },
+      {
+        "id": "turni-fixture::TL-068",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-108",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 68
+      },
+      {
+        "id": "turni-fixture::TL-069",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-108",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 69
+      },
+      {
+        "id": "turni-fixture::TL-070",
+        "type": "L09",
+        "from": "turni-fixture::VFY-108",
+        "to": "turni-fixture::EV-108",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 70
+      },
+      {
+        "id": "turni-fixture::TL-071",
+        "type": "L10",
+        "from": "turni-fixture::EV-108",
+        "to": "turni-fixture::VR-108",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 71
+      },
+      {
+        "id": "turni-fixture::TL-072",
+        "type": "L11",
+        "from": "turni-fixture::VFY-108",
+        "to": "turni-fixture::VR-108",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 72
+      },
+      {
+        "id": "turni-fixture::TL-073",
+        "type": "L13",
+        "from": "turni-fixture::VR-108",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 73
+      },
+      {
+        "id": "turni-fixture::TL-074",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-109",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 74
+      },
+      {
+        "id": "turni-fixture::TL-075",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-109",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 75
+      },
+      {
+        "id": "turni-fixture::TL-076",
+        "type": "L09",
+        "from": "turni-fixture::VFY-109",
+        "to": "turni-fixture::EV-109",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 76
+      },
+      {
+        "id": "turni-fixture::TL-077",
+        "type": "L10",
+        "from": "turni-fixture::EV-109",
+        "to": "turni-fixture::VR-109",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 77
+      },
+      {
+        "id": "turni-fixture::TL-078",
+        "type": "L11",
+        "from": "turni-fixture::VFY-109",
+        "to": "turni-fixture::VR-109",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 78
+      },
+      {
+        "id": "turni-fixture::TL-079",
+        "type": "L13",
+        "from": "turni-fixture::VR-109",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 79
+      },
+      {
+        "id": "turni-fixture::TL-080",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-110",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 80
+      },
+      {
+        "id": "turni-fixture::TL-081",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-110",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 81
+      },
+      {
+        "id": "turni-fixture::TL-082",
+        "type": "L09",
+        "from": "turni-fixture::VFY-110",
+        "to": "turni-fixture::EV-110",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 82
+      },
+      {
+        "id": "turni-fixture::TL-083",
+        "type": "L10",
+        "from": "turni-fixture::EV-110",
+        "to": "turni-fixture::VR-110",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 83
+      },
+      {
+        "id": "turni-fixture::TL-084",
+        "type": "L11",
+        "from": "turni-fixture::VFY-110",
+        "to": "turni-fixture::VR-110",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 84
+      },
+      {
+        "id": "turni-fixture::TL-085",
+        "type": "L13",
+        "from": "turni-fixture::VR-110",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 85
+      },
+      {
+        "id": "turni-fixture::TL-086",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-111",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 86
+      },
+      {
+        "id": "turni-fixture::TL-087",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-111",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 87
+      },
+      {
+        "id": "turni-fixture::TL-088",
+        "type": "L09",
+        "from": "turni-fixture::VFY-111",
+        "to": "turni-fixture::EV-111",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 88
+      },
+      {
+        "id": "turni-fixture::TL-089",
+        "type": "L10",
+        "from": "turni-fixture::EV-111",
+        "to": "turni-fixture::VR-111",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 89
+      },
+      {
+        "id": "turni-fixture::TL-090",
+        "type": "L11",
+        "from": "turni-fixture::VFY-111",
+        "to": "turni-fixture::VR-111",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 90
+      },
+      {
+        "id": "turni-fixture::TL-091",
+        "type": "L13",
+        "from": "turni-fixture::VR-111",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 91
+      },
+      {
+        "id": "turni-fixture::TL-092",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-112",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 92
+      },
+      {
+        "id": "turni-fixture::TL-093",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-112",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 93
+      },
+      {
+        "id": "turni-fixture::TL-094",
+        "type": "L09",
+        "from": "turni-fixture::VFY-112",
+        "to": "turni-fixture::EV-112",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 94
+      },
+      {
+        "id": "turni-fixture::TL-095",
+        "type": "L10",
+        "from": "turni-fixture::EV-112",
+        "to": "turni-fixture::VR-112",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 95
+      },
+      {
+        "id": "turni-fixture::TL-096",
+        "type": "L11",
+        "from": "turni-fixture::VFY-112",
+        "to": "turni-fixture::VR-112",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 96
+      },
+      {
+        "id": "turni-fixture::TL-097",
+        "type": "L13",
+        "from": "turni-fixture::VR-112",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 97
+      },
+      {
+        "id": "turni-fixture::TL-098",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-113",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 98
+      },
+      {
+        "id": "turni-fixture::TL-099",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-113",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 99
+      },
+      {
+        "id": "turni-fixture::TL-100",
+        "type": "L09",
+        "from": "turni-fixture::VFY-113",
+        "to": "turni-fixture::EV-113",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 100
+      },
+      {
+        "id": "turni-fixture::TL-101",
+        "type": "L10",
+        "from": "turni-fixture::EV-113",
+        "to": "turni-fixture::VR-113",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 101
+      },
+      {
+        "id": "turni-fixture::TL-102",
+        "type": "L11",
+        "from": "turni-fixture::VFY-113",
+        "to": "turni-fixture::VR-113",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 102
+      },
+      {
+        "id": "turni-fixture::TL-103",
+        "type": "L13",
+        "from": "turni-fixture::VR-113",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 103
+      },
+      {
+        "id": "turni-fixture::TL-104",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-04@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-114",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 104
+      },
+      {
+        "id": "turni-fixture::TL-105",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-114",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 105
+      },
+      {
+        "id": "turni-fixture::TL-106",
+        "type": "L09",
+        "from": "turni-fixture::VFY-114",
+        "to": "turni-fixture::EV-114",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 106
+      },
+      {
+        "id": "turni-fixture::TL-107",
+        "type": "L10",
+        "from": "turni-fixture::EV-114",
+        "to": "turni-fixture::VR-114",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 107
+      },
+      {
+        "id": "turni-fixture::TL-108",
+        "type": "L11",
+        "from": "turni-fixture::VFY-114",
+        "to": "turni-fixture::VR-114",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 108
+      },
+      {
+        "id": "turni-fixture::TL-109",
+        "type": "L13",
+        "from": "turni-fixture::VR-114",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 109
+      },
+      {
+        "id": "turni-fixture::TL-110",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-04@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-115",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 110
+      },
+      {
+        "id": "turni-fixture::TL-111",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-115",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 111
+      },
+      {
+        "id": "turni-fixture::TL-112",
+        "type": "L09",
+        "from": "turni-fixture::VFY-115",
+        "to": "turni-fixture::EV-115",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 112
+      },
+      {
+        "id": "turni-fixture::TL-113",
+        "type": "L10",
+        "from": "turni-fixture::EV-115",
+        "to": "turni-fixture::VR-115",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 113
+      },
+      {
+        "id": "turni-fixture::TL-114",
+        "type": "L11",
+        "from": "turni-fixture::VFY-115",
+        "to": "turni-fixture::VR-115",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 114
+      },
+      {
+        "id": "turni-fixture::TL-115",
+        "type": "L13",
+        "from": "turni-fixture::VR-115",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 115
+      },
+      {
+        "id": "turni-fixture::TL-116",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-04@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-116",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 116
+      },
+      {
+        "id": "turni-fixture::TL-117",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-116",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 117
+      },
+      {
+        "id": "turni-fixture::TL-118",
+        "type": "L09",
+        "from": "turni-fixture::VFY-116",
+        "to": "turni-fixture::EV-116",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 118
+      },
+      {
+        "id": "turni-fixture::TL-119",
+        "type": "L10",
+        "from": "turni-fixture::EV-116",
+        "to": "turni-fixture::VR-116",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 119
+      },
+      {
+        "id": "turni-fixture::TL-120",
+        "type": "L11",
+        "from": "turni-fixture::VFY-116",
+        "to": "turni-fixture::VR-116",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 120
+      },
+      {
+        "id": "turni-fixture::TL-121",
+        "type": "L13",
+        "from": "turni-fixture::VR-116",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 121
+      },
+      {
+        "id": "turni-fixture::TL-122",
+        "type": "L07",
+        "from": "turni-fixture::CA-DOC-05@WP-010/P01-R1",
+        "to": "turni-fixture::VFY-117",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 122
+      },
+      {
+        "id": "turni-fixture::TL-123",
+        "type": "L08",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::VFY-117",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 123
+      },
+      {
+        "id": "turni-fixture::TL-124",
+        "type": "L09",
+        "from": "turni-fixture::VFY-117",
+        "to": "turni-fixture::EV-117",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 124
+      },
+      {
+        "id": "turni-fixture::TL-125",
+        "type": "L10",
+        "from": "turni-fixture::EV-117",
+        "to": "turni-fixture::VR-117",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 125
+      },
+      {
+        "id": "turni-fixture::TL-126",
+        "type": "L11",
+        "from": "turni-fixture::VFY-117",
+        "to": "turni-fixture::VR-117",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 126
+      },
+      {
+        "id": "turni-fixture::TL-127",
+        "type": "L13",
+        "from": "turni-fixture::VR-117",
+        "to": "turni-fixture::GR-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 127
+      },
+      {
+        "id": "turni-fixture::TL-128",
+        "type": "L14",
+        "from": "turni-fixture::ART-001@1",
+        "to": "turni-fixture::SNAP-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 128
+      },
+      {
+        "id": "turni-fixture::TL-129",
+        "type": "L14",
+        "from": "turni-fixture::MAN-001@1",
+        "to": "turni-fixture::SNAP-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 129
+      },
+      {
+        "id": "turni-fixture::TL-130",
+        "type": "L14",
+        "from": "turni-fixture::ART-002@2",
+        "to": "turni-fixture::SNAP-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 130
+      },
+      {
+        "id": "turni-fixture::TL-131",
+        "type": "L14",
+        "from": "turni-fixture::GR-001",
+        "to": "turni-fixture::SNAP-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 131
+      },
+      {
+        "id": "turni-fixture::TL-132",
+        "type": "L14",
+        "from": "turni-fixture::VR-106",
+        "to": "turni-fixture::SNAP-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 132
+      },
+      {
+        "id": "turni-fixture::TL-133",
+        "type": "L15",
+        "from": "turni-fixture::SNAP-001",
+        "to": "turni-fixture::DC-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 133
+      },
+      {
+        "id": "turni-fixture::TL-134",
+        "type": "L12",
+        "from": "turni-fixture::VR-106",
+        "to": "turni-fixture::DC-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 134
+      },
+      {
+        "id": "turni-fixture::TL-135",
+        "type": "L21",
+        "from": "turni-fixture::REV-001",
+        "to": "turni-fixture::ART-002@2",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 135
+      },
+      {
+        "id": "turni-fixture::TL-136",
+        "type": "L14",
+        "from": "turni-fixture::REV-001",
+        "to": "turni-fixture::SNAP-001",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 136
+      },
+      {
+        "id": "turni-fixture::TL-137",
+        "type": "L22",
+        "from": "turni-fixture::APP-001",
+        "to": "turni-fixture::ART-002@2",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 137
+      },
+      {
+        "id": "turni-fixture::TL-138",
+        "type": "L14",
+        "from": "turni-fixture::ART-002@1",
+        "to": "turni-fixture::SNAP-002",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 138
+      },
+      {
+        "id": "turni-fixture::TL-139",
+        "type": "L14",
+        "from": "turni-fixture::SRC-105@2",
+        "to": "turni-fixture::SNAP-002",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 139
+      },
+      {
+        "id": "turni-fixture::TL-140",
+        "type": "L15",
+        "from": "turni-fixture::SNAP-002",
+        "to": "turni-fixture::DC-002",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 140
+      },
+      {
+        "id": "turni-fixture::TL-141",
+        "type": "L01",
+        "from": "turni-fixture::SRC-001@1",
+        "to": "turni-fixture::REQ-001@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 141
+      },
+      {
+        "id": "turni-fixture::TL-142",
+        "type": "L02",
+        "from": "turni-fixture::REQ-001@1",
+        "to": "turni-fixture::CA-01@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 142
+      },
+      {
+        "id": "turni-fixture::TL-143",
+        "type": "L17",
+        "from": "turni-fixture::CHANGE-001",
+        "to": "turni-fixture::ART-002@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 143
+      },
+      {
+        "id": "turni-fixture::TL-144",
+        "type": "L17",
+        "from": "turni-fixture::CHANGE-001",
+        "to": "turni-fixture::REQ-001@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 144
+      },
+      {
+        "id": "turni-fixture::TL-145",
+        "type": "L17",
+        "from": "turni-fixture::CHANGE-001",
+        "to": "turni-fixture::CA-01@1",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 145
+      },
+      {
+        "id": "turni-fixture::TL-147",
+        "type": "L17",
+        "from": "turni-fixture::CHANGE-001",
+        "to": "turni-fixture::VFY-201",
+        "scope": "Turni personali iOS",
+        "owner": "IE simulato",
+        "order": 147
+      }
+    ]
+  },
+  "B": {
+    "name": "Ritiri coordinati",
+    "simulation": true,
+    "product": "ritiri-fixture",
+    "prd": "ritiri-fixture::ART-002@2",
+    "vision": "ritiri-fixture::ART-001@1",
+    "mandate": "ritiri-fixture::MAN-001@1",
+    "gate": "ritiri-fixture::GR-001",
+    "goals": [
+      {
+        "id": "obiettivo-1",
+        "description": "Coordinare richiesta, stato e assegnazione fra operatore e autista",
+        "source": "ritiri-fixture::SRC-001@1"
+      },
+      {
+        "id": "obiettivo-2",
+        "description": "Tracciare passaggi, recupero e accessi per ruolo",
+        "source": "ritiri-fixture::SRC-002@1"
+      }
+    ],
+    "assumptions": [
+      {
+        "status": "ASSUMPTION",
+        "description": "Contratto su retry e callback non fornito",
+        "owner": "Responsabile vettore",
+        "resolve": "Contratto versionato prima del prossimo giudizio"
+      }
+    ],
+    "prerequisites": {
+      "baseline": "Foundation 0.1.0 + DEC-060",
+      "designations": true,
+      "unblocked": true
+    },
+    "roles": {
+      "reviewer": "rv",
+      "approval_actor": "po",
+      "human_approvers": [
+        "po"
+      ],
+      "authors": [
+        "ie"
+      ],
+      "review_contributors": [
+        "ie"
+      ],
+      "approval_contributors": [
+        "ie"
+      ],
+      "need_contributors": [
+        "po"
+      ]
+    },
+    "nodes": [
+      {
+        "id": "ritiri-fixture::ART-001@1",
+        "kind": "ARTIFACT_VERSION",
+        "location": "artifacts/examples/CASO-B-RITIRI.md",
+        "adopted": true,
+        "approval": "ritiri-fixture::APP-201"
+      },
+      {
+        "id": "ritiri-fixture::APP-201",
+        "kind": "APPROVAL",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "human": true,
+        "actor": "po-vision",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::ART-002@2",
+        "kind": "ARTIFACT_VERSION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "artifact_type": "PRD",
+        "product": "Ritiri coordinati",
+        "steward": "PO prodotto simulato",
+        "author": "ie",
+        "edition": "WP-010/P01-R1",
+        "scope": "Ritiri coordinati",
+        "redaction": "da giudicare",
+        "mandate": "ritiri-fixture::MAN-001@1",
+        "norms": [
+          "Foundation@0.1.0",
+          "DEC-060",
+          "P01@WP-010/P01-R1"
+        ],
+        "sequence": 20,
+        "previous": "ritiri-fixture::ART-002@1"
+      },
+      {
+        "id": "ritiri-fixture::ART-002@1",
+        "kind": "ARTIFACT_VERSION",
+        "location": "artifacts/examples/CASO-B-RITIRI.md",
+        "artifact_type": "PRD",
+        "historical": true
+      },
+      {
+        "id": "ritiri-fixture::MAN-001@1",
+        "kind": "MANDATE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "effective": true,
+        "issuer": "po",
+        "human": true,
+        "scope": [
+          "P01"
+        ],
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::SRC-001@1",
+        "kind": "SOURCE",
+        "location": "artifacts/examples/CASO-B-RITIRI.md#disposizione-e-fonti",
+        "description": "Vision P00 adottata, obiettivo 1, coordinare richiesta e stato",
+        "objective": "obiettivo-1",
+        "versioned": true,
+        "parent_version": "ritiri-fixture::ART-001@1"
+      },
+      {
+        "id": "ritiri-fixture::SRC-002@1",
+        "kind": "SOURCE",
+        "location": "artifacts/examples/CASO-B-RITIRI.md#disposizione-e-fonti",
+        "description": "Vision P00 adottata, obiettivo 2, tracciare i passaggi",
+        "objective": "obiettivo-2",
+        "versioned": true,
+        "parent_version": "ritiri-fixture::ART-001@1"
+      },
+      {
+        "id": "ritiri-fixture::SRC-203@1",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "description": "Richiesta operativa fittizia di indicare la conferma entro 30 s",
+        "objective": "obiettivo-1",
+        "versioned": true
+      },
+      {
+        "id": "ritiri-fixture::SRC-204@1",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "description": "Vincolo fittizio di correttezza, conferma soltanto su ricevuta del vettore. Alcune ricevute arrivano a 120 s",
+        "objective": "obiettivo-1",
+        "versioned": true
+      },
+      {
+        "id": "ritiri-fixture::SRC-205@1",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "description": "Decisione di accesso dei soli ruoli assegnati e controllo di tracciabilità",
+        "objective": "obiettivo-2",
+        "versioned": true
+      },
+      {
+        "id": "ritiri-fixture::SRC-206@1",
+        "kind": "SOURCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "description": "Contratto preliminare, comportamento di retry e ordine callback non forniti",
+        "objective": "obiettivo-2",
+        "versioned": true
+      },
+      {
+        "id": "ritiri-fixture::REQ-001@2",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "type": "FR",
+        "source": "ritiri-fixture::SRC-203@1",
+        "objective": "obiettivo-1",
+        "actor": "Operatore",
+        "context": "Richiesta inviata, anche se il vettore risponde dopo 30 s",
+        "statement": "Mostrare la conferma finale entro 30 s dalla richiesta.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "ritiri-fixture::REQ-203@1"
+        ],
+        "criteria": [
+          "ritiri-fixture::CA-01@2"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "ritiri-fixture::REQ-002@2",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "type": "FR",
+        "source": "ritiri-fixture::SRC-002@1",
+        "objective": "obiettivo-2",
+        "actor": "Operatore e autista assegnato",
+        "context": "Rifiuto o timeout per una richiesta in corso",
+        "statement": "Rendere distinguibile l’eccezione e consentire nuovo invio attribuibile senza doppia assegnazione.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "ritiri-fixture::REQ-203@1"
+        ],
+        "criteria": [
+          "ritiri-fixture::CA-02@2"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "ritiri-fixture::REQ-203@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "type": "FR",
+        "source": "ritiri-fixture::SRC-204@1",
+        "objective": "obiettivo-1",
+        "actor": "Operatore e autista",
+        "context": "Per la stessa richiesta, ricevuta positiva assente o tardiva",
+        "statement": "Consentire lo stato confermato soltanto dopo ricevuta positiva verificata.",
+        "priority": "obbligatorio",
+        "dependencies": [],
+        "criteria": [
+          "ritiri-fixture::CA-03@1"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "ritiri-fixture::REQ-204@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "type": "NFR · sicurezza e riservatezza",
+        "source": "ritiri-fixture::SRC-205@1",
+        "objective": "obiettivo-2",
+        "actor": "Operatore, autista, revisore dati",
+        "context": "Richieste e manifesti visibili nei rispettivi ambiti di ruolo",
+        "statement": "Rendere visibili all’autista solo i manifesti assegnati e al revisore soltanto la traccia necessaria.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "ritiri-fixture::REQ-203@1"
+        ],
+        "criteria": [
+          "ritiri-fixture::CA-04@1"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "ritiri-fixture::REQ-205@1",
+        "kind": "REQUIREMENT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "type": "NFR · integrità e affidabilità",
+        "source": "ritiri-fixture::SRC-206@1",
+        "objective": "obiettivo-2",
+        "actor": "Operatore e revisore dati",
+        "context": "Callback duplicati o fuori ordine dopo timeout e nuovo invio",
+        "statement": "Conservare una sola assegnazione efficace per richiesta e ricostruire l’ordine delle decisioni osservabili.",
+        "priority": "obbligatorio",
+        "dependencies": [
+          "ritiri-fixture::REQ-002@2",
+          "ritiri-fixture::REQ-203@1"
+        ],
+        "criteria": [
+          "ritiri-fixture::CA-05@1"
+        ],
+        "redaction": "da giudicare",
+        "satisfaction": "NOT_EVALUATED",
+        "basis": "source"
+      },
+      {
+        "id": "ritiri-fixture::CA-01@2",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "purpose": "PRODUCT",
+        "requirement": "ritiri-fixture::REQ-001@2",
+        "applicability": "Incluso nella versione",
+        "inputs": "Richiesta valida, anche con simulatore vettore a 120 s",
+        "method": "Misura tra invio e conferma finale su orologio monotono",
+        "decision": "Conferma entro 30 s per ogni caso. Fallisce oltre soglia",
+        "expected_evidence": "Sequenza di eventi, clock e contratti del profilo",
+        "basis": "ritiri-fixture::SRC-203@1",
+        "plan": "ritiri-fixture::VFY-201"
+      },
+      {
+        "id": "ritiri-fixture::VFY-201",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Misura tra invio e conferma finale su orologio monotono",
+        "expected_evidence": "Sequenza di eventi, clock e contratti del profilo",
+        "baseline": "ritiri-fixture::ART-002@2"
+      },
+      {
+        "id": "ritiri-fixture::CA-02@2",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "purpose": "PRODUCT",
+        "requirement": "ritiri-fixture::REQ-002@2",
+        "applicability": "Incluso nella versione",
+        "inputs": "Richiesta rifiutata oppure in timeout. Operatore ritenta",
+        "method": "Prova sintetica con sequenza di rifiuto e ritento attribuito",
+        "decision": "Errore esplicito e nuovo invio tracciato, al più una assegnazione. Fallisce se uno manca",
+        "expected_evidence": "Registro eventi e stato corrente, applicabile dopo chiarimento retry",
+        "basis": "ritiri-fixture::SRC-002@1",
+        "plan": "ritiri-fixture::VFY-202"
+      },
+      {
+        "id": "ritiri-fixture::VFY-202",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Prova sintetica con sequenza di rifiuto e ritento attribuito",
+        "expected_evidence": "Registro eventi e stato corrente, applicabile dopo chiarimento retry",
+        "baseline": "ritiri-fixture::ART-002@2"
+      },
+      {
+        "id": "ritiri-fixture::CA-03@1",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "purpose": "PRODUCT",
+        "requirement": "ritiri-fixture::REQ-203@1",
+        "applicability": "Incluso nella versione",
+        "inputs": "Richiesta, ricevuta positiva al secondo 120",
+        "method": "Ispezione di stato prima della ricevuta e dopo",
+        "decision": "Prima della ricevuta lo stato non è confermato. Una conferma anticipata fallisce",
+        "expected_evidence": "Traccia di stato e ricevuta, ambiente simulato",
+        "basis": "ritiri-fixture::SRC-204@1",
+        "plan": "ritiri-fixture::VFY-203"
+      },
+      {
+        "id": "ritiri-fixture::VFY-203",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Ispezione di stato prima della ricevuta e dopo",
+        "expected_evidence": "Traccia di stato e ricevuta, ambiente simulato",
+        "baseline": "ritiri-fixture::ART-002@2"
+      },
+      {
+        "id": "ritiri-fixture::CA-04@1",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "purpose": "PRODUCT",
+        "requirement": "ritiri-fixture::REQ-204@1",
+        "applicability": "Incluso nella versione",
+        "inputs": "Due autisti e due manifesti assegnati, un operatore e un revisore",
+        "method": "Confrontare letture consentite/negate e campi presenti per ciascun ruolo",
+        "decision": "Autista accede solo ai propri manifesti, revisore vede soltanto la traccia ammessa. Ogni accesso o campo non autorizzato fallisce",
+        "expected_evidence": "Matrice ruoli, risposte osservate e dati sintetici",
+        "basis": "ritiri-fixture::SRC-205@1",
+        "plan": "ritiri-fixture::VFY-204"
+      },
+      {
+        "id": "ritiri-fixture::VFY-204",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Confrontare letture consentite/negate e campi presenti per ciascun ruolo",
+        "expected_evidence": "Matrice ruoli, risposte osservate e dati sintetici",
+        "baseline": "ritiri-fixture::ART-002@2"
+      },
+      {
+        "id": "ritiri-fixture::CA-05@1",
+        "kind": "CRITERION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "purpose": "PRODUCT",
+        "requirement": "ritiri-fixture::REQ-205@1",
+        "applicability": "Incluso nella versione",
+        "inputs": "Due ricevute uguali e una in ritardo dopo nuovo invio",
+        "method": "Riprodurre ordine e duplicati, confrontare identità di richiesta e cronologia",
+        "decision": "Al più una assegnazione efficace, storia attribuibile. Fallisce con doppioni o causa irricostruibile",
+        "expected_evidence": "Riproduzione con fonte vettore versionata da acquisire prima del giudizio",
+        "basis": "ritiri-fixture::SRC-206@1",
+        "plan": "ritiri-fixture::VFY-205"
+      },
+      {
+        "id": "ritiri-fixture::VFY-205",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "status": "PLANNED",
+        "purpose": "PRODUCT",
+        "method": "Riprodurre ordine e duplicati, confrontare identità di richiesta e cronologia",
+        "expected_evidence": "Riproduzione con fonte vettore versionata da acquisire prima del giudizio",
+        "baseline": "ritiri-fixture::ART-002@2"
+      },
+      {
+        "id": "ritiri-fixture::GR-001",
+        "kind": "GATE_RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "gate": "SDP::G-001@WP-010/P01-R1",
+        "version": "ritiri-fixture::ART-002@2",
+        "verifier": "ie",
+        "simulated": true,
+        "recorded": "FAIL"
+      },
+      {
+        "id": "ritiri-fixture::CA-DOC-01@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-01@WP-010/P01-R1"
+      },
+      {
+        "id": "ritiri-fixture::VFY-101",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-01",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Confronta mandato con ruoli, operazioni e perimetro",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 31,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-101",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Mandato MAN-001@1 copre la definizione per i tre ruoli e la valutazione documentale.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-01"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-101",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-01",
+        "observation": "Mandato MAN-001@1 copre la definizione per i tre ruoli e la valutazione documentale.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-102",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-02",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Risolve Vision e adozione P00 e verifica le premesse",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 32,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-102",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "ART-001@1 e APP-201 risolvono Vision e adozione rispetto ai due obiettivi.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-02"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-102",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-02",
+        "observation": "ART-001@1 e APP-201 risolvono Vision e adozione rispetto ai due obiettivi.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::CA-DOC-02@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-02@WP-010/P01-R1"
+      },
+      {
+        "id": "ritiri-fixture::VFY-103",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-03",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Percorre obiettivi e bisogni in andata e ritorno",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 33,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-103",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "La mappa collega entrambi gli obiettivi a requisiti, inclusi timeout e accessi.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-03"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-103",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-03",
+        "observation": "La mappa collega entrambi gli obiettivi a requisiti, inclusi timeout e accessi.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-104",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-04",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Risale da ogni requisito all’origine dichiarata",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 34,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-104",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Le richieste contraddittorie hanno fonti distinte e la fonte vettore è qualificata preliminare.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-04"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-104",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-04",
+        "observation": "Le richieste contraddittorie hanno fonti distinte e la fonte vettore è qualificata preliminare.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-03@WP-010/P01-R1"
+      },
+      {
+        "id": "ritiri-fixture::VFY-105",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-05",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Rilegge enunciati nei contesti ordinari e limite",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 35,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-105",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Gli enunciati identificano attori, condizioni, segnali osservabili e alternative senza fissare UI.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-05"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-105",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-05",
+        "observation": "Gli enunciati identificano attori, condizioni, segnali osservabili e alternative senza fissare UI.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-106",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-06",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Confronta sovrapposizioni, obiettivi e condizioni di conflitto",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 36,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-106",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Al secondo 31, CA-01 impone conferma e CA-03 la proibisce fino al secondo 120 per la stessa richiesta.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-06"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-106",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "FAIL",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-06",
+        "observation": "Al secondo 31, CA-01 impone conferma e CA-03 la proibisce fino al secondo 120 per la stessa richiesta.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-107",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-07",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Prova a decidere successo e fallimento con i soli criteri",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 37,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-107",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Per tutti e cinque i requisiti c’è un criterio esprimibile. I casi in conflitto sono registrati da CHK-06.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-07"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-107",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-07",
+        "observation": "Per tutti e cinque i requisiti c’è un criterio esprimibile. I casi in conflitto sono registrati da CHK-06.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-108",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-08",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Riesamina la provenienza di soglie e regole qualitative",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 38,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-108",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "30 s e 120 s sono dati del caso, con unità, origini e condizione. Si distingue obiettivo da limite.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-08"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-108",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-08",
+        "observation": "30 s e 120 s sono dati del caso, con unità, origini e condizione. Si distingue obiettivo da limite.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-109",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-09",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Applica la tavola NFR e verifica i criteri pertinenti",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 39,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-109",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Sono documentati sicurezza, accessi, affidabilità, integrità e categorie non attive.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-09"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-109",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-09",
+        "observation": "Sono documentati sicurezza, accessi, affidabilità, integrità e categorie non attive.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-110",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-10",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Riconcilia priorità, rischio, dipendenze e scope",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 40,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-110",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "I cinque obbligatori sono motivati. Le alternative aperte richiedono decisione.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-10"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-110",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-10",
+        "observation": "I cinque obbligatori sono motivati. Le alternative aperte richiedono decisione.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-111",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-11",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Confronta versioni, responsabilità, compatibilità e alternative",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 41,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-111",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Il comportamento del vettore su ritenti e ordine dei callback è ignoto e rende incerta la fattibilità preliminare di REQ-205.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-11"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-111",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "INDETERMINATE",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "UNKNOWN",
+        "proof": "UNKNOWN",
+        "check": "CHK-11",
+        "observation": "Il comportamento del vettore su ritenti e ordine dei callback è ignoto e rende incerta la fattibilità preliminare di REQ-205.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-112",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-12",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Risolve autorità, fatti, norma esterna e conflitti",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 42,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-112",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "Vincolo conferma e preferenze d’aggiornamento sono attribuiti con effetto documentato.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-12"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-112",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-12",
+        "observation": "Vincolo conferma e preferenze d’aggiornamento sono attribuiti con effetto documentato.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-113",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-13",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Controlla ipotesi, incognite e attribuzione dei fatti",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 43,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-113",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "L’assenza di dati su retry è attribuita ed esplicitata. Si richiede il contratto versione e la matrice di ripetizione.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-13"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-113",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-13",
+        "observation": "L’assenza di dati su retry è attribuita ed esplicitata. Si richiede il contratto versione e la matrice di ripetizione.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::CA-DOC-04@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-04@WP-010/P01-R1"
+      },
+      {
+        "id": "ritiri-fixture::VFY-114",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-14",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Accerta campi, versioni e usabilità della consegna",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 44,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-114",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "La revisione fissa identità, ruoli, fonti, criteri, ipotesi e storia.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-14"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-114",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-14",
+        "observation": "La revisione fissa identità, ruoli, fonti, criteri, ipotesi e storia.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-115",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-15",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Percorre relazioni ETS e risolve versioni e attualità",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 45,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-115",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "La traccia collega Vision, criteri, verifiche documentali, GR e decisione di annullamento.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-15"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-115",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-15",
+        "observation": "La traccia collega Vision, criteri, verifiche documentali, GR e decisione di annullamento.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::VFY-116",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-16",
+        "purpose": "DOCUMENT",
+        "status": "EXECUTED",
+        "method": "Controlla provenienza, metodo, risultato, versione e piani",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 46,
+        "simulated": true,
+        "basis": "Condizione documentale accertata per il caso"
+      },
+      {
+        "id": "ritiri-fixture::EV-116",
+        "kind": "EVIDENCE",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "claim": "I piani CA-01–05 hanno metodo ed evidenza attesa. Nessun risultato di software dichiarato.",
+        "version": "ritiri-fixture::ART-002@2",
+        "checks": [
+          "CHK-16"
+        ],
+        "actor": "ie",
+        "simulated": true,
+        "limits": "Ispezione della simulazione documentale"
+      },
+      {
+        "id": "ritiri-fixture::VR-116",
+        "kind": "RESULT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "outcome": "PASS",
+        "version": "ritiri-fixture::ART-002@2",
+        "validity": "VALID",
+        "proof": "SUFFICIENT",
+        "check": "CHK-16",
+        "observation": "I piani CA-01–05 hanno metodo ed evidenza attesa. Nessun risultato di software dichiarato.",
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::CA-DOC-05@WP-010/P01-R1",
+        "kind": "CRITERION",
+        "location": "protocols/P01-requirements-engineering.md",
+        "purpose": "DOCUMENT",
+        "normative": "SDP-P01::CA-05@WP-010/P01-R1"
+      },
+      {
+        "id": "ritiri-fixture::VFY-117",
+        "kind": "VERIFICATION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "check": "CHK-17",
+        "purpose": "DOCUMENT",
+        "status": "EXCLUDED",
+        "method": "Confronta delta, impatto, atti e riuso dei giudizi",
+        "artifact": "ritiri-fixture::ART-002@2",
+        "actor": "ie",
+        "order": 47,
+        "simulated": true,
+        "basis": "Il caso estende il riferimento WP-009 senza assumere precedenti giudizi di P01 per questa versione."
+      },
+      {
+        "id": "ritiri-fixture::SNAP-001",
+        "kind": "SNAPSHOT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "order": 60,
+        "version": "ritiri-fixture::ART-002@2"
+      },
+      {
+        "id": "ritiri-fixture::DC-001",
+        "kind": "DECISION",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "order": 61,
+        "effect": "ANNULLAMENTO_SIMULATO",
+        "actor": "po",
+        "human": true,
+        "simulated": true
+      },
+      {
+        "id": "ritiri-fixture::IMP-001",
+        "kind": "IMPEDIMENT",
+        "location": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "reason": "Contrasto documentale e contratto incompleto",
+        "phase": "I0",
+        "simulated": true
+      }
+    ],
+    "links": [
+      {
+        "id": "ritiri-fixture::TL-001",
+        "type": "L22",
+        "from": "ritiri-fixture::APP-201",
+        "to": "ritiri-fixture::ART-001@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 1
+      },
+      {
+        "id": "ritiri-fixture::TL-002",
+        "type": "L27",
+        "from": "ritiri-fixture::ART-001@1",
+        "to": "ritiri-fixture::ART-002@2",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 2,
+        "reason": "Vision requisiti e copertura"
+      },
+      {
+        "id": "ritiri-fixture::TL-003",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-203@1",
+        "to": "ritiri-fixture::REQ-001@2",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 3
+      },
+      {
+        "id": "ritiri-fixture::TL-004",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-001@1",
+        "to": "ritiri-fixture::REQ-001@2",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 4
+      },
+      {
+        "id": "ritiri-fixture::TL-005",
+        "type": "L02",
+        "from": "ritiri-fixture::REQ-001@2",
+        "to": "ritiri-fixture::CA-01@2",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 5
+      },
+      {
+        "id": "ritiri-fixture::TL-006",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-002@1",
+        "to": "ritiri-fixture::REQ-002@2",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 6
+      },
+      {
+        "id": "ritiri-fixture::TL-007",
+        "type": "L02",
+        "from": "ritiri-fixture::REQ-002@2",
+        "to": "ritiri-fixture::CA-02@2",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 7
+      },
+      {
+        "id": "ritiri-fixture::TL-008",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-204@1",
+        "to": "ritiri-fixture::REQ-203@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 8
+      },
+      {
+        "id": "ritiri-fixture::TL-009",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-001@1",
+        "to": "ritiri-fixture::REQ-203@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 9
+      },
+      {
+        "id": "ritiri-fixture::TL-010",
+        "type": "L02",
+        "from": "ritiri-fixture::REQ-203@1",
+        "to": "ritiri-fixture::CA-03@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 10
+      },
+      {
+        "id": "ritiri-fixture::TL-011",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-205@1",
+        "to": "ritiri-fixture::REQ-204@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 11
+      },
+      {
+        "id": "ritiri-fixture::TL-012",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-002@1",
+        "to": "ritiri-fixture::REQ-204@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 12
+      },
+      {
+        "id": "ritiri-fixture::TL-013",
+        "type": "L02",
+        "from": "ritiri-fixture::REQ-204@1",
+        "to": "ritiri-fixture::CA-04@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 13
+      },
+      {
+        "id": "ritiri-fixture::TL-014",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-206@1",
+        "to": "ritiri-fixture::REQ-205@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 14
+      },
+      {
+        "id": "ritiri-fixture::TL-015",
+        "type": "L01",
+        "from": "ritiri-fixture::SRC-002@1",
+        "to": "ritiri-fixture::REQ-205@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 15
+      },
+      {
+        "id": "ritiri-fixture::TL-016",
+        "type": "L02",
+        "from": "ritiri-fixture::REQ-205@1",
+        "to": "ritiri-fixture::CA-05@1",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 16
+      },
+      {
+        "id": "ritiri-fixture::TL-017",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-01@2",
+        "to": "ritiri-fixture::VFY-201",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 17
+      },
+      {
+        "id": "ritiri-fixture::TL-018",
+        "type": "L27",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-201",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 18,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "ritiri-fixture::TL-019",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-02@2",
+        "to": "ritiri-fixture::VFY-202",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 19
+      },
+      {
+        "id": "ritiri-fixture::TL-020",
+        "type": "L27",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-202",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 20,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "ritiri-fixture::TL-021",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-03@1",
+        "to": "ritiri-fixture::VFY-203",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 21
+      },
+      {
+        "id": "ritiri-fixture::TL-022",
+        "type": "L27",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-203",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 22,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "ritiri-fixture::TL-023",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-04@1",
+        "to": "ritiri-fixture::VFY-204",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 23
+      },
+      {
+        "id": "ritiri-fixture::TL-024",
+        "type": "L27",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-204",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 24,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "ritiri-fixture::TL-025",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-05@1",
+        "to": "ritiri-fixture::VFY-205",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 25
+      },
+      {
+        "id": "ritiri-fixture::TL-026",
+        "type": "L27",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-205",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 26,
+        "reason": "Base del piano di prodotto. Versione oggetto software da fissare in esecuzione"
+      },
+      {
+        "id": "ritiri-fixture::TL-027",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-01@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-101",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 27
+      },
+      {
+        "id": "ritiri-fixture::TL-028",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-101",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 28
+      },
+      {
+        "id": "ritiri-fixture::TL-029",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-101",
+        "to": "ritiri-fixture::EV-101",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 29
+      },
+      {
+        "id": "ritiri-fixture::TL-030",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-101",
+        "to": "ritiri-fixture::VR-101",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 30
+      },
+      {
+        "id": "ritiri-fixture::TL-031",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-101",
+        "to": "ritiri-fixture::VR-101",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 31
+      },
+      {
+        "id": "ritiri-fixture::TL-032",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-101",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 32
+      },
+      {
+        "id": "ritiri-fixture::TL-033",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-01@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-102",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 33
+      },
+      {
+        "id": "ritiri-fixture::TL-034",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-102",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 34
+      },
+      {
+        "id": "ritiri-fixture::TL-035",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-102",
+        "to": "ritiri-fixture::EV-102",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 35
+      },
+      {
+        "id": "ritiri-fixture::TL-036",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-102",
+        "to": "ritiri-fixture::VR-102",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 36
+      },
+      {
+        "id": "ritiri-fixture::TL-037",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-102",
+        "to": "ritiri-fixture::VR-102",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 37
+      },
+      {
+        "id": "ritiri-fixture::TL-038",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-102",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 38
+      },
+      {
+        "id": "ritiri-fixture::TL-039",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-02@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-103",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 39
+      },
+      {
+        "id": "ritiri-fixture::TL-040",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-103",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 40
+      },
+      {
+        "id": "ritiri-fixture::TL-041",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-103",
+        "to": "ritiri-fixture::EV-103",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 41
+      },
+      {
+        "id": "ritiri-fixture::TL-042",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-103",
+        "to": "ritiri-fixture::VR-103",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 42
+      },
+      {
+        "id": "ritiri-fixture::TL-043",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-103",
+        "to": "ritiri-fixture::VR-103",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 43
+      },
+      {
+        "id": "ritiri-fixture::TL-044",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-103",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 44
+      },
+      {
+        "id": "ritiri-fixture::TL-045",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-02@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-104",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 45
+      },
+      {
+        "id": "ritiri-fixture::TL-046",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-104",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 46
+      },
+      {
+        "id": "ritiri-fixture::TL-047",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-104",
+        "to": "ritiri-fixture::EV-104",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 47
+      },
+      {
+        "id": "ritiri-fixture::TL-048",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-104",
+        "to": "ritiri-fixture::VR-104",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 48
+      },
+      {
+        "id": "ritiri-fixture::TL-049",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-104",
+        "to": "ritiri-fixture::VR-104",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 49
+      },
+      {
+        "id": "ritiri-fixture::TL-050",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-104",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 50
+      },
+      {
+        "id": "ritiri-fixture::TL-051",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-105",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 51
+      },
+      {
+        "id": "ritiri-fixture::TL-052",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-105",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 52
+      },
+      {
+        "id": "ritiri-fixture::TL-053",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-105",
+        "to": "ritiri-fixture::EV-105",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 53
+      },
+      {
+        "id": "ritiri-fixture::TL-054",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-105",
+        "to": "ritiri-fixture::VR-105",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 54
+      },
+      {
+        "id": "ritiri-fixture::TL-055",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-105",
+        "to": "ritiri-fixture::VR-105",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 55
+      },
+      {
+        "id": "ritiri-fixture::TL-056",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-105",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 56
+      },
+      {
+        "id": "ritiri-fixture::TL-057",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-106",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 57
+      },
+      {
+        "id": "ritiri-fixture::TL-058",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-106",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 58
+      },
+      {
+        "id": "ritiri-fixture::TL-059",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-106",
+        "to": "ritiri-fixture::EV-106",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 59
+      },
+      {
+        "id": "ritiri-fixture::TL-060",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-106",
+        "to": "ritiri-fixture::VR-106",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 60
+      },
+      {
+        "id": "ritiri-fixture::TL-061",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-106",
+        "to": "ritiri-fixture::VR-106",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 61
+      },
+      {
+        "id": "ritiri-fixture::TL-062",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-106",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 62
+      },
+      {
+        "id": "ritiri-fixture::TL-063",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-107",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 63
+      },
+      {
+        "id": "ritiri-fixture::TL-064",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-107",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 64
+      },
+      {
+        "id": "ritiri-fixture::TL-065",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-107",
+        "to": "ritiri-fixture::EV-107",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 65
+      },
+      {
+        "id": "ritiri-fixture::TL-066",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-107",
+        "to": "ritiri-fixture::VR-107",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 66
+      },
+      {
+        "id": "ritiri-fixture::TL-067",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-107",
+        "to": "ritiri-fixture::VR-107",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 67
+      },
+      {
+        "id": "ritiri-fixture::TL-068",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-107",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 68
+      },
+      {
+        "id": "ritiri-fixture::TL-069",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-108",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 69
+      },
+      {
+        "id": "ritiri-fixture::TL-070",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-108",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 70
+      },
+      {
+        "id": "ritiri-fixture::TL-071",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-108",
+        "to": "ritiri-fixture::EV-108",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 71
+      },
+      {
+        "id": "ritiri-fixture::TL-072",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-108",
+        "to": "ritiri-fixture::VR-108",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 72
+      },
+      {
+        "id": "ritiri-fixture::TL-073",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-108",
+        "to": "ritiri-fixture::VR-108",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 73
+      },
+      {
+        "id": "ritiri-fixture::TL-074",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-108",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 74
+      },
+      {
+        "id": "ritiri-fixture::TL-075",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-109",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 75
+      },
+      {
+        "id": "ritiri-fixture::TL-076",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-109",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 76
+      },
+      {
+        "id": "ritiri-fixture::TL-077",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-109",
+        "to": "ritiri-fixture::EV-109",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 77
+      },
+      {
+        "id": "ritiri-fixture::TL-078",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-109",
+        "to": "ritiri-fixture::VR-109",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 78
+      },
+      {
+        "id": "ritiri-fixture::TL-079",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-109",
+        "to": "ritiri-fixture::VR-109",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 79
+      },
+      {
+        "id": "ritiri-fixture::TL-080",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-109",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 80
+      },
+      {
+        "id": "ritiri-fixture::TL-081",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-110",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 81
+      },
+      {
+        "id": "ritiri-fixture::TL-082",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-110",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 82
+      },
+      {
+        "id": "ritiri-fixture::TL-083",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-110",
+        "to": "ritiri-fixture::EV-110",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 83
+      },
+      {
+        "id": "ritiri-fixture::TL-084",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-110",
+        "to": "ritiri-fixture::VR-110",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 84
+      },
+      {
+        "id": "ritiri-fixture::TL-085",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-110",
+        "to": "ritiri-fixture::VR-110",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 85
+      },
+      {
+        "id": "ritiri-fixture::TL-086",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-110",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 86
+      },
+      {
+        "id": "ritiri-fixture::TL-087",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-111",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 87
+      },
+      {
+        "id": "ritiri-fixture::TL-088",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-111",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 88
+      },
+      {
+        "id": "ritiri-fixture::TL-089",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-111",
+        "to": "ritiri-fixture::EV-111",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 89
+      },
+      {
+        "id": "ritiri-fixture::TL-090",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-111",
+        "to": "ritiri-fixture::VR-111",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 90
+      },
+      {
+        "id": "ritiri-fixture::TL-091",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-111",
+        "to": "ritiri-fixture::VR-111",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 91
+      },
+      {
+        "id": "ritiri-fixture::TL-092",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-111",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 92
+      },
+      {
+        "id": "ritiri-fixture::TL-093",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-112",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 93
+      },
+      {
+        "id": "ritiri-fixture::TL-094",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-112",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 94
+      },
+      {
+        "id": "ritiri-fixture::TL-095",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-112",
+        "to": "ritiri-fixture::EV-112",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 95
+      },
+      {
+        "id": "ritiri-fixture::TL-096",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-112",
+        "to": "ritiri-fixture::VR-112",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 96
+      },
+      {
+        "id": "ritiri-fixture::TL-097",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-112",
+        "to": "ritiri-fixture::VR-112",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 97
+      },
+      {
+        "id": "ritiri-fixture::TL-098",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-112",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 98
+      },
+      {
+        "id": "ritiri-fixture::TL-099",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-03@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-113",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 99
+      },
+      {
+        "id": "ritiri-fixture::TL-100",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-113",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 100
+      },
+      {
+        "id": "ritiri-fixture::TL-101",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-113",
+        "to": "ritiri-fixture::EV-113",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 101
+      },
+      {
+        "id": "ritiri-fixture::TL-102",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-113",
+        "to": "ritiri-fixture::VR-113",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 102
+      },
+      {
+        "id": "ritiri-fixture::TL-103",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-113",
+        "to": "ritiri-fixture::VR-113",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 103
+      },
+      {
+        "id": "ritiri-fixture::TL-104",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-113",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 104
+      },
+      {
+        "id": "ritiri-fixture::TL-105",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-04@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-114",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 105
+      },
+      {
+        "id": "ritiri-fixture::TL-106",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-114",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 106
+      },
+      {
+        "id": "ritiri-fixture::TL-107",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-114",
+        "to": "ritiri-fixture::EV-114",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 107
+      },
+      {
+        "id": "ritiri-fixture::TL-108",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-114",
+        "to": "ritiri-fixture::VR-114",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 108
+      },
+      {
+        "id": "ritiri-fixture::TL-109",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-114",
+        "to": "ritiri-fixture::VR-114",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 109
+      },
+      {
+        "id": "ritiri-fixture::TL-110",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-114",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 110
+      },
+      {
+        "id": "ritiri-fixture::TL-111",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-04@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-115",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 111
+      },
+      {
+        "id": "ritiri-fixture::TL-112",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-115",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 112
+      },
+      {
+        "id": "ritiri-fixture::TL-113",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-115",
+        "to": "ritiri-fixture::EV-115",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 113
+      },
+      {
+        "id": "ritiri-fixture::TL-114",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-115",
+        "to": "ritiri-fixture::VR-115",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 114
+      },
+      {
+        "id": "ritiri-fixture::TL-115",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-115",
+        "to": "ritiri-fixture::VR-115",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 115
+      },
+      {
+        "id": "ritiri-fixture::TL-116",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-115",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 116
+      },
+      {
+        "id": "ritiri-fixture::TL-117",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-04@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-116",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 117
+      },
+      {
+        "id": "ritiri-fixture::TL-118",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-116",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 118
+      },
+      {
+        "id": "ritiri-fixture::TL-119",
+        "type": "L09",
+        "from": "ritiri-fixture::VFY-116",
+        "to": "ritiri-fixture::EV-116",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 119
+      },
+      {
+        "id": "ritiri-fixture::TL-120",
+        "type": "L10",
+        "from": "ritiri-fixture::EV-116",
+        "to": "ritiri-fixture::VR-116",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 120
+      },
+      {
+        "id": "ritiri-fixture::TL-121",
+        "type": "L11",
+        "from": "ritiri-fixture::VFY-116",
+        "to": "ritiri-fixture::VR-116",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 121
+      },
+      {
+        "id": "ritiri-fixture::TL-122",
+        "type": "L13",
+        "from": "ritiri-fixture::VR-116",
+        "to": "ritiri-fixture::GR-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 122
+      },
+      {
+        "id": "ritiri-fixture::TL-123",
+        "type": "L07",
+        "from": "ritiri-fixture::CA-DOC-05@WP-010/P01-R1",
+        "to": "ritiri-fixture::VFY-117",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 123
+      },
+      {
+        "id": "ritiri-fixture::TL-124",
+        "type": "L08",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::VFY-117",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 124
+      },
+      {
+        "id": "ritiri-fixture::TL-125",
+        "type": "L14",
+        "from": "ritiri-fixture::ART-001@1",
+        "to": "ritiri-fixture::SNAP-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 125
+      },
+      {
+        "id": "ritiri-fixture::TL-126",
+        "type": "L14",
+        "from": "ritiri-fixture::MAN-001@1",
+        "to": "ritiri-fixture::SNAP-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 126
+      },
+      {
+        "id": "ritiri-fixture::TL-127",
+        "type": "L14",
+        "from": "ritiri-fixture::ART-002@2",
+        "to": "ritiri-fixture::SNAP-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 127
+      },
+      {
+        "id": "ritiri-fixture::TL-128",
+        "type": "L14",
+        "from": "ritiri-fixture::GR-001",
+        "to": "ritiri-fixture::SNAP-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 128
+      },
+      {
+        "id": "ritiri-fixture::TL-129",
+        "type": "L14",
+        "from": "ritiri-fixture::VR-106",
+        "to": "ritiri-fixture::SNAP-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 129
+      },
+      {
+        "id": "ritiri-fixture::TL-130",
+        "type": "L15",
+        "from": "ritiri-fixture::SNAP-001",
+        "to": "ritiri-fixture::DC-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 130
+      },
+      {
+        "id": "ritiri-fixture::TL-131",
+        "type": "L12",
+        "from": "ritiri-fixture::VR-106",
+        "to": "ritiri-fixture::DC-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 131
+      },
+      {
+        "id": "ritiri-fixture::TL-132",
+        "type": "L24",
+        "from": "ritiri-fixture::VR-106",
+        "to": "ritiri-fixture::IMP-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 132
+      },
+      {
+        "id": "ritiri-fixture::TL-133",
+        "type": "L14",
+        "from": "ritiri-fixture::IMP-001",
+        "to": "ritiri-fixture::SNAP-001",
+        "scope": "Ritiri coordinati",
+        "owner": "IE simulato",
+        "order": 133
+      }
+    ]
+  }
+}

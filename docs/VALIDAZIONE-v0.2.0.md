@@ -1,5 +1,7 @@
 # Verifiche del branch di sviluppo
 
+Queste istruzioni conservano la configurazione revisionata di WP-009. Per il candidato corrente sul branch seguire [Validazione WP-010](VALIDAZIONE-WP-010.md), che esercita i casi storici con il registro delle identità aggiornato.
+
 Eseguire dalla radice con Python 3.10 o successivo, libreria standard. Su macOS e Linux usare `python3` se `python` non è disponibile.
 
 ```text

@@ -35,4 +35,4 @@ WP-008 ha superato la revisione indipendente e la Foundation è stata approvata.
 
 ## Sviluppo v0.2.0
 
-Il branch `development/v0.2.0` contiene la proposta Product Context Architecture di WP-009. P00 e G-000 rimangono gli elementi operativi adottati. [Roadmap](docs/ROADMAP-v0.2.0.md) · [Architettura documentale](artifacts/README.md) · [Verifiche di sviluppo](docs/VALIDAZIONE-v0.2.0.md)
+Sul branch `development/v0.2.0`, DEC-060 adotta la Product Context Architecture di WP-009. WP-010 consegna per revisione P01, lo standard PRD e G-001. [Roadmap](docs/ROADMAP-v0.2.0.md) · [Architettura documentale](artifacts/README.md) · [P01](protocols/P01-requirements-engineering.md) · [Validazione WP-010](docs/VALIDAZIONE-WP-010.md)

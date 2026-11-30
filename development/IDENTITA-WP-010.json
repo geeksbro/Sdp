@@ -1,0 +1,48 @@
+{
+  "P00": {
+    "state": "adopted",
+    "path": "protocols/P00-product-initiation.md",
+    "decision": "DEC-047"
+  },
+  "G-000": {
+    "state": "adopted",
+    "path": "protocols/p00/G0-CONCEPT-REVIEW.md",
+    "decision": "DEC-047"
+  },
+  "P01": {
+    "state": "candidate",
+    "path": "protocols/P01-requirements-engineering.md",
+    "decision": "DEC-060",
+    "revision": "WP-010/P01-R1"
+  },
+  "G-001": {
+    "state": "candidate",
+    "path": "protocols/p01/G001-REQUIREMENTS-REVIEW.md",
+    "decision": "DEC-060",
+    "revision": "WP-010/P01-R1"
+  },
+  "P02": {
+    "state": "reserved",
+    "source": "artifacts/INTERFACCE-P01-P04.md"
+  },
+  "G-002": {
+    "state": "reserved",
+    "source": "artifacts/INTERFACCE-P01-P04.md"
+  },
+  "P03": {
+    "state": "reserved",
+    "source": "artifacts/INTERFACCE-P01-P04.md"
+  },
+  "G-003": {
+    "state": "reserved",
+    "source": "artifacts/INTERFACCE-P01-P04.md"
+  },
+  "P04": {
+    "state": "reserved",
+    "source": "artifacts/INTERFACCE-P01-P04.md"
+  },
+  "G-004": {
+    "state": "reserved",
+    "source": "artifacts/INTERFACCE-P01-P04.md"
+  }
+}

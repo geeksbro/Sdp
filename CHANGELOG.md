@@ -4,6 +4,11 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.2.0 (sviluppo)
 
+### WP-010 — Requirements Engineering · 2026-11-30
+
+- Registrati in DEC-060 REVIEW PASSED e approvazione di WP-009, adozione dell’architettura comune nella baseline di sviluppo e mandato WP-010.
+- Consegnati per revisione P01, standard e template PRD, G-001, guida, interfacce, matrici, due dossier simulati e validazione riproducibile. [Rapporto WP-010](reports/REPORT-010-REQUIREMENTS-ENGINEERING.md)
+
 ### WP-009 — Product Context Architecture · 2026-11-30
 
 - Formalizzati il profilo comune, le fonti autorevoli, il contesto per gli agenti e la roadmap. Consegnati due esempi concettuali, le interfacce proposte e i riscontri per revisione. [Rapporto WP-009](reports/REPORT-009-PRODUCT-CONTEXT-ARCHITECTURE.md)

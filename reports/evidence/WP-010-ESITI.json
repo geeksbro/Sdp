@@ -1,0 +1,230 @@
+[
+  {
+    "id": "S01",
+    "scenario": "Mandato P01 efficace",
+    "expected": "A TE01 E1",
+    "observed": "A TE01 E1"
+  },
+  {
+    "id": "S02",
+    "scenario": "Mandato assente",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S03",
+    "scenario": "Vision non adottata",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S04",
+    "scenario": "Requisito con fonte legittima",
+    "expected": "STRUTTURA_PRD_VALIDA",
+    "observed": "STRUTTURA_PRD_VALIDA"
+  },
+  {
+    "id": "S05",
+    "scenario": "Requisito privo di fonte",
+    "expected": "REQUISITO_SENZA_FONTE",
+    "observed": "REQUISITO_SENZA_FONTE"
+  },
+  {
+    "id": "S06",
+    "scenario": "Obiettivo senza copertura",
+    "expected": "OBIETTIVO_NON_COPERTO",
+    "observed": "OBIETTIVO_NON_COPERTO"
+  },
+  {
+    "id": "S07",
+    "scenario": "Enunciato ambiguo accertato",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S08",
+    "scenario": "Duplicato accertato",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S09",
+    "scenario": "Contraddizione sul medesimo stato",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S10",
+    "scenario": "FR con criterio verificabile",
+    "expected": "SOSTENUTO",
+    "observed": "SOSTENUTO"
+  },
+  {
+    "id": "S11",
+    "scenario": "NFR con criterio verificabile",
+    "expected": "SOSTENUTO",
+    "observed": "SOSTENUTO"
+  },
+  {
+    "id": "S12",
+    "scenario": "Soglia arbitraria accertata",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S13",
+    "scenario": "Criterio di accettazione mancante",
+    "expected": "REQUISITO_INCOMPLETO",
+    "observed": "REQUISITO_INCOMPLETO"
+  },
+  {
+    "id": "S14",
+    "scenario": "Metodo qualitativo esplicito",
+    "expected": "SOSTENUTO",
+    "observed": "SOSTENUTO"
+  },
+  {
+    "id": "S15",
+    "scenario": "Piano di verifica senza esecuzione",
+    "expected": "STRUTTURA_PRD_VALIDA",
+    "observed": "STRUTTURA_PRD_VALIDA"
+  },
+  {
+    "id": "S16",
+    "scenario": "Piano presentato come verifica con esito",
+    "expected": "PIANO_CON_ESITO_INDEBITO",
+    "observed": "PIANO_CON_ESITO_INDEBITO"
+  },
+  {
+    "id": "S17",
+    "scenario": "Ipotesi presentata come fatto",
+    "expected": "IPOTESI_PRESENTATA_COME_FATTO",
+    "observed": "IPOTESI_PRESENTATA_COME_FATTO"
+  },
+  {
+    "id": "S18",
+    "scenario": "Preferenza elevata a vincolo",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S19",
+    "scenario": "Priorità equiparata a deroga",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S20",
+    "scenario": "Prescrizione di soluzione senza fonte",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S21",
+    "scenario": "Fattibilità indeterminata",
+    "expected": "DUBBIO",
+    "observed": "DUBBIO"
+  },
+  {
+    "id": "S22",
+    "scenario": "Cambia un requisito adottato",
+    "expected": "NUOVA_REVISIONE_GIUDIZI_DA_RIVALUTARE",
+    "observed": "NUOVA_REVISIONE_GIUDIZI_DA_RIVALUTARE"
+  },
+  {
+    "id": "S23",
+    "scenario": "Cambia un criterio di accettazione",
+    "expected": "NUOVA_REVISIONE_GIUDIZI_DA_RIVALUTARE",
+    "observed": "NUOVA_REVISIONE_GIUDIZI_DA_RIVALUTARE"
+  },
+  {
+    "id": "S24",
+    "scenario": "GR di versione obsoleta",
+    "expected": "GR_VERSIONE_OBSOLETA",
+    "observed": "GR_VERSIONE_OBSOLETA"
+  },
+  {
+    "id": "S25",
+    "scenario": "Propagazione di impatto oltre il PRD",
+    "expected": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO",
+    "observed": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO"
+  },
+  {
+    "id": "S26",
+    "scenario": "G-001 favorevole",
+    "expected": "AG07 PASS",
+    "observed": "AG07 PASS"
+  },
+  {
+    "id": "S27",
+    "scenario": "G-001 negativo con dubbio indipendente",
+    "expected": "AG02 FAIL",
+    "observed": "AG02 FAIL"
+  },
+  {
+    "id": "S28",
+    "scenario": "G-001 indeterminato, conflitto risolto",
+    "expected": "AG04 INDETERMINATE",
+    "observed": "AG04 INDETERMINATE"
+  },
+  {
+    "id": "S29",
+    "scenario": "Reviewer coinvolto nelle prove",
+    "expected": "N E3",
+    "observed": "N E3"
+  },
+  {
+    "id": "S30",
+    "scenario": "Tentativo di avvio P02 senza mandato",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S31",
+    "scenario": "Tentativo di implementazione senza mandato",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S32",
+    "scenario": "Reviewer indipendente",
+    "expected": "A TE07 E4",
+    "observed": "A TE07 E4"
+  },
+  {
+    "id": "S33",
+    "scenario": "Approver umano idoneo, proponente del bisogno",
+    "expected": "A TE09 E5",
+    "observed": "A TE09 E5"
+  },
+  {
+    "id": "S34",
+    "scenario": "Approver non umano",
+    "expected": "N E4",
+    "observed": "N E4"
+  },
+  {
+    "id": "S35",
+    "scenario": "Unico umano autore dei criteri",
+    "expected": "N E4",
+    "observed": "N E4"
+  },
+  {
+    "id": "S36",
+    "scenario": "Chiusura positiva con prove software pianificate",
+    "expected": "E6_POSITIVO_CON_PROVE_PRODOTTO_PIANIFICATE",
+    "observed": "E6_POSITIVO_CON_PROVE_PRODOTTO_PIANIFICATE"
+  },
+  {
+    "id": "S37",
+    "scenario": "Annullamento motivato dopo FAIL",
+    "expected": "E6_ANNULLATO_DOPO_AG02",
+    "observed": "E6_ANNULLATO_DOPO_AG02"
+  },
+  {
+    "id": "S38",
+    "scenario": "Delta formale privo di autorizzazione",
+    "expected": "CAMBIO_FORMALE_NON_AUTORIZZATO",
+    "observed": "CAMBIO_FORMALE_NON_AUTORIZZATO"
+  }
+]
