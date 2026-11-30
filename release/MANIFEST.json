@@ -1,11 +1,9 @@
 {
   "release": "v0.1.0 Foundation",
   "review_package": "SDP-0.1.0-WP-008-review.zip",
-  "publication": "ready for independent review; human approval and publication mandate required",
+  "publication": "approved by the Project Owner; final release gated on GitHub Actions",
   "metadata_decision": "DEC-053 for the historical metadata in the private destination only",
-  "proposed_destination": "https://github.com/geeksbro/Sdp",
-  "proposed_visibility": "private",
-  "license_decision": "pending Project Owner",
+  "license_decision": "all rights reserved by the Project Owner",
   "python_minimum": "3.10",
   "protocols": [
     "P00"
@@ -96,14 +94,14 @@
     ".github/workflows/foundation.yml": "6a60e51c5ff746b9ecf1e97e8b9cd44b8e57e58479d14d2c1d13e4ebf07e37f7",
     ".gitignore": "3b745125da2097ca3cfc9df5366e8943d51b13e1cb5c325755e0567b0cbc86ec",
     "AGENTS.md": "ed37776a378bd6f0f4a11a5f7402280bae5e65157129223a2a46923535091302",
-    "CHANGELOG.md": "59b3b6ef312105ea1957f624ce7832fee03d8617b4833e6bce8fdf0fe7e943f4",
+    "CHANGELOG.md": "aa2be81e9d6aac8e257a7b8255d587a4c918e79d2f6f4f88edb2903097232927",
     "CLAUDE.md": "0df66467c65fe9898b58d5f72b14748f2b473cb1baff05830423c146f229ca47",
-    "DECISIONS.md": "1731f5aad54e060dc701f7ed5a6ed7b4fc4f127d82a94053fe72a17624560309",
+    "DECISIONS.md": "f6d2ac071feb94d73e847f6a037cae5f13723b5ae2718cd8a186e2804478c255",
     "MASTER-PROTOCOL.md": "176ab1b32cf5d5ec71beac2130900ee85398a4fe8219cf65ee427deb75e59acb",
-    "PROJECT-STATUS.md": "c0ab5f5b3325d91857892828926e84fa37af72053b98e1764fc1b9dc7f7d808a",
-    "README.md": "9e564af8c581c77ba0982bd069a124ecd82f7a26d1d213716077f256380e945c",
+    "PROJECT-STATUS.md": "2a59b59f368bac380a919f4631577109d3fd07c044663d35c554c32f096e0741",
+    "README.md": "31fd5df0b09670f146bbe381375a83f4e12f77d6503b478d769a7e78667d894a",
     "docs/INTEGRAZIONE.md": "06a4c0d732361d4e395d8c89f0801a8af57c2fefb6eb8b4b9473bb651d50d0d5",
-    "docs/MACBOOK.md": "2b2c0b3a4a7ac8893ae547f3f86d705ccc1db7c032ee2814a3a42e7d582c5e32",
+    "docs/MACBOOK.md": "4662022f037add9aae9043f3f3d551c030e583f5cfc7d9c553845a46c87785fb",
     "docs/QUICK-START.md": "5246d7fe461445b7537759687936c59c1cdd5df7fdb88fde3a21cf2ad4aed943",
     "docs/ROADMAP.md": "1145699bb4b0d87732d53109b4e294a0bb9050e518e3836b5a9be5641e859203",
     "docs/VALIDAZIONE.md": "bfcdc5b787c48f0987d9f0af018cd50c915e931b7662fae882c17f20f8dc3fd3",
@@ -157,7 +155,7 @@
     "quality/checks/validate_model.py": "2c4c238fde32dd11e37293b62d31e6e879eff22a45edd59d96d6046f53e13597",
     "quality/examples/G-901-DOSSIER.md": "fc04bf324d77632f349a3dad3dd7092c6504569565b57c508a46717d3421b36a",
     "quality/examples/G-902-ARCHIVIO.md": "757993f5057b1b3d6b4d966adbf1faa05a29b7eff4e0ce9e5656d921877e8423",
-    "release/NOTES-v0.1.0.md": "90b01b5558fc33cb075623bfc712ff81cf5c94814a3d1b1f7d4dca0468c7bf26",
+    "release/NOTES-v0.1.0.md": "e7b09b9c037044710a64b8c747250e112a4094e7966958bd04662c96a4921bed",
     "reports/REPORT-001-REPOSITORY-INITIALIZATION.md": "352ab73f38a9ea3f707d9d84e6df27c2ffcd0fcce3f68440a1d6ac0749e040eb",
     "reports/REPORT-002-MASTER-PROTOCOL.md": "41c2154e41cb2b8ca8271c08306a5b2d49d369281994f0731ae8d89f293e21ef",
     "reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md": "055dfd5a46709d99ab7cbb32955d45480f005287404c97aef5523e3fab0ffe20",
@@ -204,5 +202,11 @@
     "work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md": "2cff26682b38d742d356d38f023938eed50ac6158276c12bdab2a7b213bc39f6",
     "work-packages/WP-007-PRODUCT-INITIATION.md": "90c49b34406921dc74681cba2b9d041fd203a374598890567ebbb58127ea8440",
     "work-packages/WP-008-FOUNDATION-VALIDATION.md": "57498e9357e85c845f8b944bc754b4219ed0063a8a5aeb7572361c458ff53619"
-  }
+  },
+  "release_title": "SDP v0.1.0 \u2014 Foundation",
+  "approval_decision": "DEC-054",
+  "approved_review_commit": "4c7ec732462c30bbdafcdac8868a649ef4cea935",
+  "approved_review_zip_sha256": "ed3964e9485c7baf387ec434a3ac31390f10331877a787a3567667dfe33b2fd1",
+  "destination": "https://github.com/geeksbro/Sdp",
+  "visibility": "private"
 }

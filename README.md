@@ -31,4 +31,4 @@ L’adozione in un progetto richiede un proprio atto del Project Owner e ogni at
 
 [Stato del progetto](PROJECT-STATUS.md) · [Mandati](work-packages/README.md) · [Modifiche](CHANGELOG.md) · [Istruzioni per agenti](AGENTS.md) · [Manifest](release/MANIFEST.json) · [Note v0.1.0](release/NOTES-v0.1.0.md)
 
-WP-008 attende revisione indipendente. DEC-053 chiude il rilievo sui metadati storici per `geeksbro/Sdp` privato. La pubblicazione richiede approvazione e mandato separati. [Rapporto WP-008](reports/REPORT-008-FOUNDATION-VALIDATION.md)
+WP-008 ha superato la revisione indipendente e la Foundation è stata approvata. DEC-054 autorizza la distribuzione `v0.1.0` nel repository privato `geeksbro/Sdp` alle condizioni di DEC-053. Tutti i diritti sono riservati. [Rapporto WP-008](reports/REPORT-008-FOUNDATION-VALIDATION.md)

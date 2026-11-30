@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### Approvazione e mandato di rilascio · 2026-11-30
+
+- Registrati REVIEW PASSED per WP-008, approvazione della Foundation e autorizzazione alla distribuzione privata della prima release in DEC-054. Le identità adottate e il pacchetto revisionato restano verificabili. [Note v0.1.0](release/NOTES-v0.1.0.md)
+
 ### WP-008 — Foundation Validation & Release Readiness · 2026-11-30
 
 - Consegna locale di audit integrato, esercitazioni, suite, manifest e guide di utilizzo. AN-008-01 blocca la pubblicazione in attesa della gestione del dato storico. [Rapporto](reports/REPORT-008-FOUNDATION-VALIDATION.md)

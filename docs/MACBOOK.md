@@ -1,6 +1,6 @@
 # Installazione e uso sul nuovo MacBook
 
-Questa guida presuppone la futura pubblicazione privata e l’accesso autorizzato. Prima della pubblicazione si può usare lo ZIP locale per ripetere i controlli documentali senza storia Git.
+Usa un account autorizzato al repository privato `geeksbro/Sdp`. Il tag `v0.1.0` fissa l’edizione Foundation verificata.
 
 1. Apri Terminale e verifica `git --version`. Se Git manca, usa una distribuzione dalla [guida ufficiale Git per macOS](https://git-scm.com/install/mac). SDP usa Git per il clone e la verifica delle adozioni.
 2. Dopo la pubblicazione, verifica l’accesso GitHub con l’account autorizzato al repository privato. Con GitHub CLI installata, usa i comandi sotto. Lascia al browser il login e al client la gestione delle credenziali. Usa la destinazione confermata nel mandato di rilascio. [Login GitHub CLI](https://cli.github.com/manual/gh_auth_login) · [Clone GitHub CLI](https://cli.github.com/manual/gh_repo_clone)
@@ -10,6 +10,8 @@ gh auth login --hostname github.com --web --git-protocol https
 gh auth status --hostname github.com
 gh repo clone geeksbro/Sdp
 cd Sdp
+git switch --detach v0.1.0
+git rev-parse 'v0.1.0^{commit}'
 git status --short
 ```
 
