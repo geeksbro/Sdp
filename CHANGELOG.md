@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### WP-006 — Evidence & Traceability System · 2026-11-30
+
+- Consegnati per revisione standard di identità, catalogo delle prove, relazioni, storia, analisi d’impatto, Decision Snapshot, template e handoff verificabile. [Rapporto WP-006](reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md)
+
 ### Adozione del Quality Gate System · 2026-11-30
 
 - Registrati REVIEW PASSED, approvazione WP-005, adozione del Quality Gate System 0.1.0 e autorizzazione WP-006. [Mandato del Project Owner](work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md#mandato-del-project-owner)

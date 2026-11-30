@@ -11,6 +11,6 @@ Un Work Package è un’unità di lavoro con mandato e criteri di accettazione p
 | WP-003-R1 | [Protocol Standard Refinement & Compliance Validation](WP-003-R1-PROTOCOL-STANDARD-REFINEMENT.md) | 0.1.0 (Foundation) | [Rapporto della revisione correttiva](../reports/REPORT-003-R1-PROTOCOL-STANDARD-REFINEMENT.md) |
 | WP-004 | [Lifecycle & State Machine](WP-004-LIFECYCLE-STATE-MACHINE.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-004-LIFECYCLE-STATE-MACHINE.md) |
 | WP-005 | [Quality Gate System](WP-005-QUALITY-GATE-SYSTEM.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-005-QUALITY-GATE-SYSTEM.md) |
-| WP-006 | [Evidence & Traceability System](WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) | 0.1.0 (Foundation) | In preparazione |
+| WP-006 | [Evidence & Traceability System](WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md) |
 
 Lo [stato del progetto](../PROJECT-STATUS.md) indica il Work Package corrente e il confine dell’autorizzazione.

@@ -1,0 +1,197 @@
+{
+  "datasets": {
+    "dossier": {
+      "expected": [
+        [
+          "D-02",
+          "Indice",
+          "2.0.0"
+        ],
+        [
+          "D-01",
+          "Registro",
+          "1.0.0"
+        ]
+      ],
+      "observed": [
+        [
+          "D-02",
+          "Indice",
+          "2.0.0"
+        ],
+        [
+          "D-01",
+          "Registro",
+          "1.0.0"
+        ]
+      ],
+      "sha256": "947f232865723aab18758a92e1e9eb73c7159c6d38af0b70bad39fcc4cb06df6"
+    },
+    "broken": {
+      "expected": [
+        [
+          "D-02",
+          "Indice",
+          "2.0.0"
+        ],
+        [
+          "D-01",
+          "Registro",
+          "1.0.0"
+        ]
+      ],
+      "observed": [
+        [
+          "D-02",
+          "Indice",
+          "2.0.0"
+        ],
+        [
+          "D-01",
+          "Registro",
+          "1.1.0"
+        ]
+      ],
+      "sha256": "daf6a8a346a37f161141be23a9ad7b0c0c19af6397e1a21cabae6dc82caa728a"
+    }
+  },
+  "graphs": {
+    "simple": {
+      "nodes": [
+        {"id":"dossier::P90@P90-ILL-2","kind":"SOURCE","ref":"protocols/examples/P90-dossier-documentale.md"},
+        {"id":"dossier::REQ-CORR@r1","kind":"REQUIREMENT","ref":"protocols/examples/P90-dossier-documentale.md","ready":true},
+        {"id":"dossier::P90/CA-01@P90-ILL-2","kind":"CRITERION","ref":"protocols/examples/P90-dossier-documentale.md"},
+        {"id":"dossier::M-ILL@r1","kind":"MANDATE","ref":"protocols/examples/P90-dossier-documentale.md","effective":true},
+        {"id":"dossier::WORK-DOSSIER","kind":"IMPLEMENTATION","ref":"evidence/examples/DOSSIER.md","actor":"IE-ILL"},
+        {"id":"dossier::ART-DOSSIER","kind":"ARTIFACT","ref":"evidence/examples/DOSSIER.md"},
+        {"id":"dossier::ART-DOSSIER@r1","kind":"ARTIFACT_VERSION","ref":"evidence/examples/FIXTURES.json"},
+        {"id":"dossier::ART-DOSSIER@r2","kind":"ARTIFACT_VERSION","ref":"evidence/examples/FIXTURES.json"},
+        {"id":"dossier::VFY-001","kind":"VERIFICATION","ref":"evidence/examples/DOSSIER.md","version":"dossier::ART-DOSSIER@r1","status":"EXECUTED","method":"fixture dossier","actor":"IE-ILL","reproducibility":"EXACT"},
+        {"id":"dossier::EV-01","kind":"EVIDENCE","ref":"evidence/examples/FIXTURES.json","type":"TEST_RESULT","version":"dossier::ART-DOSSIER@r1","producer":"IE-ILL","access":"OPEN","sufficient":true,"observed":{"rows":2,"divergences":0}},
+        {"id":"dossier::VR-001","kind":"RESULT","ref":"evidence/examples/DOSSIER.md","version":"dossier::ART-DOSSIER@r1","outcome":"PASS","observed":"2 rows agree","order":2},
+        {"id":"dossier::GR-901-01","kind":"GATE_RESULT","ref":"quality/examples/G-901-DOSSIER.md","definition":"G-901@0.1.0","version":"dossier::ART-DOSSIER@r1","guard":"PRO","outcome":"PASS"},
+        {"id":"dossier::SNAP-001","kind":"SNAPSHOT","ref":"evidence/examples/DOSSIER.md","pins":{"version":"dossier::ART-DOSSIER@r1","mandate":"dossier::M-ILL@r1","baseline":["DEC-019","DEC-026","DEC-031","DEC-036"],"state":"E2","revision":"sq-01"},"transition":"TE05","order":3,"guards":{"AUT":"V","LIB":"V","PRO":"V","NREV":"V","NAPR":"V"},"required_gates":["dossier::GR-901-01"]},
+        {"id":"dossier::DC-001","kind":"DECISION","ref":"evidence/examples/DOSSIER.md","transition":"TE05","role":"RA","actor":"RA-ILL","outcome":"AMMESSO"}
+      ],
+      "links": [
+        {"id":"dossier::TL-001","type":"L01","from":"dossier::P90@P90-ILL-2","to":"dossier::REQ-CORR@r1"},
+        {"id":"dossier::TL-002","type":"L02","from":"dossier::REQ-CORR@r1","to":"dossier::P90/CA-01@P90-ILL-2"},
+        {"id":"dossier::TL-003","type":"L03","from":"dossier::REQ-CORR@r1","to":"dossier::WORK-DOSSIER"},
+        {"id":"dossier::TL-004","type":"L04","from":"dossier::M-ILL@r1","to":"dossier::WORK-DOSSIER"},
+        {"id":"dossier::TL-005","type":"L05","from":"dossier::WORK-DOSSIER","to":"dossier::ART-DOSSIER@r1"},
+        {"id":"dossier::TL-006","type":"L05","from":"dossier::WORK-DOSSIER","to":"dossier::ART-DOSSIER@r2"},
+        {"id":"dossier::TL-007","type":"L06","from":"dossier::ART-DOSSIER","to":"dossier::ART-DOSSIER@r1"},
+        {"id":"dossier::TL-008","type":"L06","from":"dossier::ART-DOSSIER","to":"dossier::ART-DOSSIER@r2"},
+        {"id":"dossier::TL-009","type":"L07","from":"dossier::P90/CA-01@P90-ILL-2","to":"dossier::VFY-001"},
+        {"id":"dossier::TL-010","type":"L08","from":"dossier::ART-DOSSIER@r1","to":"dossier::VFY-001"},
+        {"id":"dossier::TL-011","type":"L09","from":"dossier::VFY-001","to":"dossier::EV-01"},
+        {"id":"dossier::TL-012","type":"L10","from":"dossier::EV-01","to":"dossier::VR-001"},
+        {"id":"dossier::TL-013","type":"L11","from":"dossier::VFY-001","to":"dossier::VR-001"},
+        {"id":"dossier::TL-014","type":"L13","from":"dossier::VR-001","to":"dossier::GR-901-01"},
+        {"id":"dossier::TL-015","type":"L14","from":"dossier::GR-901-01","to":"dossier::SNAP-001"},
+        {"id":"dossier::TL-016","type":"L14","from":"dossier::M-ILL@r1","to":"dossier::SNAP-001"},
+        {"id":"dossier::TL-017","type":"L14","from":"dossier::P90@P90-ILL-2","to":"dossier::SNAP-001"},
+        {"id":"dossier::TL-018","type":"L14","from":"dossier::ART-DOSSIER@r1","to":"dossier::SNAP-001"},
+        {"id":"dossier::TL-019","type":"L15","from":"dossier::SNAP-001","to":"dossier::DC-001"}
+      ],
+      "focus": {"decision":"dossier::DC-001","snapshot":"dossier::SNAP-001","result":"dossier::VR-001","verification":"dossier::VFY-001","version":"dossier::ART-DOSSIER@r1","alternative":"dossier::ART-DOSSIER@r2","source":"dossier::P90@P90-ILL-2"},
+      "current": {"version":"dossier::ART-DOSSIER@r1","mandate":"dossier::M-ILL@r1","baseline":["DEC-019","DEC-026","DEC-031","DEC-036"],"state":"E2","revision":"sq-01"},
+      "events": [],
+      "reuses": []
+    },
+    "complex": {
+      "nodes": [
+        {"id":"archive::F-ARC@1.0.0","kind":"SOURCE","ref":"quality/examples/G-902-ARCHIVIO.md"},
+        {"id":"archive::REQ-ARCHIVE@r1","kind":"REQUIREMENT","ref":"quality/examples/G-902-ARCHIVIO.md","ready":true},
+        {"id":"archive::CA-01@F-ARC-1.0.0","kind":"CRITERION","ref":"quality/examples/G-902-ARCHIVIO.md"},
+        {"id":"archive::CA-02@F-ARC-1.0.0","kind":"CRITERION","ref":"quality/examples/G-902-ARCHIVIO.md"},
+        {"id":"archive::M-ARC-01@r1","kind":"MANDATE","ref":"quality/examples/G-902-ARCHIVIO.md","effective":true},
+        {"id":"archive::WORK-ARCHIVE","kind":"IMPLEMENTATION","ref":"evidence/examples/HANDOFF.md","actor":"IE-ARC"},
+        {"id":"archive::ART-ARCHIVE","kind":"ARTIFACT","ref":"evidence/examples/HANDOFF.md"},
+        {"id":"archive::ART-ARCHIVE@r1","kind":"ARTIFACT_VERSION","ref":"evidence/examples/HANDOFF.md"},
+        {"id":"archive::ART-ARCHIVE@r2","kind":"ARTIFACT_VERSION","ref":"quality/examples/G-902-ARCHIVIO.md"},
+        {"id":"archive::K17@r1","kind":"ARTIFACT_VERSION","ref":"quality/examples/G-902-ARCHIVIO.md","imported":true,"mandate":"archive::M-ARC-01@r1"},
+        {"id":"archive::K17","kind":"ARTIFACT","ref":"quality/examples/G-902-ARCHIVIO.md"},
+        {"id":"archive::CH-001","kind":"CHANGE","ref":"evidence/examples/HANDOFF.md","before":"archive::ART-ARCHIVE@r1","after":"archive::ART-ARCHIVE@r2","reason":"Nuova confezione dei testi con manifesto versionato"},
+        {"id":"archive::VFY-ARC-01","kind":"VERIFICATION","ref":"evidence/examples/HANDOFF.md","version":"archive::ART-ARCHIVE@r2","status":"EXECUTED","method":"confronto inventario","actor":"IE-ARC","reproducibility":"DOCUMENTARY"},
+        {"id":"archive::VFY-ARC-02","kind":"VERIFICATION","ref":"evidence/examples/HANDOFF.md","version":"archive::ART-ARCHIVE@r2","status":"EXECUTED","method":"confronto lingua","actor":"IE-ARC","reproducibility":"DOCUMENTARY"},
+        {"id":"archive::EV-ARC-01","kind":"EVIDENCE","ref":"quality/examples/G-902-ARCHIVIO.md","type":"OBSERVATION","version":"archive::ART-ARCHIVE@r2","producer":"IE-ARC","access":"OPEN","sufficient":true,"observed":"due file coincidenti"},
+        {"id":"archive::EV-ARC-02","kind":"EVIDENCE","ref":"quality/examples/G-902-ARCHIVIO.md","type":"OBSERVATION","version":"archive::ART-ARCHIVE@r2","producer":"IE-ARC","access":"OPEN","sufficient":true,"observed":"lingua assente nella riga T2"},
+        {"id":"archive::VR-ARC-01","kind":"RESULT","ref":"evidence/examples/HANDOFF.md","version":"archive::ART-ARCHIVE@r2","outcome":"PASS","order":3},
+        {"id":"archive::R-ARC-02","kind":"RESULT","ref":"evidence/examples/HANDOFF.md","version":"archive::ART-ARCHIVE@r2","outcome":"FAIL","order":3},
+        {"id":"archive::RISK-ARC-1","kind":"RISK","ref":"quality/examples/G-902-ARCHIVIO.md","accepted":true,"authority":"PO","order":2},
+        {"id":"archive::I-ARC-02","kind":"IMPEDIMENT","ref":"quality/examples/G-902-ARCHIVIO.md","status":"I1","resolution":{"type":"EXCEPTIONAL","actor":"RA","proof":"archive::EV-COMP-02","order":4}},
+        {"id":"archive::I-ARC-04","kind":"IMPEDIMENT","ref":"evidence/examples/HANDOFF.md","status":"I0","cause":"Ricezione della dipendenza di consegna ancora da accertare","scope":"E-ARC-17"},
+        {"id":"archive::W-ARC-02","kind":"WAIVER","ref":"quality/examples/G-902-ARCHIVIO.md","version":"archive::ART-ARCHIVE@r2","source":"F-ARC §X","preventive":true,"admissible":true,"authority":"AP","issued":1,"risk":"archive::RISK-ARC-1","compensation":"archive::VR-COMP-02","resolution":"archive::I-ARC-02","acceptance":{"role":"AP","transition":"TE08","version":"archive::ART-ARCHIVE@r2","ref":"ACC-ARC-08","order":5},"start":2,"end":9},
+        {"id":"archive::RV-ARC-17","kind":"REVIEW","ref":"quality/examples/G-902-ARCHIVIO.md","version":"archive::ART-ARCHIVE@r2","role":"RV","outcome":"ADEQUATE"},
+        {"id":"archive::GR-902-01","kind":"GATE_RESULT","ref":"quality/examples/G-902-ARCHIVIO.md","definition":"G-902@0.1.0","version":"archive::ART-ARCHIVE@r2","guard":"PRO","outcome":"PASS_WITH_EXCEPTION","waiver":"archive::W-ARC-02"},
+        {"id":"archive::GR-903-01","kind":"GATE_RESULT","ref":"evidence/examples/HANDOFF.md","definition":"G-903@0.1.0","version":"archive::ART-ARCHIVE@r2","guard":"PRO","outcome":"PASS","scope_reason":"Inventario d’ingresso accertato"},
+        {"id":"archive::GR-904-01","kind":"GATE_RESULT","ref":"evidence/examples/HANDOFF.md","definition":"G-904@0.1.0","version":"archive::ART-ARCHIVE@r2","guard":"PRO","outcome":"NOT_APPLICABLE","basis":"Nel ramo TESTI il criterio aggiuntivo per immagini è inattivo"},
+        {"id":"archive::SNAP-902-01","kind":"SNAPSHOT","ref":"evidence/examples/HANDOFF.md","pins":{"version":"archive::ART-ARCHIVE@r2","mandate":"archive::M-ARC-01@r1","baseline":["DEC-019","DEC-026","DEC-031","DEC-036"],"state":"E3","revision":"sq-902-1"},"transition":"TE08","order":6,"guards":{"AUT":"V","LIB":"F","PRO":"V","REV":"V","RIV":"V","NAPR":"V"},"required_gates":["archive::GR-902-01","archive::GR-903-01","archive::GR-904-01"],"gate_selection":"F-ARC TESTI, GR-902/903 pertinenti, GR-904 con esclusione documentata"},
+        {"id":"archive::DC-ARC-08","kind":"DECISION","ref":"evidence/examples/HANDOFF.md","transition":"TE08","role":"RA","actor":"RA-ARC","outcome":"NEGATO"},
+        {"id":"archive::OBS-ARC-01","kind":"OBSERVATION","ref":"evidence/examples/HANDOFF.md","version":"archive::ART-ARCHIVE@r2","value":"Nota di lettura registrata con refuso","order":3},
+        {"id":"archive::CA-COMP-02@F-ARC-1.0.0","kind":"CRITERION","ref":"quality/examples/G-902-ARCHIVIO.md"},
+        {"id":"archive::VFY-COMP-02","kind":"VERIFICATION","ref":"quality/examples/G-902-ARCHIVIO.md","version":"archive::ART-ARCHIVE@r2","status":"EXECUTED","method":"confronto compensativo K17","actor":"IE-ARC","reproducibility":"DOCUMENTARY"},
+        {"id":"archive::EV-COMP-02","kind":"EVIDENCE","ref":"quality/examples/G-902-ARCHIVIO.md","type":"OBSERVATION","version":"archive::ART-ARCHIVE@r2","producer":"IE-ARC","access":"OPEN","sufficient":true,"observed":["T2","A-17/r2","nota.md","it"]},
+        {"id":"archive::VR-COMP-02","kind":"RESULT","ref":"quality/examples/G-902-ARCHIVIO.md","version":"archive::ART-ARCHIVE@r2","outcome":"PASS","order":3}
+      ],
+      "links": [
+        {"id":"archive::TL-001","type":"L01","from":"archive::F-ARC@1.0.0","to":"archive::REQ-ARCHIVE@r1"},
+        {"id":"archive::TL-002","type":"L02","from":"archive::REQ-ARCHIVE@r1","to":"archive::CA-01@F-ARC-1.0.0"},
+        {"id":"archive::TL-003","type":"L02","from":"archive::REQ-ARCHIVE@r1","to":"archive::CA-02@F-ARC-1.0.0"},
+        {"id":"archive::TL-004","type":"L03","from":"archive::REQ-ARCHIVE@r1","to":"archive::WORK-ARCHIVE"},
+        {"id":"archive::TL-005","type":"L04","from":"archive::M-ARC-01@r1","to":"archive::WORK-ARCHIVE"},
+        {"id":"archive::TL-006","type":"L05","from":"archive::WORK-ARCHIVE","to":"archive::ART-ARCHIVE@r1"},
+        {"id":"archive::TL-007","type":"L05","from":"archive::WORK-ARCHIVE","to":"archive::ART-ARCHIVE@r2"},
+        {"id":"archive::TL-008","type":"L06","from":"archive::ART-ARCHIVE","to":"archive::ART-ARCHIVE@r1"},
+        {"id":"archive::TL-009","type":"L06","from":"archive::ART-ARCHIVE","to":"archive::ART-ARCHIVE@r2"},
+        {"id":"archive::TL-010","type":"L06","from":"archive::K17","to":"archive::K17@r1"},
+        {"id":"archive::TL-011","type":"L07","from":"archive::CA-01@F-ARC-1.0.0","to":"archive::VFY-ARC-01"},
+        {"id":"archive::TL-012","type":"L07","from":"archive::CA-02@F-ARC-1.0.0","to":"archive::VFY-ARC-02"},
+        {"id":"archive::TL-013","type":"L08","from":"archive::ART-ARCHIVE@r2","to":"archive::VFY-ARC-01"},
+        {"id":"archive::TL-014","type":"L08","from":"archive::ART-ARCHIVE@r2","to":"archive::VFY-ARC-02"},
+        {"id":"archive::TL-015","type":"L09","from":"archive::VFY-ARC-01","to":"archive::EV-ARC-01"},
+        {"id":"archive::TL-016","type":"L09","from":"archive::VFY-ARC-02","to":"archive::EV-ARC-02"},
+        {"id":"archive::TL-017","type":"L10","from":"archive::EV-ARC-01","to":"archive::VR-ARC-01"},
+        {"id":"archive::TL-018","type":"L10","from":"archive::EV-ARC-02","to":"archive::R-ARC-02"},
+        {"id":"archive::TL-019","type":"L11","from":"archive::VFY-ARC-01","to":"archive::VR-ARC-01"},
+        {"id":"archive::TL-020","type":"L11","from":"archive::VFY-ARC-02","to":"archive::R-ARC-02"},
+        {"id":"archive::TL-021","type":"L13","from":"archive::VR-ARC-01","to":"archive::GR-902-01"},
+        {"id":"archive::TL-022","type":"L13","from":"archive::R-ARC-02","to":"archive::GR-902-01"},
+        {"id":"archive::TL-023","type":"L13","from":"archive::VR-ARC-01","to":"archive::GR-903-01"},
+        {"id":"archive::TL-024","type":"L14","from":"archive::GR-902-01","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-025","type":"L14","from":"archive::GR-903-01","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-026","type":"L14","from":"archive::GR-904-01","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-027","type":"L14","from":"archive::F-ARC@1.0.0","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-028","type":"L14","from":"archive::M-ARC-01@r1","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-029","type":"L14","from":"archive::ART-ARCHIVE@r2","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-030","type":"L14","from":"archive::RV-ARC-17","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-031","type":"L14","from":"archive::W-ARC-02","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-032","type":"L14","from":"archive::RISK-ARC-1","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-033","type":"L14","from":"archive::I-ARC-02","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-034","type":"L14","from":"archive::I-ARC-04","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-035","type":"L15","from":"archive::SNAP-902-01","to":"archive::DC-ARC-08"},
+        {"id":"archive::TL-036","type":"L17","from":"archive::CH-001","to":"archive::ART-ARCHIVE@r2"},
+        {"id":"archive::TL-037","type":"L19","from":"archive::W-ARC-02","to":"archive::R-ARC-02"},
+        {"id":"archive::TL-038","type":"L20","from":"archive::RISK-ARC-1","to":"archive::W-ARC-02"},
+        {"id":"archive::TL-039","type":"L21","from":"archive::RV-ARC-17","to":"archive::ART-ARCHIVE@r2"},
+        {"id":"archive::TL-040","type":"L24","from":"archive::R-ARC-02","to":"archive::I-ARC-02"},
+        {"id":"archive::TL-041","type":"L27","from":"archive::K17@r1","to":"archive::VFY-ARC-01"},
+        {"id":"archive::TL-042","type":"L27","from":"archive::K17@r1","to":"archive::VFY-ARC-02"},
+        {"id":"archive::TL-043","type":"L02","from":"archive::REQ-ARCHIVE@r1","to":"archive::CA-COMP-02@F-ARC-1.0.0"},
+        {"id":"archive::TL-044","type":"L07","from":"archive::CA-COMP-02@F-ARC-1.0.0","to":"archive::VFY-COMP-02"},
+        {"id":"archive::TL-045","type":"L08","from":"archive::ART-ARCHIVE@r2","to":"archive::VFY-COMP-02"},
+        {"id":"archive::TL-046","type":"L09","from":"archive::VFY-COMP-02","to":"archive::EV-COMP-02"},
+        {"id":"archive::TL-047","type":"L10","from":"archive::EV-COMP-02","to":"archive::VR-COMP-02"},
+        {"id":"archive::TL-048","type":"L11","from":"archive::VFY-COMP-02","to":"archive::VR-COMP-02"},
+        {"id":"archive::TL-049","type":"L14","from":"archive::VR-COMP-02","to":"archive::SNAP-902-01"},
+        {"id":"archive::TL-050","type":"L27","from":"archive::K17@r1","to":"archive::VFY-COMP-02"}
+      ],
+      "focus": {"decision":"archive::DC-ARC-08","snapshot":"archive::SNAP-902-01","result":"archive::R-ARC-02","version":"archive::ART-ARCHIVE@r2","source":"archive::F-ARC@1.0.0","waiver":"archive::W-ARC-02","first":"archive::VR-ARC-01","second":"archive::R-ARC-02"},
+      "current": {"version":"archive::ART-ARCHIVE@r2","mandate":"archive::M-ARC-01@r1","baseline":["DEC-019","DEC-026","DEC-031","DEC-036"],"state":"E3","revision":"sq-902-1"},
+      "events": [],
+      "reuses": [],
+      "handoff": {"id":"archive::HF-001","objective":"Verificare la dipendenza di consegna e preparare l’eventuale ripresa di E-ARC-17","execution":"E-ARC-17","snapshot":"archive::SNAP-902-01","decision":"archive::DC-ARC-08","mandate":"archive::M-ARC-01@r1","baseline":["DEC-019","DEC-026","DEC-031","DEC-036"],"state":"E3","version":"archive::ART-ARCHIVE@r2","verified":["archive::VR-ARC-01","archive::R-ARC-02","archive::VR-COMP-02"],"open":["archive::I-ARC-04"],"limit":"Sono disponibili dati fittizi e la verifica documentale, non un’autorizzazione effettiva","role":"IE","allowed":"Verifica correttiva della dipendenza nel perimetro già assegnato","transition":"TE17","authority":"RA","conditions":["AUT","RIP","APER"],"evidence":["archive::EV-ARC-01","archive::EV-ARC-02","archive::EV-COMP-02"],"history":["archive::W-ARC-02","archive::RV-ARC-17"]}
+    }
+  }
+}
