@@ -4,6 +4,11 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.2.0 (sviluppo)
 
+### WP-011 — Experience Design · 2026-11-30
+
+- Registrati REVIEW PASSED e approvazione WP-010. DEC-066 adotta P01, lo standard PRD e G-001 nella baseline di sviluppo e autorizza WP-011.
+- Consegnati per revisione P02, Application Flow, Design System, G-002, due dossier simulati, integrazione LC/ETS, riscontro OBS-020 e strumenti di validazione. [Rapporto](reports/REPORT-011-EXPERIENCE-DESIGN.md)
+
 ### WP-010 — Requirements Engineering · 2026-11-30
 
 - Registrati in DEC-060 REVIEW PASSED e approvazione di WP-009, adozione dell’architettura comune nella baseline di sviluppo e mandato WP-010.

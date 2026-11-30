@@ -16,7 +16,8 @@ Un Work Package è un’unità di lavoro con mandato e criteri di accettazione p
 | WP-008 | [Foundation Validation & Release Readiness](WP-008-FOUNDATION-VALIDATION.md) | 0.1.0 (Foundation) | [Rapporto di validazione](../reports/REPORT-008-FOUNDATION-VALIDATION.md) |
 | WP-009 | [Product Context Architecture](WP-009-PRODUCT-CONTEXT-ARCHITECTURE.md) | 0.2.0 (sviluppo) | [Rapporto di implementazione](../reports/REPORT-009-PRODUCT-CONTEXT-ARCHITECTURE.md) |
 | WP-010 | [P01 — Requirements Engineering](WP-010-REQUIREMENTS-ENGINEERING.md) | 0.2.0 (sviluppo) | [Rapporto di implementazione](../reports/REPORT-010-REQUIREMENTS-ENGINEERING.md) |
+| WP-011 | [P02 — Experience Design](WP-011-EXPERIENCE-DESIGN.md) | 0.2.0 (sviluppo) | [Rapporto di implementazione](../reports/REPORT-011-EXPERIENCE-DESIGN.md) |
 
 Lo [stato del progetto](../PROJECT-STATUS.md) indica il Work Package corrente e il confine dell’autorizzazione.
 
-I WP-011–014 figurano nella [roadmap v0.2.0](../docs/ROADMAP-v0.2.0.md) come pianificati e richiedono i rispettivi mandati.
+I WP-012–014 figurano nella [roadmap v0.2.0](../docs/ROADMAP-v0.2.0.md) come pianificati e richiedono i rispettivi mandati.

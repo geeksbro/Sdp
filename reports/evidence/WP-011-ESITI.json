@@ -1,0 +1,308 @@
+[
+  {
+    "id": "S01",
+    "scenario": "Mandato P02 efficace",
+    "expected": "A TE01 E1",
+    "observed": "A TE01 E1"
+  },
+  {
+    "id": "S02",
+    "scenario": "Mandato assente",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S03",
+    "scenario": "PRD non adottato, caso B storico",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S04",
+    "scenario": "Versione PRD obsoleta",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S05",
+    "scenario": "Requisito senza copertura",
+    "expected": "REQ_COMPORTAMENTALE_SCOPERTO",
+    "observed": "REQ_COMPORTAMENTALE_SCOPERTO"
+  },
+  {
+    "id": "S06",
+    "scenario": "Superficie senza motivazione",
+    "expected": "SUPERFICIE_NON_MOTIVATA",
+    "observed": "SUPERFICIE_NON_MOTIVATA"
+  },
+  {
+    "id": "S07",
+    "scenario": "Flusso ordinario completo",
+    "expected": "LIST→LOAD→READ→LIST",
+    "observed": "LIST→LOAD→READ→LIST"
+  },
+  {
+    "id": "S08",
+    "scenario": "Alternativa per turno assente",
+    "expected": "LIST→LOAD→MISSING→LIST",
+    "observed": "LIST→LOAD→MISSING→LIST"
+  },
+  {
+    "id": "S09",
+    "scenario": "Stato vuoto con informazione distinta",
+    "expected": "STATO_VUOTO_RISOLTO",
+    "observed": "STATO_VUOTO_RISOLTO"
+  },
+  {
+    "id": "S10",
+    "scenario": "Attesa precede la lettura",
+    "expected": "LIST→LOAD→READ→LIST",
+    "observed": "LIST→LOAD→READ→LIST"
+  },
+  {
+    "id": "S11",
+    "scenario": "Errore di orari",
+    "expected": "ERRORE_RISOLTO",
+    "observed": "ERRORE_RISOLTO"
+  },
+  {
+    "id": "S12",
+    "scenario": "Recupero da errore",
+    "expected": "READ→EDIT→INVALID→EDIT→READ",
+    "observed": "READ→EDIT→INVALID→EDIT→READ"
+  },
+  {
+    "id": "S13",
+    "scenario": "Salva offline",
+    "expected": "OFFLINE_RISOLTO",
+    "observed": "OFFLINE_RISOLTO"
+  },
+  {
+    "id": "S14",
+    "scenario": "Permesso negato e ritorno",
+    "expected": "DRIVER→DENIED→DRIVER",
+    "observed": "DRIVER→DENIED→DRIVER"
+  },
+  {
+    "id": "S15",
+    "scenario": "Interruzione e ripristino",
+    "expected": "EDIT→INTERRUPT→RESTORE→LIST",
+    "observed": "EDIT→INTERRUPT→RESTORE→LIST"
+  },
+  {
+    "id": "S16",
+    "scenario": "Invio irreversibile con conferma e alternativa",
+    "expected": "PROTEZIONE_RISOLTA",
+    "observed": "PROTEZIONE_RISOLTA"
+  },
+  {
+    "id": "S17",
+    "scenario": "Interazione ripetuta con singolo effetto",
+    "expected": "RIPETIZIONE_RISOLTA",
+    "observed": "RIPETIZIONE_RISOLTA"
+  },
+  {
+    "id": "S18",
+    "scenario": "Navigazione senza uscita valida",
+    "expected": "NAVIGAZIONE_SENZA_USCITA",
+    "observed": "NAVIGAZIONE_SENZA_USCITA"
+  },
+  {
+    "id": "S19",
+    "scenario": "Stato applicabile non definito",
+    "expected": "STATO_NON_DEFINITO",
+    "observed": "STATO_NON_DEFINITO"
+  },
+  {
+    "id": "S20",
+    "scenario": "Interazione incompatibile con PRD",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S21",
+    "scenario": "Token semantico valido",
+    "expected": "DS_STRUTTURA_VALIDA",
+    "observed": "DS_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S22",
+    "scenario": "Alias verso token inesistente",
+    "expected": "TOKEN_INESISTENTE",
+    "observed": "TOKEN_INESISTENTE"
+  },
+  {
+    "id": "S23",
+    "scenario": "Alias in ciclo",
+    "expected": "CICLO_TOKEN",
+    "observed": "CICLO_TOKEN"
+  },
+  {
+    "id": "S24",
+    "scenario": "Componente privo di responsabilità",
+    "expected": "COMPONENTE_SENZA_RESPONSABILITA",
+    "observed": "COMPONENTE_SENZA_RESPONSABILITA"
+  },
+  {
+    "id": "S25",
+    "scenario": "Variante incoerente",
+    "expected": "VARIANTE_INCOERENTE",
+    "observed": "VARIANTE_INCOERENTE"
+  },
+  {
+    "id": "S26",
+    "scenario": "Duplicazione di responsabilità di componente",
+    "expected": "COMPONENTE_DUPLICATO",
+    "observed": "COMPONENTE_DUPLICATO"
+  },
+  {
+    "id": "S27",
+    "scenario": "Tema alternativo incompleto",
+    "expected": "TEMA_INCOMPLETO",
+    "observed": "TEMA_INCOMPLETO"
+  },
+  {
+    "id": "S28",
+    "scenario": "Regola di accessibilità mancante",
+    "expected": "REGOLA_ACCESSIBILITA_MANCANTE",
+    "observed": "REGOLA_ACCESSIBILITA_MANCANTE"
+  },
+  {
+    "id": "S29",
+    "scenario": "Feedback affidato solamente al colore",
+    "expected": "SEGNALE_SOLO_COLORE",
+    "observed": "SEGNALE_SOLO_COLORE"
+  },
+  {
+    "id": "S30",
+    "scenario": "Finalità Motion documentata",
+    "expected": "DS_STRUTTURA_VALIDA",
+    "observed": "DS_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S31",
+    "scenario": "Nuova azione interrompe animazione",
+    "expected": "INTERRUZIONE_MOTION_RISOLTA",
+    "observed": "INTERRUZIONE_MOTION_RISOLTA"
+  },
+  {
+    "id": "S32",
+    "scenario": "Profilo ridotto documentato",
+    "expected": "DS_STRUTTURA_VALIDA",
+    "observed": "DS_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S33",
+    "scenario": "Cambio di requisito adottato rende la base obsoleta",
+    "expected": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO",
+    "observed": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO"
+  },
+  {
+    "id": "S34",
+    "scenario": "Cambio di token condiviso",
+    "expected": "ALIAS_COMPONENTI_SUPERFICI_PROVE_DA_RIVALUTARE",
+    "observed": "ALIAS_COMPONENTI_SUPERFICI_PROVE_DA_RIVALUTARE"
+  },
+  {
+    "id": "S35",
+    "scenario": "Impatto trasversale WP-009 da Flow",
+    "expected": "FLOW->DATA,DS,PLAN,TRD; RIESAME; STORICO_INTEGRO",
+    "observed": "FLOW->DATA,DS,PLAN,TRD; RIESAME; STORICO_INTEGRO"
+  },
+  {
+    "id": "S36",
+    "scenario": "G-002 favorevole",
+    "expected": "AG07 PASS",
+    "observed": "AG07 PASS"
+  },
+  {
+    "id": "S37",
+    "scenario": "G-002 negativo",
+    "expected": "AG02 FAIL",
+    "observed": "AG02 FAIL"
+  },
+  {
+    "id": "S38",
+    "scenario": "G-002 indeterminato per riscontro ignoto",
+    "expected": "AG04 INDETERMINATE",
+    "observed": "AG04 INDETERMINATE"
+  },
+  {
+    "id": "S39",
+    "scenario": "Reviewer in conflitto con la prova",
+    "expected": "N E3",
+    "observed": "N E3"
+  },
+  {
+    "id": "S40",
+    "scenario": "P03 senza mandato proprio",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S41",
+    "scenario": "Implementazione senza mandato proprio",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S42",
+    "scenario": "Chiusura documentale con piani pendenti",
+    "expected": "E6_POSITIVO_CON_PROVE_FUTURE",
+    "observed": "E6_POSITIVO_CON_PROVE_FUTURE"
+  },
+  {
+    "id": "S43",
+    "scenario": "PRD B corretto con atto e base distinti",
+    "expected": "A TE01 E1",
+    "observed": "A TE01 E1"
+  },
+  {
+    "id": "S44",
+    "scenario": "Annullamento P02 dopo il FAIL",
+    "expected": "E6_ANNULLATO_DOPO_FAIL",
+    "observed": "E6_ANNULLATO_DOPO_FAIL"
+  },
+  {
+    "id": "S45",
+    "scenario": "L08 indebito su piano software senza oggetto",
+    "expected": "PIANO_L08_O_ESITO_INDEBITO",
+    "observed": "PIANO_L08_O_ESITO_INDEBITO"
+  },
+  {
+    "id": "S46",
+    "scenario": "Riduzione movimento omessa",
+    "expected": "MOTION_SENZA_RIDUZIONE",
+    "observed": "MOTION_SENZA_RIDUZIONE"
+  },
+  {
+    "id": "S47",
+    "scenario": "Approver unico umano e autore",
+    "expected": "N E4",
+    "observed": "N E4"
+  },
+  {
+    "id": "S48",
+    "scenario": "Correzione richiesta e autorizzata",
+    "expected": "A TE06 E1",
+    "observed": "A TE06 E1"
+  },
+  {
+    "id": "S49",
+    "scenario": "Correzione senza analisi del delta",
+    "expected": "N E3",
+    "observed": "N E3"
+  },
+  {
+    "id": "S50",
+    "scenario": "Ripresa con causa aperta",
+    "expected": "N E2",
+    "observed": "N E2"
+  },
+  {
+    "id": "S51",
+    "scenario": "Risoluzione e ripresa ordinaria nel medesimo stato",
+    "expected": "A TI02 I1 / A TE17 E2",
+    "observed": "A TI02 I1 / A TE17 E2"
+  }
+]

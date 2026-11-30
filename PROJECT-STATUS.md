@@ -17,8 +17,9 @@
 | Foundation | **APPROVATA** per la release `v0.1.0`. DEC-054 autorizza la distribuzione su `geeksbro/Sdp` privato dopo le verifiche di rilascio. |
 | Foundation pubblicata | **RELEASED** su GitHub, tag `v0.1.0`, commit `0373072a1fe3a911189e23bff93e6a60da3add40`. [Release ufficiale](https://github.com/geeksbro/Sdp/releases/tag/v0.1.0) |
 | WP-009 | **APPROVATO** dal Project Owner dopo **REVIEW PASSED** indipendente. DEC-060 adotta l’architettura comune nella baseline locale di sviluppo. [Rapporto](reports/REPORT-009-PRODUCT-CONTEXT-ARCHITECTURE.md) · [Decisioni](DECISIONS.md) |
-| WP-010 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. P01 e G-001 sono candidati. [Mandato](work-packages/WP-010-REQUIREMENTS-ENGINEERING.md) · [Rapporto](reports/REPORT-010-REQUIREMENTS-ENGINEERING.md) |
-| Confine del mandato | DEC-060 autorizza WP-010. P02–P04, WP-011–014 e ogni pubblicazione richiedono i propri mandati. |
+| WP-010 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P01, standard PRD e G-001 adottati da DEC-066 per la baseline di sviluppo. [Rapporto](reports/REPORT-010-REQUIREMENTS-ENGINEERING.md) |
+| WP-011 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. P02, standard Flow e DS e G-002 sono candidati. [Mandato](work-packages/WP-011-EXPERIENCE-DESIGN.md) · [Rapporto](reports/REPORT-011-EXPERIENCE-DESIGN.md) |
+| Confine del mandato | DEC-066 autorizza WP-011. P03–P04, WP-012–014 e ogni pubblicazione richiedono i propri mandati. |
 
 ## Disponibile
 
@@ -37,4 +38,4 @@ Il tag `v0.1.0` identifica il commit definitivo dopo la validazione GitHub Actio
 
 ## Sviluppo v0.2.0
 
-La Product Context Architecture approvata è identificata da DEC-060 e dai materiali esatti di WP-009. P01, G-001 e lo standard PRD di WP-010 sono disponibili per il giudizio indipendente. [Roadmap v0.2.0](docs/ROADMAP-v0.2.0.md) · [Architettura comune](artifacts/README.md) · [Validazione WP-010](docs/VALIDAZIONE-WP-010.md)
+La Product Context Architecture adottata è identificata in DEC-060. P01, lo standard PRD e G-001 sono adottati in DEC-066 con le identità della consegna esatta. P02 e G-002 sono disponibili per il giudizio indipendente. [Roadmap v0.2.0](docs/ROADMAP-v0.2.0.md) · [Architettura comune](artifacts/README.md) · [Validazione WP-011](docs/VALIDAZIONE-WP-011.md)

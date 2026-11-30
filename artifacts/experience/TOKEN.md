@@ -1,0 +1,9 @@
+# Modello dei Design Token
+
+Per ogni TOK registrare chiave/revisione, strato, categoria, tipo, unità, ruolo, valore o alias, portata, piattaforma, temi, condizioni e storico. Uno strato primitivo conserva il valore. Lo strato semantico definisce funzione osservabile. Uno strato componente può parametrizzare una scelta esplicita di presentazione quando non basti il solo semantico. Un valore esplicito può essere descritto in forma leggibile, con unità e convenzioni pertinenti. [Design System](STANDARD-DESIGN-SYSTEM.md)
+
+Risolvere i valori dagli strati di consumo verso quelli sottostanti, per tipo, tema e profilo di piattaforma. Se un alias semantico→semantico è motivato, ogni catena deve comunque terminare con valore e ruolo risolti. Un token componente non è una dipendenza di un token di fondazione. Accertare che alias e fallback siano aciclici, con tipo e unità compatibili. Per ciascun tema attivo verificare tutti i ruoli richiesti, eventuale ereditarietà esplicita e motivazione delle eccezioni. Un riferimento obsoleto richiede migrazione o prova di compatibilità.
+
+Alla deprecazione indicare motivo, sostituzione e mapping delle revisioni, profili interessati ed efficacia. Conservare autorità della vecchia chiave per la storia. Processare un cambio di token condiviso risalendo alias, componenti, stati, superfici e prove, quindi agli artefatti dipendenti attraverso L17/L27 pertinenti.
+
+Il catalogo DS Markdown è autorevole nel caso base. È ammessa una vista JSON dichiarata come derivata con fonte, versione, metodo di confronto e responsabile. Se il prodotto adotta un catalogo strutturato autorevole per ragioni tecniche, l’atto deve dichiarare campo e versione di titolarità. Le altre viste devono riferirlo e risolvere differenze prima della consegna. Nessuna generazione di codice è implicata.
