@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### Adozione del Lifecycle & State Machine · 2026-11-30
+
+- Registrati REVIEW PASSED, approvazione WP-004, adozione del Lifecycle 0.1.0 e autorizzazione WP-005. [Mandato del Project Owner](work-packages/WP-005-QUALITY-GATE-SYSTEM.md#mandato-del-project-owner)
+
 ### WP-004 — Lifecycle & State Machine · 2026-11-30
 
 - Consegnati per revisione il lifecycle normativo, i cataloghi, la matrice, i diagrammi, le invarianti, gli scenari e il controllo locale riproducibile. [Rapporto WP-004](reports/REPORT-004-LIFECYCLE-STATE-MACHINE.md)
