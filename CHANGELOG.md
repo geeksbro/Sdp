@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### WP-007 — P00 Product Initiation · 2026-11-30
+
+- Consegnati per revisione P00, Quick Start, guida, G0, template, matrici, due esecuzioni fittizie, verifiche ripetibili e inventario per Foundation Validation. [Rapporto WP-007](reports/REPORT-007-PRODUCT-INITIATION.md)
+
 ### Adozione dell’Evidence & Traceability System · 2026-11-30
 
 - Registrati REVIEW PASSED, approvazione WP-006, adozione del sistema 0.1.0, assegnazione di P00 e autorizzazione WP-007. [Mandato del Project Owner](work-packages/WP-007-PRODUCT-INITIATION.md#mandato-del-project-owner)

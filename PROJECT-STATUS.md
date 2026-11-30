@@ -6,13 +6,13 @@
 | WP-001 | Approvato in revisione documentale con osservazioni non bloccanti, come comunicato nel mandato di WP-002 del 27 novembre 2026. |
 | WP-002 | Approvato tramite WP-002-R1. La prima consegna aveva ricevuto **CHANGES REQUESTED**. [Rapporto storico](reports/REPORT-002-MASTER-PROTOCOL.md) |
 | WP-002-R1 | **APPROVATO** dal Project Owner dopo revisione indipendente, come comunicato nel mandato WP-003. [Rapporto della revisione correttiva](reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md) |
-| Baseline | Master Protocol **0.1.0, testo WP-002-R1**, Protocol Standard **0.1.0, testo WP-003-R1**, Lifecycle **0.1.0, testo WP-004** e Quality Gate System **0.1.0, testo WP-005** adottati secondo DEC-019, DEC-026, DEC-031 e DEC-036. [Registro delle decisioni](DECISIONS.md) |
+| Baseline | Master Protocol **0.1.0, testo WP-002-R1**, Protocol Standard **0.1.0, testo WP-003-R1**, Lifecycle **0.1.0, testo WP-004**, Quality Gate System **0.1.0, testo WP-005** ed Evidence & Traceability System **0.1.0, testo WP-006** adottati secondo DEC-019, DEC-026, DEC-031, DEC-036 e DEC-042. [Registro delle decisioni](DECISIONS.md) |
 | WP-003 | La revisione indipendente della prima consegna ha comunicato **CHANGES REQUESTED**. [Mandato originale](work-packages/WP-003-PROTOCOL-STANDARD.md) · [Rapporto storico](reports/REPORT-003-PROTOCOL-STANDARD.md) |
 | WP-003-R1 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Rapporto storico](reports/REPORT-003-R1-PROTOCOL-STANDARD-REFINEMENT.md) |
 | WP-004 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-004-LIFECYCLE-STATE-MACHINE.md) · [Rapporto storico](reports/REPORT-004-LIFECYCLE-STATE-MACHINE.md) |
 | WP-005 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-005-QUALITY-GATE-SYSTEM.md) · [Rapporto storico](reports/REPORT-005-QUALITY-GATE-SYSTEM.md) |
 | WP-006 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) · [Rapporto](reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md) |
-| WP-007 | In lavorazione. P00 assegnato al Project Owner. [Mandato](work-packages/WP-007-PRODUCT-INITIATION.md) |
+| WP-007 | **READY FOR REVIEW**. P00 — Product Initiation 0.1.0, revisione WP-007/P00-R1. [Mandato](work-packages/WP-007-PRODUCT-INITIATION.md) · [Rapporto](reports/REPORT-007-PRODUCT-INITIATION.md) |
 | Confine del mandato | WP-007. WP-008 richiede un’autorizzazione separata. |
 
 ## Disponibile
@@ -23,7 +23,8 @@
 - Lifecycle adottato secondo DEC-031. L’intestazione del file identifica la consegna sottoposta a revisione. [Lifecycle](lifecycle/LIFECYCLE.md)
 - Quality Gate System adottato in DEC-036. L’intestazione del documento identifica la consegna sottoposta a revisione. [Quality Gate System](quality/QUALITY-GATE-SYSTEM.md)
 - Evidence & Traceability System **0.1.0, testo WP-006**, adottato in DEC-042. L’intestazione identifica il testo sottoposto a revisione. [Evidence & Traceability System](evidence/EVIDENCE-TRACEABILITY-SYSTEM.md)
+- Candidato P00 con guida, G0, template, esempi e verifiche locali. [Protocollo](protocols/P00-product-initiation.md) · [Quick Start](protocols/p00/QUICK-START.md)
 
 ## Previsto
 
-Consegna di WP-007 per revisione indipendente. Foundation Validation e pubblicazione dipendono dai rispettivi mandati.
+Revisione indipendente di WP-007 e atti competenti sull’adozione. Foundation Validation e pubblicazione dipendono dai rispettivi mandati.

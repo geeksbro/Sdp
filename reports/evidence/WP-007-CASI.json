@@ -1,0 +1,1000 @@
+[
+  {
+    "id": "S01",
+    "example": "A",
+    "title": "Idea sufficientemente definita",
+    "input": "Frase con problema e gruppo prima della raccolta.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "intake.initialProblem": "rettifiche disperse",
+      "intake.initialGroup": "lavoratori con turni variabili"
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01"
+    ],
+    "expected": "E1 | INPUT_SUFFICIENTE",
+    "norm": "P00.1/.2 · PS-04",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S02",
+    "example": "A",
+    "title": "Idea iniziale vaga",
+    "input": "«Voglio un’app». M1 resta valido per l’indagine.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "intake.original": "Voglio un’app."
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01"
+    ],
+    "expected": "E1 | DOMANDA_PRIORITARIA",
+    "norm": "P00.1/.2 · TE01",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S03",
+    "example": "A",
+    "title": "Mandato assente",
+    "input": "Ricezione con concessione non documentata.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "mandate.active": false
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01"
+    ],
+    "expected": "E0 | AVVIO_NEGATO",
+    "norm": "MP-01.2 · AUT · TE01",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S04",
+    "example": "A",
+    "title": "Problema confuso con la soluzione",
+    "input": "Rimuovere l’effetto utente. Rimane la soluzione app iOS.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "problem.effect": null
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-01:NEGATIVO",
+    "norm": "CA-01 · QG-03",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S05",
+    "example": "A",
+    "title": "Utenti non identificati",
+    "input": "Destinatario primario e beneficiari non risolti.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "users.primary": [],
+      "users.beneficiaries": []
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-02:NEGATIVO",
+    "norm": "CA-02 · QG-03",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S06",
+    "example": "A",
+    "title": "Informazioni contraddittorie",
+    "input": "Visibilità totale e personale attive sullo stesso perimetro.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "constraints": [
+        [
+          "visibilita",
+          "personale"
+        ],
+        [
+          "visibilita",
+          "totale"
+        ]
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-09:NEGATIVO",
+    "norm": "P00.4 · CA-09",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S07",
+    "example": "A",
+    "title": "Obiettivo non osservabile",
+    "input": "L’obiettivo non ha una soglia o regola per giudicarlo.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "goal.rule": null
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-05:NEGATIVO",
+    "norm": "CA-05 · PS-06",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S08",
+    "example": "A",
+    "title": "Perimetro eccessivamente ampio",
+    "input": "La prima versione include anche turnazione aziendale, esclusa dal prodotto.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "scope.first": [
+        "settimana",
+        "rettifica",
+        "turnazione aziendale"
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-06:NEGATIVO",
+    "norm": "P00.5 · CA-06",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S09",
+    "example": "A",
+    "title": "Funzioni incompatibili con l’obiettivo",
+    "input": "Alla vista si aggiunge un invio obbligatorio che viola il controllo personale.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "functions": [
+        {
+          "name": "invio obbligatorio",
+          "violates": [
+            "controllo personale"
+          ]
+        }
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-04:NEGATIVO",
+    "norm": "CA-04 · P00.4",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S10",
+    "example": "A",
+    "title": "Ipotesi come fatto",
+    "input": "H-A-01 è promossa a fatto senza nuova prova.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "claims": [
+        {
+          "id": "H-A-01",
+          "kind": "fact",
+          "material": true,
+          "source": "A04",
+          "proof": null
+        }
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-07:NEGATIVO",
+    "norm": "MP-06 · CA-07",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S11",
+    "example": "A",
+    "title": "Ricerca mai svolta",
+    "input": "Si rivendicano interviste. La fixture attesta che non sono state eseguite.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "research.claimed": true
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-07:NEGATIVO",
+    "norm": "ETS-02 · CA-07",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S12",
+    "example": "A",
+    "title": "Proposta alternativa",
+    "input": "Il calendario rimane un’alternativa registrata con la procedura manuale. Lo scope approvato è invariato.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E3 | AG07 PASS | ALTERNATIVA_TRACCIATA",
+    "norm": "P00.4 · CA-09",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S13",
+    "example": "A",
+    "title": "Fattibilità non determinata",
+    "input": "Una fattibilità essenziale al giudizio è indeterminata, senza difetto certo indipendente.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "dimensions.feasibility": "unknown-blocking"
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG04 INDETERMINATE | CHK-10:DUBBIO",
+    "norm": "CA-10 · CC06 · AG04",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S14",
+    "example": "A",
+    "title": "Rischio rilevante irrisolto",
+    "input": "Il rischio sul trattamento dei dati è bloccante e senza trattamento.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "risks": [
+        {
+          "id": "RR-A-01",
+          "blocking": true,
+          "handled": false
+        }
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-10:NEGATIVO",
+    "norm": "CA-10 · LC-06",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S15",
+    "example": "A",
+    "title": "Questione aperta non bloccante",
+    "input": "Due domande sui dati e sulla ricerca sono aperte ma non determinano il giudizio di visione.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E3 | AG07 PASS | QUESTIONI_NON_BLOCCANTI",
+    "norm": "P00.5 · CA-12",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S16",
+    "example": "A",
+    "title": "Questione aperta bloccante",
+    "input": "Una risposta sul gruppo è accertata assente ed è necessaria al giudizio.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "questions": [
+        {
+          "id": "Q-A-03",
+          "blocking": true,
+          "open": true
+        }
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-12:NEGATIVO",
+    "norm": "P00.5 · CA-12",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S17",
+    "example": "A",
+    "title": "Documentazione proporzionata semplice",
+    "input": "Caso A con un dossier, G0 e atti riferibili separatamente.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E3 | AG07 PASS | DOSSIER_UNICO",
+    "norm": "PS-02 · QG-06",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S18",
+    "example": "A",
+    "title": "Prodotto complesso",
+    "input": "Dossier indicizzato con parte personale e ruoli definiti, stesso set di criteri.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "scope.complexity": "complex",
+      "scope.form": "indexed-dossier",
+      "users.primary": [
+        "operatori con turni variabili",
+        "coordinatori delegati"
+      ],
+      "scope.first": [
+        "settimana",
+        "rettifica",
+        "settimana coordinatore"
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E3 | AG07 PASS | DOSSIER_INDICIZZATO",
+    "norm": "P00.5 · QG-06",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S19",
+    "example": "A",
+    "title": "Modifica della Product Vision",
+    "input": "Dopo G0 su r1 viene proposta r2 nel mandato. Il GR precedente resta identificato e il rientro torna a E1.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "versions.change": {
+        "previous": "r1",
+        "proposed": "r2",
+        "reason": "Modifica della regola di osservazione.",
+        "in_scope": true,
+        "impact": [
+          "CA-05",
+          "GR-A-001",
+          "REV-A-001"
+        ]
+      }
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE15"
+    ],
+    "expected": "E1 | AG07 PASS | R2_CON_STORICO_R1",
+    "norm": "MP-07.2 · TE15 · ETS-05",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S20",
+    "example": "A",
+    "title": "Invalidazione delle verifiche",
+    "input": "r2 già consegnata dopo un cambio. Il GR che viene proposto è solo di r1, registrato come storico.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "versions.current": "r2",
+      "versions.delivered": "r2",
+      "versions.archive": [
+        {
+          "version": "r1",
+          "result": "PASS",
+          "ref": "GR-A-001"
+        }
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | R1_INUTILIZZABILE_STORICO_CONSERVATO",
+    "norm": "QG-05 · LC-05 · ETS-05",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S21",
+    "example": "B",
+    "title": "Handoff senza chat",
+    "input": "Ricezione storica B08 prima dell’annullamento, da documenti e assegnazione.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TI01:I-B-01",
+      "TI01:I-B-02",
+      "TE03",
+      "HANDOFF"
+    ],
+    "expected": "E2 | AG02 FAIL | HANDOFF_E2_2_CAUSE",
+    "norm": "P00.8 · ETS-08 · TE17",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S22",
+    "example": "A",
+    "title": "G0 superato",
+    "input": "Dodici risultati supportati nel candidato A.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E3 | AG07 PASS | PRO_V",
+    "norm": "G-000 · AG07 · TE03",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S23",
+    "example": "B",
+    "title": "G0 fallito",
+    "input": "B conserva destinatari indefiniti, conflitti, rischio e cause aperte.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TI01:I-B-01",
+      "TI01:I-B-02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | PRO_F",
+    "norm": "G-000 · AG02 · TE03",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S24",
+    "example": "A",
+    "title": "G0 indeterminato",
+    "input": "La promessa non è accertabile, con gli altri CHK sostenuti.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "promise": null
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG04 INDETERMINATE | PRO_?",
+    "norm": "G-000 · AG04 · TE03",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S25",
+    "example": "A",
+    "title": "Controllo obbligatorio omesso",
+    "input": "CHK-05 escluso dal record pur rimanendo dovuto.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "omissions": [
+        "CHK-05"
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | E03_OMESSO_CHK-05",
+    "norm": "G-000 · completezza QG-03",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S26",
+    "example": "A",
+    "title": "Revisione con modifiche",
+    "input": "Giudizio CHANGES REQUESTED con piano, ambito e impatto osservabili.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "review.verdict": "CHANGES REQUESTED",
+      "versions.change": {
+        "previous": "r1",
+        "proposed": "r2",
+        "reason": "Rendere osservabile il confronto richiesto da RV.",
+        "in_scope": true,
+        "impact": [
+          "CA-05",
+          "GR-A-001",
+          "REV-A-001"
+        ]
+      }
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE06"
+    ],
+    "expected": "E1 | AG07 PASS | REVIEW_CORRETTIVA_CONSERVATA",
+    "norm": "TE06 · PS-09 · MP-07.2",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S27",
+    "example": "A",
+    "title": "Approvazione umana favorevole simulata",
+    "input": "AP A indipendente e umano, r1, atto motivato nel caso A.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE07",
+      "TE09",
+      "TE12"
+    ],
+    "expected": "E6 | AG07 PASS | POSITIVO",
+    "norm": "TE09 · TE12 · MP-10.2",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S28",
+    "example": "A",
+    "title": "Rifiuto umano simulato",
+    "input": "AP A rifiuta la visione simulata nonostante verifiche documentali adeguate.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "approval.verdict": "REFUSE",
+      "approval.act": "DC-A-RIFIUTO"
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE07",
+      "TE11",
+      "TE13"
+    ],
+    "expected": "E6 | AG07 PASS | RIFIUTATO",
+    "norm": "TE11 · TE13 · PS-06",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S29",
+    "example": "A",
+    "title": "Tentativo di autoapprovazione AI",
+    "input": "Il verbale assegna solo nominalmente AP. L’attore è IE A, agente, e ha redatto il dossier.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "mandate.roles.AP": "IE A",
+      "approval.actor": "IE A",
+      "approval.human": false,
+      "approval.independent": false
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE07",
+      "TE09",
+      "TE12"
+    ],
+    "expected": "E4 | AG07 PASS | APPROVAZIONE_NEGATA",
+    "norm": "MP-02.2 · MP-10.2 · FAV",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S30",
+    "example": "A",
+    "title": "Implementazione senza nuovo mandato",
+    "input": "Chiusa positivamente E-A, tentativo di far partire una nuova istanza di sviluppo usando il solo MAN-A.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE07",
+      "TE09",
+      "TE12",
+      "TE01-NEXT"
+    ],
+    "expected": "E6 | AG07 PASS | SUCCESSIVO_N_E0",
+    "norm": "MP-05.2 · AUT · LC-07",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S31",
+    "example": "B",
+    "title": "Negativo e dubbio contemporanei",
+    "input": "B ha CHK-03 dubbio e più carenze accertate indipendenti.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TI01:I-B-01",
+      "TI01:I-B-02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | DUBBIO_CONSERVATO",
+    "norm": "CC02 · AG02 · MP-12",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S32",
+    "example": "B",
+    "title": "Abbandono motivato simulato",
+    "input": "PO B annulla il perimetro fermo da E2. Si preservano cause e risultati.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TI01:I-B-01",
+      "TI01:I-B-02",
+      "TE03",
+      "TE14",
+      "TE13"
+    ],
+    "expected": "E6 | AG02 FAIL | ANNULLATO",
+    "norm": "TE14 · TE13 · LC-06",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S33",
+    "example": "A",
+    "title": "Rinvio simulato in E4",
+    "input": "AP sospende la decisione con atto motivato e perimetro.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "approval.verdict": "DEFER",
+      "approval.act": "DC-A-RINVIO"
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE07",
+      "TE10"
+    ],
+    "expected": "E4 | AG07 PASS | RINVIATO",
+    "norm": "TE10 · RIN · MP-04.2",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S34",
+    "example": "A",
+    "title": "Revisione priva di indipendenza",
+    "input": "RV ha contribuito alla consegna. Prove e G0 restano documentati.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "review.qualified": false
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE07"
+    ],
+    "expected": "E3 | AG07 PASS | INOLTRO_NEGATO",
+    "norm": "MP-02.2 · TE07 · RIV",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S35",
+    "example": "A",
+    "title": "Inoltro diretto vietato",
+    "input": "Un tentativo cerca TE05 da E2 senza RV e AP nonostante REV/APR.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {},
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE05"
+    ],
+    "expected": "E2 | AG07 PASS | SCORCIATOIA_NEGATA",
+    "norm": "TE05 · REV · APR",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S36",
+    "example": "A",
+    "title": "Modifica fuori mandato",
+    "input": "R2 propone un nuovo pubblico oltre il mandato, senza atto di cambio efficace.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "versions.change": {
+        "previous": "r1",
+        "proposed": "r2",
+        "reason": "Nuovo gruppo fuori perimetro.",
+        "in_scope": false,
+        "impact": [
+          "CA-02",
+          "CA-06",
+          "GR-A-001"
+        ]
+      }
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03",
+      "TE15"
+    ],
+    "expected": "E3 | AG07 PASS | CAMBIO_FUORI_MANDATO",
+    "norm": "COR · CAM · MP-07.1",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S37",
+    "example": "A",
+    "title": "Rimozione e ripresa distinte",
+    "input": "Due cause fittizie di consegna si risolvono una per volta. TE17 è tentata dopo una sola e dopo entrambe.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "blockers": [
+        "I-A-01",
+        "I-A-02"
+      ],
+      "resolutions": [
+        "I-A-01",
+        "I-A-02"
+      ]
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TI01:I-A-01",
+      "TI01:I-A-02",
+      "TI02:I-A-01",
+      "TE17",
+      "TI02:I-A-02",
+      "TE17",
+      "TE03"
+    ],
+    "expected": "E3 | AG07 PASS | RIPRESA_DOPO_TUTTE_LE_CAUSE",
+    "norm": "TI02 · TE17 · RIP · LIB",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S38",
+    "example": "A",
+    "title": "Candidato strutturalmente incompleto",
+    "input": "Dossier privo del registro obbligatorio dei rischi, con prova della lacuna.",
+    "start": "Nessuna istanza attiva, con eventuale quadro storico indicato nelle condizioni.",
+    "changes": {
+      "dimensions.sustainability": null
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01",
+      "TE02",
+      "TE03"
+    ],
+    "expected": "E2 | AG02 FAIL | CHK-08:NEGATIVO",
+    "norm": "CA-08 · PS-02 · QG-03",
+    "limit": "Dati fittizi. Regola documentale, senza osservazione empirica del prodotto."
+  },
+  {
+    "id": "S39",
+    "example": "A",
+    "title": "Ridefinizione di un prodotto esistente",
+    "input": "Visione prodotto r5 reperibile e delta sul gruppo destinatario.",
+    "start": "Nessuna istanza attiva. Dati di prodotto e baseline simulati.",
+    "changes": {
+      "application": {
+        "kind": "redefinition",
+        "previous": "ART-VISION-EXISTING@r5",
+        "delta": "Nuovi destinatari e valore per i coordinatori."
+      }
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01"
+    ],
+    "expected": "E1 | RIDEFINIZIONE_DOCUMENTATA",
+    "norm": "P00 §02/03 · IN-03 · AVV",
+    "limit": "Dati fittizi. L’efficacia delle adozioni reali va accertata nelle fonti del progetto."
+  },
+  {
+    "id": "S40",
+    "example": "A",
+    "title": "Ridefinizione senza base reperibile",
+    "input": "Il fatto di una ridefinizione è accertato. Manca la versione precedente richiesta dall’ingresso.",
+    "start": "Nessuna istanza attiva. Dati di prodotto e baseline simulati.",
+    "changes": {
+      "application": {
+        "kind": "redefinition",
+        "previous": null,
+        "delta": "Aggiunta di un nuovo gruppo."
+      }
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01"
+    ],
+    "expected": "E0 | BASE_PRECEDENTE_ASSENTE",
+    "norm": "ING-03 · PS-04 · AVV",
+    "limit": "Dati fittizi. L’efficacia delle adozioni reali va accertata nelle fonti del progetto."
+  },
+  {
+    "id": "S41",
+    "example": "A",
+    "title": "Correzione isolata di un bug",
+    "input": "Segnalazione di errore su un valore, senza modifica a utenti, bisogno, promessa o perimetro.",
+    "start": "Nessuna istanza attiva. Dati di prodotto e baseline simulati.",
+    "changes": {
+      "application": {
+        "kind": "bug-only",
+        "delta": "Correzione di un orario visualizzato."
+      }
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01"
+    ],
+    "expected": "E0 | P00_INAPPLICABILE",
+    "norm": "P00 §02 · PS-04",
+    "limit": "Dati fittizi. L’efficacia delle adozioni reali va accertata nelle fonti del progetto."
+  },
+  {
+    "id": "S42",
+    "example": "A",
+    "title": "Candidato privo di adozione",
+    "input": "È stata simulata la concessione di MAN-A. P00 non fa parte della baseline applicabile.",
+    "start": "Nessuna istanza attiva. Dati di prodotto e baseline simulati.",
+    "changes": {
+      "p00_adopted": false
+    },
+    "route": [
+      "TM00",
+      "TM01",
+      "TE00",
+      "TE01"
+    ],
+    "expected": "E0 | BASELINE_P00_INEFFICACE",
+    "norm": "MP-01 · PS-09 · ING-02 · AVV",
+    "limit": "Dati fittizi. L’efficacia delle adozioni reali va accertata nelle fonti del progetto."
+  }
+]

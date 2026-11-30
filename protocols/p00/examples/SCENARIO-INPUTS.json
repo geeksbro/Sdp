@@ -1,0 +1,359 @@
+{
+  "A": {
+    "document": "A-TURNI.md",
+    "namespace": "turni",
+    "instance": "E-A",
+    "mandate": {
+      "id": "MAN-A",
+      "active": true,
+      "scope": [
+        "product_initiation"
+      ],
+      "roles": {
+        "AV": "AV A",
+        "RA": "RA A",
+        "IE": "IE A",
+        "RV": "RV A",
+        "AP": "AP A",
+        "PO": "PO A"
+      }
+    },
+    "baseline": "simulated-foundation-p00-0.1.0",
+    "intake": {
+      "original": "Voglio sviluppare un’applicazione iOS per aiutare i lavoratori a organizzare i propri turni.",
+      "source": "SRC-A@r1",
+      "setsGoal": false
+    },
+    "goal": {
+      "id": "OBI-001@r1",
+      "context": "Turno 08 rettificato alle 10.",
+      "observable": "Individuare le 10 e la rettifica.",
+      "rule": "Quattro esempi su quattro."
+    },
+    "problem": {
+      "effect": "Individuare il turno valido fra due rettifiche",
+      "remedies": [
+        "messaggi",
+        "calendario"
+      ],
+      "solution": "app iOS"
+    },
+    "users": {
+      "primary": [
+        "lavoratori iOS con turni variabili"
+      ],
+      "beneficiaries": [
+        "lavoratori"
+      ],
+      "alternatives": []
+    },
+    "need": "turno-valido",
+    "promise": "turno-valido",
+    "principles": [
+      "chiarezza",
+      "controllo personale"
+    ],
+    "functions": [
+      {
+        "name": "settimanale personale",
+        "violates": []
+      }
+    ],
+    "scope": {
+      "product": [
+        "turni",
+        "rettifiche",
+        "stati"
+      ],
+      "first": [
+        "settimana",
+        "rettifica"
+      ],
+      "excluded": [
+        "turnazione aziendale",
+        "buste paga",
+        "chat"
+      ],
+      "priority": "prospetto personale",
+      "complexity": "simple",
+      "form": "one-dossier"
+    },
+    "claims": [
+      {
+        "id": "A02",
+        "kind": "statement",
+        "material": true,
+        "source": "SRC-A@r1",
+        "proof": "EV-IDEA-A"
+      },
+      {
+        "id": "H-A-01",
+        "kind": "hypothesis",
+        "material": true,
+        "source": "A04",
+        "proof": null
+      }
+    ],
+    "research": {
+      "claimed": false,
+      "performed": false,
+      "source": null
+    },
+    "alternatives": [
+      "calendario con etichetta",
+      "procedura manuale"
+    ],
+    "constraints": [
+      [
+        "visibilita",
+        "personale"
+      ]
+    ],
+    "dimensions": {
+      "desirability": "plausible",
+      "feasibility": "preliminary",
+      "sustainability": "unknown-reserved"
+    },
+    "risks": [
+      {
+        "id": "R-A-01",
+        "blocking": false,
+        "handled": false
+      }
+    ],
+    "questions": [
+      {
+        "id": "Q-A-01",
+        "blocking": false,
+        "open": true
+      },
+      {
+        "id": "Q-A-02",
+        "blocking": false,
+        "open": true
+      }
+    ],
+    "versions": {
+      "current": "r1",
+      "delivered": "r1",
+      "tested": "r1",
+      "archive": [],
+      "change": null
+    },
+    "review": {
+      "verdict": "REVIEW PASSED",
+      "qualified": true,
+      "version": "r1"
+    },
+    "approval": {
+      "act": "APP-A-001",
+      "verdict": "APPROVE",
+      "actor": "AP A",
+      "human": true,
+      "independent": true,
+      "version": "r1"
+    },
+    "intent": "none",
+    "blockers": []
+  },
+  "B": {
+    "document": "B-AMBIGUO.md",
+    "namespace": "spazio",
+    "instance": "E-B",
+    "mandate": {
+      "id": "MAN-B",
+      "active": true,
+      "scope": [
+        "product_initiation"
+      ],
+      "roles": {
+        "AV": "AV B",
+        "RA": "RA B",
+        "IE": "IE B",
+        "RV": "RV B",
+        "AP": "AP B",
+        "PO": "PO B"
+      }
+    },
+    "baseline": "simulated-foundation-p00-0.1.0",
+    "intake": {
+      "original": "Voglio un unico spazio per chiunque. Deve condividere tutta l’attività con il coordinatore, senza rendere alcuna attività visibile ad altre persone. Deve adattarsi ai dati di tutti e non raccogliere alcun dato.",
+      "source": "SRC-B@r1",
+      "setsGoal": false
+    },
+    "goal": {
+      "id": "OBI-002@r1",
+      "context": "Due versioni di un appuntamento.",
+      "observable": "Trovare la versione valida.",
+      "rule": "Massimo tre azioni."
+    },
+    "problem": {
+      "effect": "Impegni mancati o duplicati",
+      "remedies": [
+        "elenco",
+        "calendario di gruppo"
+      ],
+      "solution": "spazio unico"
+    },
+    "users": {
+      "primary": [],
+      "beneficiaries": [],
+      "alternatives": [
+        "adulti",
+        "gruppi con minori"
+      ]
+    },
+    "need": "impegno-valido",
+    "promise": null,
+    "principles": [
+      "controllo della persona",
+      "coordinamento completo"
+    ],
+    "functions": [
+      {
+        "name": "visibilita universale",
+        "violates": [
+          "controllo della persona"
+        ]
+      }
+    ],
+    "scope": {
+      "product": [
+        "personale",
+        "gruppo",
+        "condivisione"
+      ],
+      "first": [
+        "personale",
+        "gruppo",
+        "condivisione",
+        "adattamento"
+      ],
+      "excluded": [
+        "vendite",
+        "messaggistica"
+      ],
+      "priority": null,
+      "complexity": "complex",
+      "form": "indexed-dossier"
+    },
+    "claims": [
+      {
+        "id": "H-B-01",
+        "kind": "hypothesis",
+        "material": true,
+        "source": "SRC-B@r1",
+        "proof": null
+      }
+    ],
+    "research": {
+      "claimed": false,
+      "performed": false,
+      "source": null
+    },
+    "alternatives": [
+      "elenco personale",
+      "calendario di gruppo",
+      "procedura manuale"
+    ],
+    "constraints": [
+      [
+        "visibilita",
+        "totale"
+      ],
+      [
+        "visibilita",
+        "nessuna"
+      ],
+      [
+        "raccolta",
+        "nessuna"
+      ]
+    ],
+    "dimensions": {
+      "desirability": "unknown",
+      "feasibility": "unknown-blocking",
+      "sustainability": "unknown-reserved"
+    },
+    "risks": [
+      {
+        "id": "R-B-01",
+        "blocking": true,
+        "handled": false
+      }
+    ],
+    "questions": [
+      {
+        "id": "Q-B-01",
+        "blocking": true,
+        "open": true
+      },
+      {
+        "id": "Q-B-02",
+        "blocking": true,
+        "open": true
+      },
+      {
+        "id": "Q-B-03",
+        "blocking": false,
+        "open": true
+      }
+    ],
+    "versions": {
+      "current": "r1",
+      "delivered": "r1",
+      "tested": "r1",
+      "archive": [],
+      "change": null
+    },
+    "review": null,
+    "approval": null,
+    "intent": "none",
+    "blockers": [
+      "I-B-01",
+      "I-B-02"
+    ],
+    "handoff": {
+      "id": "HF-B-001",
+      "namespace": "spazio",
+      "at": "B08",
+      "receiver": "IE C",
+      "assignment": {
+        "actor": "IE C",
+        "role": "IE",
+        "mandate": "MAN-B",
+        "scope": [
+          "read",
+          "check",
+          "authorized_questions"
+        ]
+      },
+      "risks": [
+        "R-B-01"
+      ],
+      "sources": [
+        "B-AMBIGUO.md",
+        "../G0-CONCEPT-REVIEW.md",
+        "../INTEGRATION.md"
+      ],
+      "gr": "GR-B-001",
+      "snapshot": "SNAP-B-001",
+      "conditions": [
+        "AUT",
+        "RIP",
+        "APER"
+      ],
+      "authority": "RA",
+      "restrictions": [
+        "progression_blocked",
+        "implementation_out_of_scope"
+      ]
+    },
+    "cancel": {
+      "id": "DC-B-001",
+      "actor": "PO B",
+      "human": true,
+      "reason": "Le due promesse sono incompatibili e il pubblico non è definito."
+    }
+  }
+}
