@@ -1,0 +1,1052 @@
+{
+  "A": {
+    "namespace": "turni-fixture",
+    "profile": "simple",
+    "artifacts": {
+      "VISION": {
+        "ref": "turni-fixture::ART-001@1",
+        "file": "contesto.md",
+        "anchor": "vision",
+        "owner": "owner-vision"
+      },
+      "PRD": {
+        "ref": "turni-fixture::ART-002@1",
+        "file": "contesto.md",
+        "anchor": "prd",
+        "owner": "owner-prd"
+      },
+      "FLOW": {
+        "ref": "turni-fixture::ART-003@1",
+        "file": "contesto.md",
+        "anchor": "flow",
+        "owner": "owner-flow"
+      },
+      "DS": {
+        "ref": "turni-fixture::ART-004@1",
+        "file": "contesto.md",
+        "anchor": "design-system",
+        "owner": "owner-design-system"
+      },
+      "TRD": {
+        "ref": "turni-fixture::ART-005@1",
+        "file": "contesto.md",
+        "anchor": "trd",
+        "owner": "owner-trd"
+      },
+      "DATA": {
+        "ref": "turni-fixture::ART-006@1",
+        "file": "contesto.md",
+        "anchor": "data-architecture",
+        "owner": "owner-data-architecture"
+      },
+      "PLAN": {
+        "ref": "turni-fixture::ART-007@1",
+        "file": "contesto.md",
+        "anchor": "implementation-plan",
+        "owner": "owner-implementation-plan"
+      }
+    },
+    "dependencies": [
+      {
+        "upstream": "turni-fixture::ART-001@1",
+        "dependent": "turni-fixture::ART-002@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-002@1",
+        "dependent": "turni-fixture::ART-003@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-002@1",
+        "dependent": "turni-fixture::ART-004@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-002@1",
+        "dependent": "turni-fixture::ART-005@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-003@1",
+        "dependent": "turni-fixture::ART-004@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-003@1",
+        "dependent": "turni-fixture::ART-005@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-005@1",
+        "dependent": "turni-fixture::ART-006@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-002@1",
+        "dependent": "turni-fixture::ART-006@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-002@1",
+        "dependent": "turni-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-003@1",
+        "dependent": "turni-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-004@1",
+        "dependent": "turni-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-005@1",
+        "dependent": "turni-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "turni-fixture::ART-006@1",
+        "dependent": "turni-fixture::ART-007@1",
+        "required": true
+      }
+    ],
+    "origin_sections": {
+      "turni-fixture::SRC-001@1": {
+        "artifact": "turni-fixture::ART-001@1",
+        "anchor": "obiettivo-1"
+      }
+    },
+    "requirements": [
+      {
+        "id": "turni-fixture::REQ-001@1",
+        "source": "turni-fixture::SRC-001@1",
+        "criterion": "turni-fixture::CA-01@1",
+        "needs_flow": true,
+        "max_latency_seconds": 10
+      }
+    ],
+    "behaviors": [
+      {
+        "key": "BEH-01",
+        "requires": [
+          "turni-fixture::REQ-001@1"
+        ]
+      },
+      {
+        "key": "BEH-02",
+        "requires": [
+          "turni-fixture::REQ-001@1"
+        ]
+      }
+    ],
+    "screens": [
+      {
+        "key": "VIEW-01",
+        "behavior": "BEH-01"
+      }
+    ],
+    "components": [
+      {
+        "key": "CMP-01",
+        "uses": [
+          "BEH-01",
+          "BEH-02"
+        ],
+        "reason": ""
+      }
+    ],
+    "decisions": [
+      {
+        "id": "turni-fixture::DC-001",
+        "requirement": "turni-fixture::REQ-001@1",
+        "maximum_seconds": 8,
+        "snapshot": "turni-fixture::SNAP-001"
+      }
+    ],
+    "entities": [
+      {
+        "key": "ENT-01",
+        "owner": "titolare-turni",
+        "decision": "turni-fixture::DC-001"
+      }
+    ],
+    "units": [
+      {
+        "key": "UNIT-01",
+        "requires": [
+          "turni-fixture::REQ-001@1"
+        ],
+        "reason": "",
+        "entity": "ENT-01"
+      }
+    ],
+    "verifications": [
+      {
+        "id": "turni-fixture::VFY-001",
+        "criterion": "turni-fixture::CA-01@1",
+        "version": "turni-fixture::ART-003@1",
+        "status": "executed",
+        "evidence": "turni-fixture::EV-001"
+      }
+    ],
+    "ownership": [
+      {
+        "key": "latenza-obiettivo",
+        "kind": "PRD",
+        "origin": "turni-fixture::ART-002@1",
+        "value": 10,
+        "projection": false
+      },
+      {
+        "key": "latenza-obiettivo",
+        "kind": "TRD",
+        "origin": "turni-fixture::ART-002@1",
+        "value": 10,
+        "projection": true
+      }
+    ],
+    "baseline": {
+      "id": "turni-fixture::ART-100@1",
+      "epoch": 1,
+      "versions": {
+        "VISION": "turni-fixture::ART-001@1",
+        "PRD": "turni-fixture::ART-002@1",
+        "FLOW": "turni-fixture::ART-003@1",
+        "DS": "turni-fixture::ART-004@1",
+        "TRD": "turni-fixture::ART-005@1",
+        "DATA": "turni-fixture::ART-006@1",
+        "PLAN": "turni-fixture::ART-007@1"
+      },
+      "adoption": "turni-fixture::APP-001",
+      "judgments": "sufficient_for_fixture",
+      "applicability": {}
+    },
+    "snapshot": {
+      "id": "turni-fixture::SNAP-001",
+      "baseline": "turni-fixture::ART-100@1",
+      "epoch": 1,
+      "versions": {
+        "VISION": "turni-fixture::ART-001@1",
+        "PRD": "turni-fixture::ART-002@1",
+        "FLOW": "turni-fixture::ART-003@1",
+        "DS": "turni-fixture::ART-004@1",
+        "TRD": "turni-fixture::ART-005@1",
+        "DATA": "turni-fixture::ART-006@1",
+        "PLAN": "turni-fixture::ART-007@1"
+      },
+      "mandate": "turni-fixture::MAN-001@1",
+      "authority": "ap"
+    },
+    "gate": {
+      "status": "sufficient_for_fixture",
+      "version": "turni-fixture::ART-007@1"
+    },
+    "roles": {
+      "reviewer": "reviewer-idoneo",
+      "reviewer_contributors": [
+        "ie"
+      ],
+      "approver": "po",
+      "approver_human": true,
+      "approval_contributors": [
+        "ie"
+      ]
+    },
+    "planning_mandate": {
+      "id": "turni-fixture::MAN-001@1",
+      "scope": [
+        "definition",
+        "handoff"
+      ],
+      "valid": true,
+      "issuer": "po"
+    },
+    "nodes": {
+      "turni-fixture::ART-001@1": "ARTIFACT_VERSION",
+      "turni-fixture::ART-001": "ARTIFACT",
+      "turni-fixture::ART-002@1": "ARTIFACT_VERSION",
+      "turni-fixture::ART-002": "ARTIFACT",
+      "turni-fixture::ART-003@1": "ARTIFACT_VERSION",
+      "turni-fixture::ART-003": "ARTIFACT",
+      "turni-fixture::ART-004@1": "ARTIFACT_VERSION",
+      "turni-fixture::ART-004": "ARTIFACT",
+      "turni-fixture::ART-005@1": "ARTIFACT_VERSION",
+      "turni-fixture::ART-005": "ARTIFACT",
+      "turni-fixture::ART-006@1": "ARTIFACT_VERSION",
+      "turni-fixture::ART-006": "ARTIFACT",
+      "turni-fixture::ART-007@1": "ARTIFACT_VERSION",
+      "turni-fixture::ART-007": "ARTIFACT",
+      "turni-fixture::SRC-001@1": "SOURCE",
+      "turni-fixture::REQ-001@1": "REQUIREMENT",
+      "turni-fixture::CA-01@1": "CRITERION",
+      "turni-fixture::VFY-001": "VERIFICATION",
+      "turni-fixture::EV-001": "EVIDENCE",
+      "turni-fixture::VR-001": "RESULT",
+      "turni-fixture::SNAP-001": "SNAPSHOT",
+      "turni-fixture::DC-001": "DECISION",
+      "turni-fixture::MAN-001@1": "MANDATE"
+    },
+    "edges": [
+      {
+        "id": "turni-fixture::TL-001",
+        "kind": "L27",
+        "from": "turni-fixture::ART-001@1",
+        "to": "turni-fixture::ART-002@1"
+      },
+      {
+        "id": "turni-fixture::TL-002",
+        "kind": "L27",
+        "from": "turni-fixture::ART-002@1",
+        "to": "turni-fixture::ART-003@1"
+      },
+      {
+        "id": "turni-fixture::TL-003",
+        "kind": "L27",
+        "from": "turni-fixture::ART-002@1",
+        "to": "turni-fixture::ART-004@1"
+      },
+      {
+        "id": "turni-fixture::TL-004",
+        "kind": "L27",
+        "from": "turni-fixture::ART-002@1",
+        "to": "turni-fixture::ART-005@1"
+      },
+      {
+        "id": "turni-fixture::TL-005",
+        "kind": "L27",
+        "from": "turni-fixture::ART-003@1",
+        "to": "turni-fixture::ART-004@1"
+      },
+      {
+        "id": "turni-fixture::TL-006",
+        "kind": "L27",
+        "from": "turni-fixture::ART-003@1",
+        "to": "turni-fixture::ART-005@1"
+      },
+      {
+        "id": "turni-fixture::TL-007",
+        "kind": "L27",
+        "from": "turni-fixture::ART-005@1",
+        "to": "turni-fixture::ART-006@1"
+      },
+      {
+        "id": "turni-fixture::TL-008",
+        "kind": "L27",
+        "from": "turni-fixture::ART-002@1",
+        "to": "turni-fixture::ART-006@1"
+      },
+      {
+        "id": "turni-fixture::TL-009",
+        "kind": "L27",
+        "from": "turni-fixture::ART-002@1",
+        "to": "turni-fixture::ART-007@1"
+      },
+      {
+        "id": "turni-fixture::TL-010",
+        "kind": "L27",
+        "from": "turni-fixture::ART-003@1",
+        "to": "turni-fixture::ART-007@1"
+      },
+      {
+        "id": "turni-fixture::TL-011",
+        "kind": "L27",
+        "from": "turni-fixture::ART-004@1",
+        "to": "turni-fixture::ART-007@1"
+      },
+      {
+        "id": "turni-fixture::TL-012",
+        "kind": "L27",
+        "from": "turni-fixture::ART-005@1",
+        "to": "turni-fixture::ART-007@1"
+      },
+      {
+        "id": "turni-fixture::TL-013",
+        "kind": "L27",
+        "from": "turni-fixture::ART-006@1",
+        "to": "turni-fixture::ART-007@1"
+      },
+      {
+        "id": "turni-fixture::TL-014",
+        "kind": "L06",
+        "from": "turni-fixture::ART-001",
+        "to": "turni-fixture::ART-001@1"
+      },
+      {
+        "id": "turni-fixture::TL-015",
+        "kind": "L06",
+        "from": "turni-fixture::ART-002",
+        "to": "turni-fixture::ART-002@1"
+      },
+      {
+        "id": "turni-fixture::TL-016",
+        "kind": "L06",
+        "from": "turni-fixture::ART-003",
+        "to": "turni-fixture::ART-003@1"
+      },
+      {
+        "id": "turni-fixture::TL-017",
+        "kind": "L06",
+        "from": "turni-fixture::ART-004",
+        "to": "turni-fixture::ART-004@1"
+      },
+      {
+        "id": "turni-fixture::TL-018",
+        "kind": "L06",
+        "from": "turni-fixture::ART-005",
+        "to": "turni-fixture::ART-005@1"
+      },
+      {
+        "id": "turni-fixture::TL-019",
+        "kind": "L06",
+        "from": "turni-fixture::ART-006",
+        "to": "turni-fixture::ART-006@1"
+      },
+      {
+        "id": "turni-fixture::TL-020",
+        "kind": "L06",
+        "from": "turni-fixture::ART-007",
+        "to": "turni-fixture::ART-007@1"
+      },
+      {
+        "id": "turni-fixture::TL-021",
+        "kind": "L01",
+        "from": "turni-fixture::SRC-001@1",
+        "to": "turni-fixture::REQ-001@1"
+      },
+      {
+        "id": "turni-fixture::TL-022",
+        "kind": "L02",
+        "from": "turni-fixture::REQ-001@1",
+        "to": "turni-fixture::CA-01@1"
+      },
+      {
+        "id": "turni-fixture::TL-023",
+        "kind": "L07",
+        "from": "turni-fixture::CA-01@1",
+        "to": "turni-fixture::VFY-001"
+      },
+      {
+        "id": "turni-fixture::TL-024",
+        "kind": "L08",
+        "from": "turni-fixture::ART-003@1",
+        "to": "turni-fixture::VFY-001"
+      },
+      {
+        "id": "turni-fixture::TL-025",
+        "kind": "L09",
+        "from": "turni-fixture::VFY-001",
+        "to": "turni-fixture::EV-001"
+      },
+      {
+        "id": "turni-fixture::TL-026",
+        "kind": "L10",
+        "from": "turni-fixture::EV-001",
+        "to": "turni-fixture::VR-001"
+      },
+      {
+        "id": "turni-fixture::TL-027",
+        "kind": "L11",
+        "from": "turni-fixture::VFY-001",
+        "to": "turni-fixture::VR-001"
+      },
+      {
+        "id": "turni-fixture::TL-028",
+        "kind": "L14",
+        "from": "turni-fixture::ART-002@1",
+        "to": "turni-fixture::SNAP-001"
+      },
+      {
+        "id": "turni-fixture::TL-029",
+        "kind": "L14",
+        "from": "turni-fixture::ART-003@1",
+        "to": "turni-fixture::SNAP-001"
+      },
+      {
+        "id": "turni-fixture::TL-030",
+        "kind": "L14",
+        "from": "turni-fixture::ART-005@1",
+        "to": "turni-fixture::SNAP-001"
+      },
+      {
+        "id": "turni-fixture::TL-031",
+        "kind": "L14",
+        "from": "turni-fixture::VR-001",
+        "to": "turni-fixture::SNAP-001"
+      },
+      {
+        "id": "turni-fixture::TL-032",
+        "kind": "L14",
+        "from": "turni-fixture::MAN-001@1",
+        "to": "turni-fixture::SNAP-001"
+      },
+      {
+        "id": "turni-fixture::TL-033",
+        "kind": "L15",
+        "from": "turni-fixture::SNAP-001",
+        "to": "turni-fixture::DC-001"
+      }
+    ]
+  },
+  "B": {
+    "namespace": "ritiri-fixture",
+    "profile": "complex",
+    "artifacts": {
+      "VISION": {
+        "ref": "ritiri-fixture::ART-001@1",
+        "file": "vision.md",
+        "anchor": "vision",
+        "owner": "owner-vision"
+      },
+      "PRD": {
+        "ref": "ritiri-fixture::ART-002@1",
+        "file": "prd.md",
+        "anchor": "prd",
+        "owner": "owner-prd"
+      },
+      "FLOW": {
+        "ref": "ritiri-fixture::ART-003@1",
+        "file": "flow.md",
+        "anchor": "flow",
+        "owner": "owner-flow"
+      },
+      "DS": {
+        "ref": "ritiri-fixture::ART-004@1",
+        "file": "design-system.md",
+        "anchor": "design-system",
+        "owner": "owner-design-system"
+      },
+      "TRD": {
+        "ref": "ritiri-fixture::ART-005@1",
+        "file": "trd.md",
+        "anchor": "trd",
+        "owner": "owner-trd"
+      },
+      "DATA": {
+        "ref": "ritiri-fixture::ART-006@1",
+        "file": "data-architecture.md",
+        "anchor": "data-architecture",
+        "owner": "owner-data-architecture"
+      },
+      "PLAN": {
+        "ref": "ritiri-fixture::ART-007@1",
+        "file": "implementation-plan.md",
+        "anchor": "implementation-plan",
+        "owner": "owner-implementation-plan"
+      }
+    },
+    "dependencies": [
+      {
+        "upstream": "ritiri-fixture::ART-001@1",
+        "dependent": "ritiri-fixture::ART-002@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-002@1",
+        "dependent": "ritiri-fixture::ART-003@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-002@1",
+        "dependent": "ritiri-fixture::ART-004@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-002@1",
+        "dependent": "ritiri-fixture::ART-005@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-003@1",
+        "dependent": "ritiri-fixture::ART-004@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-003@1",
+        "dependent": "ritiri-fixture::ART-005@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-005@1",
+        "dependent": "ritiri-fixture::ART-006@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-002@1",
+        "dependent": "ritiri-fixture::ART-006@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-002@1",
+        "dependent": "ritiri-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-003@1",
+        "dependent": "ritiri-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-004@1",
+        "dependent": "ritiri-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-005@1",
+        "dependent": "ritiri-fixture::ART-007@1",
+        "required": true
+      },
+      {
+        "upstream": "ritiri-fixture::ART-006@1",
+        "dependent": "ritiri-fixture::ART-007@1",
+        "required": true
+      }
+    ],
+    "origin_sections": {
+      "ritiri-fixture::SRC-001@1": {
+        "artifact": "ritiri-fixture::ART-001@1",
+        "anchor": "obiettivo-1"
+      },
+      "ritiri-fixture::SRC-002@1": {
+        "artifact": "ritiri-fixture::ART-001@1",
+        "anchor": "obiettivo-2"
+      }
+    },
+    "requirements": [
+      {
+        "id": "ritiri-fixture::REQ-001@1",
+        "source": "ritiri-fixture::SRC-001@1",
+        "criterion": "ritiri-fixture::CA-01@1",
+        "needs_flow": true,
+        "max_latency_seconds": 30
+      },
+      {
+        "id": "ritiri-fixture::REQ-002@1",
+        "source": "ritiri-fixture::SRC-002@1",
+        "criterion": "ritiri-fixture::CA-02@1",
+        "needs_flow": true,
+        "max_latency_seconds": null
+      }
+    ],
+    "behaviors": [
+      {
+        "key": "BEH-01",
+        "requires": [
+          "ritiri-fixture::REQ-001@1",
+          "ritiri-fixture::REQ-002@1"
+        ]
+      },
+      {
+        "key": "BEH-02",
+        "requires": [
+          "ritiri-fixture::REQ-002@1"
+        ]
+      }
+    ],
+    "screens": [
+      {
+        "key": "VIEW-01",
+        "behavior": "BEH-01"
+      }
+    ],
+    "components": [
+      {
+        "key": "CMP-01",
+        "uses": [
+          "BEH-01",
+          "BEH-02"
+        ],
+        "reason": ""
+      }
+    ],
+    "decisions": [
+      {
+        "id": "ritiri-fixture::DC-001",
+        "requirement": "ritiri-fixture::REQ-001@1",
+        "maximum_seconds": 25,
+        "snapshot": "ritiri-fixture::SNAP-001"
+      }
+    ],
+    "entities": [
+      {
+        "key": "ENT-01",
+        "owner": "responsabile-manifesti",
+        "decision": "ritiri-fixture::DC-001"
+      }
+    ],
+    "units": [
+      {
+        "key": "UNIT-01",
+        "requires": [
+          "ritiri-fixture::REQ-001@1",
+          "ritiri-fixture::REQ-002@1"
+        ],
+        "reason": "",
+        "entity": "ENT-01"
+      }
+    ],
+    "verifications": [
+      {
+        "id": "ritiri-fixture::VFY-001",
+        "criterion": "ritiri-fixture::CA-01@1",
+        "version": "ritiri-fixture::ART-003@1",
+        "status": "executed",
+        "evidence": "ritiri-fixture::EV-001"
+      },
+      {
+        "id": "ritiri-fixture::VFY-002",
+        "criterion": "ritiri-fixture::CA-02@1",
+        "version": "ritiri-fixture::ART-003@1",
+        "status": "executed",
+        "evidence": "ritiri-fixture::EV-002"
+      }
+    ],
+    "ownership": [
+      {
+        "key": "latenza-obiettivo",
+        "kind": "PRD",
+        "origin": "ritiri-fixture::ART-002@1",
+        "value": 30,
+        "projection": false
+      },
+      {
+        "key": "latenza-obiettivo",
+        "kind": "TRD",
+        "origin": "ritiri-fixture::ART-002@1",
+        "value": 30,
+        "projection": true
+      }
+    ],
+    "baseline": {
+      "id": "ritiri-fixture::ART-100@1",
+      "epoch": 1,
+      "versions": {
+        "VISION": "ritiri-fixture::ART-001@1",
+        "PRD": "ritiri-fixture::ART-002@1",
+        "FLOW": "ritiri-fixture::ART-003@1",
+        "DS": "ritiri-fixture::ART-004@1",
+        "TRD": "ritiri-fixture::ART-005@1",
+        "DATA": "ritiri-fixture::ART-006@1",
+        "PLAN": "ritiri-fixture::ART-007@1"
+      },
+      "adoption": "ritiri-fixture::APP-001",
+      "judgments": "sufficient_for_fixture",
+      "applicability": {}
+    },
+    "snapshot": {
+      "id": "ritiri-fixture::SNAP-001",
+      "baseline": "ritiri-fixture::ART-100@1",
+      "epoch": 1,
+      "versions": {
+        "VISION": "ritiri-fixture::ART-001@1",
+        "PRD": "ritiri-fixture::ART-002@1",
+        "FLOW": "ritiri-fixture::ART-003@1",
+        "DS": "ritiri-fixture::ART-004@1",
+        "TRD": "ritiri-fixture::ART-005@1",
+        "DATA": "ritiri-fixture::ART-006@1",
+        "PLAN": "ritiri-fixture::ART-007@1"
+      },
+      "mandate": "ritiri-fixture::MAN-001@1",
+      "authority": "ap"
+    },
+    "gate": {
+      "status": "sufficient_for_fixture",
+      "version": "ritiri-fixture::ART-007@1"
+    },
+    "roles": {
+      "reviewer": "reviewer-idoneo",
+      "reviewer_contributors": [
+        "ie"
+      ],
+      "approver": "po",
+      "approver_human": true,
+      "approval_contributors": [
+        "ie"
+      ]
+    },
+    "planning_mandate": {
+      "id": "ritiri-fixture::MAN-001@1",
+      "scope": [
+        "definition",
+        "handoff"
+      ],
+      "valid": true,
+      "issuer": "po"
+    },
+    "nodes": {
+      "ritiri-fixture::ART-001@1": "ARTIFACT_VERSION",
+      "ritiri-fixture::ART-001": "ARTIFACT",
+      "ritiri-fixture::ART-002@1": "ARTIFACT_VERSION",
+      "ritiri-fixture::ART-002": "ARTIFACT",
+      "ritiri-fixture::ART-003@1": "ARTIFACT_VERSION",
+      "ritiri-fixture::ART-003": "ARTIFACT",
+      "ritiri-fixture::ART-004@1": "ARTIFACT_VERSION",
+      "ritiri-fixture::ART-004": "ARTIFACT",
+      "ritiri-fixture::ART-005@1": "ARTIFACT_VERSION",
+      "ritiri-fixture::ART-005": "ARTIFACT",
+      "ritiri-fixture::ART-006@1": "ARTIFACT_VERSION",
+      "ritiri-fixture::ART-006": "ARTIFACT",
+      "ritiri-fixture::ART-007@1": "ARTIFACT_VERSION",
+      "ritiri-fixture::ART-007": "ARTIFACT",
+      "ritiri-fixture::SRC-001@1": "SOURCE",
+      "ritiri-fixture::REQ-001@1": "REQUIREMENT",
+      "ritiri-fixture::CA-01@1": "CRITERION",
+      "ritiri-fixture::VFY-001": "VERIFICATION",
+      "ritiri-fixture::EV-001": "EVIDENCE",
+      "ritiri-fixture::VR-001": "RESULT",
+      "ritiri-fixture::SRC-002@1": "SOURCE",
+      "ritiri-fixture::REQ-002@1": "REQUIREMENT",
+      "ritiri-fixture::CA-02@1": "CRITERION",
+      "ritiri-fixture::VFY-002": "VERIFICATION",
+      "ritiri-fixture::EV-002": "EVIDENCE",
+      "ritiri-fixture::VR-002": "RESULT",
+      "ritiri-fixture::SNAP-001": "SNAPSHOT",
+      "ritiri-fixture::DC-001": "DECISION",
+      "ritiri-fixture::MAN-001@1": "MANDATE"
+    },
+    "edges": [
+      {
+        "id": "ritiri-fixture::TL-001",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-001@1",
+        "to": "ritiri-fixture::ART-002@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-002",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-002@1",
+        "to": "ritiri-fixture::ART-003@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-003",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-002@1",
+        "to": "ritiri-fixture::ART-004@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-004",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-002@1",
+        "to": "ritiri-fixture::ART-005@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-005",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-003@1",
+        "to": "ritiri-fixture::ART-004@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-006",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-003@1",
+        "to": "ritiri-fixture::ART-005@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-007",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-005@1",
+        "to": "ritiri-fixture::ART-006@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-008",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-002@1",
+        "to": "ritiri-fixture::ART-006@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-009",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-002@1",
+        "to": "ritiri-fixture::ART-007@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-010",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-003@1",
+        "to": "ritiri-fixture::ART-007@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-011",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-004@1",
+        "to": "ritiri-fixture::ART-007@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-012",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-005@1",
+        "to": "ritiri-fixture::ART-007@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-013",
+        "kind": "L27",
+        "from": "ritiri-fixture::ART-006@1",
+        "to": "ritiri-fixture::ART-007@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-014",
+        "kind": "L06",
+        "from": "ritiri-fixture::ART-001",
+        "to": "ritiri-fixture::ART-001@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-015",
+        "kind": "L06",
+        "from": "ritiri-fixture::ART-002",
+        "to": "ritiri-fixture::ART-002@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-016",
+        "kind": "L06",
+        "from": "ritiri-fixture::ART-003",
+        "to": "ritiri-fixture::ART-003@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-017",
+        "kind": "L06",
+        "from": "ritiri-fixture::ART-004",
+        "to": "ritiri-fixture::ART-004@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-018",
+        "kind": "L06",
+        "from": "ritiri-fixture::ART-005",
+        "to": "ritiri-fixture::ART-005@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-019",
+        "kind": "L06",
+        "from": "ritiri-fixture::ART-006",
+        "to": "ritiri-fixture::ART-006@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-020",
+        "kind": "L06",
+        "from": "ritiri-fixture::ART-007",
+        "to": "ritiri-fixture::ART-007@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-021",
+        "kind": "L01",
+        "from": "ritiri-fixture::SRC-001@1",
+        "to": "ritiri-fixture::REQ-001@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-022",
+        "kind": "L02",
+        "from": "ritiri-fixture::REQ-001@1",
+        "to": "ritiri-fixture::CA-01@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-023",
+        "kind": "L07",
+        "from": "ritiri-fixture::CA-01@1",
+        "to": "ritiri-fixture::VFY-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-024",
+        "kind": "L08",
+        "from": "ritiri-fixture::ART-003@1",
+        "to": "ritiri-fixture::VFY-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-025",
+        "kind": "L09",
+        "from": "ritiri-fixture::VFY-001",
+        "to": "ritiri-fixture::EV-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-026",
+        "kind": "L10",
+        "from": "ritiri-fixture::EV-001",
+        "to": "ritiri-fixture::VR-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-027",
+        "kind": "L11",
+        "from": "ritiri-fixture::VFY-001",
+        "to": "ritiri-fixture::VR-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-028",
+        "kind": "L01",
+        "from": "ritiri-fixture::SRC-002@1",
+        "to": "ritiri-fixture::REQ-002@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-029",
+        "kind": "L02",
+        "from": "ritiri-fixture::REQ-002@1",
+        "to": "ritiri-fixture::CA-02@1"
+      },
+      {
+        "id": "ritiri-fixture::TL-030",
+        "kind": "L07",
+        "from": "ritiri-fixture::CA-02@1",
+        "to": "ritiri-fixture::VFY-002"
+      },
+      {
+        "id": "ritiri-fixture::TL-031",
+        "kind": "L08",
+        "from": "ritiri-fixture::ART-003@1",
+        "to": "ritiri-fixture::VFY-002"
+      },
+      {
+        "id": "ritiri-fixture::TL-032",
+        "kind": "L09",
+        "from": "ritiri-fixture::VFY-002",
+        "to": "ritiri-fixture::EV-002"
+      },
+      {
+        "id": "ritiri-fixture::TL-033",
+        "kind": "L10",
+        "from": "ritiri-fixture::EV-002",
+        "to": "ritiri-fixture::VR-002"
+      },
+      {
+        "id": "ritiri-fixture::TL-034",
+        "kind": "L11",
+        "from": "ritiri-fixture::VFY-002",
+        "to": "ritiri-fixture::VR-002"
+      },
+      {
+        "id": "ritiri-fixture::TL-035",
+        "kind": "L14",
+        "from": "ritiri-fixture::ART-002@1",
+        "to": "ritiri-fixture::SNAP-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-036",
+        "kind": "L14",
+        "from": "ritiri-fixture::ART-003@1",
+        "to": "ritiri-fixture::SNAP-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-037",
+        "kind": "L14",
+        "from": "ritiri-fixture::ART-005@1",
+        "to": "ritiri-fixture::SNAP-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-038",
+        "kind": "L14",
+        "from": "ritiri-fixture::VR-001",
+        "to": "ritiri-fixture::SNAP-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-039",
+        "kind": "L14",
+        "from": "ritiri-fixture::MAN-001@1",
+        "to": "ritiri-fixture::SNAP-001"
+      },
+      {
+        "id": "ritiri-fixture::TL-040",
+        "kind": "L15",
+        "from": "ritiri-fixture::SNAP-001",
+        "to": "ritiri-fixture::DC-001"
+      }
+    ]
+  }
+}

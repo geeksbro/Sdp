@@ -1,0 +1,142 @@
+[
+  {
+    "expected": "FONTE_UNICA_E_PROIEZIONE_CONCORDE",
+    "id": "S01",
+    "observed": "FONTE_UNICA_E_PROIEZIONE_CONCORDE"
+  },
+  {
+    "expected": "CONFLITTO_FONTE",
+    "id": "S02",
+    "observed": "CONFLITTO_FONTE"
+  },
+  {
+    "expected": "REQUISITO_SENZA_FONTE",
+    "id": "S03",
+    "observed": "REQUISITO_SENZA_FONTE"
+  },
+  {
+    "expected": "FUNZIONALITA_SENZA_MOTIVO",
+    "id": "S04",
+    "observed": "FUNZIONALITA_SENZA_MOTIVO"
+  },
+  {
+    "expected": "COMPONENTE_SENZA_USO",
+    "id": "S05",
+    "observed": "COMPONENTE_SENZA_USO"
+  },
+  {
+    "expected": "TRD_INCOMPATIBILE_CON_PRD",
+    "id": "S06",
+    "observed": "TRD_INCOMPATIBILE_CON_PRD"
+  },
+  {
+    "expected": "ENTITA_SENZA_RESPONSABILE",
+    "id": "S07",
+    "observed": "ENTITA_SENZA_RESPONSABILE"
+  },
+  {
+    "expected": "UNITA_SENZA_RIFERIMENTO",
+    "id": "S08",
+    "observed": "UNITA_SENZA_RIFERIMENTO"
+  },
+  {
+    "expected": "CICLO_PREREQUISITI",
+    "id": "S09",
+    "observed": "CICLO_PREREQUISITI"
+  },
+  {
+    "expected": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO",
+    "id": "S10",
+    "observed": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO"
+  },
+  {
+    "expected": "DATA->PLAN; RIESAME; STORICO_INTEGRO",
+    "id": "S11",
+    "observed": "DATA->PLAN; RIESAME; STORICO_INTEGRO"
+  },
+  {
+    "expected": "FLOW->DATA,DS,PLAN,TRD; RIESAME; STORICO_INTEGRO",
+    "id": "S12",
+    "observed": "FLOW->DATA,DS,PLAN,TRD; RIESAME; STORICO_INTEGRO"
+  },
+  {
+    "expected": "VERSIONE_INCOMPATIBILE",
+    "id": "S13",
+    "observed": "VERSIONE_INCOMPATIBILE"
+  },
+  {
+    "expected": "SNAPSHOT_OBSOLETO",
+    "id": "S14",
+    "observed": "SNAPSHOT_OBSOLETO"
+  },
+  {
+    "expected": "BASELINE_INCOMPLETA",
+    "id": "S15",
+    "observed": "BASELINE_INCOMPLETA"
+  },
+  {
+    "expected": "COERENTE_1_FILE",
+    "id": "S16",
+    "observed": "COERENTE_1_FILE"
+  },
+  {
+    "expected": "COERENTE_7_FILE",
+    "id": "S17",
+    "observed": "COERENTE_7_FILE"
+  },
+  {
+    "expected": "HANDOFF_RISOLTO_7_VERSIONI",
+    "id": "S18",
+    "observed": "HANDOFF_RISOLTO_7_VERSIONI"
+  },
+  {
+    "expected": "CONFLITTO_REVIEWER",
+    "id": "S19",
+    "observed": "CONFLITTO_REVIEWER"
+  },
+  {
+    "expected": "N E0",
+    "id": "S20",
+    "observed": "N E0"
+  },
+  {
+    "expected": "SCHERMATA_SENZA_MOTIVO",
+    "id": "S21",
+    "observed": "SCHERMATA_SENZA_MOTIVO"
+  },
+  {
+    "expected": "REQUISITO_SENZA_VERIFICA",
+    "id": "S22",
+    "observed": "REQUISITO_SENZA_VERIFICA"
+  },
+  {
+    "expected": "COERENTE_7_FILE",
+    "id": "S23",
+    "observed": "COERENTE_7_FILE"
+  },
+  {
+    "expected": "CAMBIO_FORMALE_NON_AUTORIZZATO",
+    "id": "S24",
+    "observed": "CAMBIO_FORMALE_NON_AUTORIZZATO"
+  },
+  {
+    "expected": "COERENTE_5_FILE",
+    "id": "S25",
+    "observed": "COERENTE_5_FILE"
+  },
+  {
+    "expected": "DECISIONE_TECNICA_SENZA_FONDAMENTO",
+    "id": "S26",
+    "observed": "DECISIONE_TECNICA_SENZA_FONDAMENTO"
+  },
+  {
+    "expected": "ANCORA_CONSOLIDATA_DUPLICATA",
+    "id": "S27",
+    "observed": "ANCORA_CONSOLIDATA_DUPLICATA"
+  },
+  {
+    "expected": "APPROVATORE_NON_IDONEO",
+    "id": "S28",
+    "observed": "APPROVATORE_NON_IDONEO"
+  }
+]

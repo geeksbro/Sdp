@@ -32,3 +32,7 @@ L’adozione in un progetto richiede un proprio atto del Project Owner e ogni at
 [Stato del progetto](PROJECT-STATUS.md) · [Mandati](work-packages/README.md) · [Modifiche](CHANGELOG.md) · [Istruzioni per agenti](AGENTS.md) · [Manifest](release/MANIFEST.json) · [Note v0.1.0](release/NOTES-v0.1.0.md)
 
 WP-008 ha superato la revisione indipendente e la Foundation è stata approvata. DEC-054 autorizza la distribuzione `v0.1.0` nel repository privato `geeksbro/Sdp` alle condizioni di DEC-053. Tutti i diritti sono riservati. [Rapporto WP-008](reports/REPORT-008-FOUNDATION-VALIDATION.md)
+
+## Sviluppo v0.2.0
+
+Il branch `development/v0.2.0` contiene la proposta Product Context Architecture di WP-009. P00 e G-000 rimangono gli elementi operativi adottati. [Roadmap](docs/ROADMAP-v0.2.0.md) · [Architettura documentale](artifacts/README.md) · [Verifiche di sviluppo](docs/VALIDAZIONE-v0.2.0.md)

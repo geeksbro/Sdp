@@ -2,6 +2,12 @@
 
 Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
+## 0.2.0 (sviluppo)
+
+### WP-009 — Product Context Architecture · 2026-11-30
+
+- Formalizzati il profilo comune, le fonti autorevoli, il contesto per gli agenti e la roadmap. Consegnati due esempi concettuali, le interfacce proposte e i riscontri per revisione. [Rapporto WP-009](reports/REPORT-009-PRODUCT-CONTEXT-ARCHITECTURE.md)
+
 ## 0.1.0 (Foundation)
 
 ### Approvazione e mandato di rilascio · 2026-11-30

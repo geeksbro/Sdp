@@ -15,7 +15,9 @@
 | WP-007 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P00 e G-000 0.1.0, revisione WP-007/P00-R1, adottati in DEC-047. [Rapporto](reports/REPORT-007-PRODUCT-INITIATION.md) |
 | WP-008 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. DEC-054 identifica il candidato revisionato. [Mandato](work-packages/WP-008-FOUNDATION-VALIDATION.md) · [Rapporto](reports/REPORT-008-FOUNDATION-VALIDATION.md) |
 | Foundation | **APPROVATA** per la release `v0.1.0`. DEC-054 autorizza la distribuzione su `geeksbro/Sdp` privato dopo le verifiche di rilascio. |
-| Confine del mandato | Distribuzione della Foundation approvata. I protocolli successivi richiedono un proprio mandato. |
+| Foundation pubblicata | **RELEASED** su GitHub, tag `v0.1.0`, commit `0373072a1fe3a911189e23bff93e6a60da3add40`. [Release ufficiale](https://github.com/geeksbro/Sdp/releases/tag/v0.1.0) |
+| WP-009 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. [Mandato](work-packages/WP-009-PRODUCT-CONTEXT-ARCHITECTURE.md) · [Rapporto](reports/REPORT-009-PRODUCT-CONTEXT-ARCHITECTURE.md) |
+| Confine del mandato | DEC-055 autorizza WP-009. P01–P04, WP-010–014 e la distribuzione v0.2.0 sono pianificati e richiedono i rispettivi mandati. |
 
 ## Disponibile
 
@@ -31,3 +33,7 @@
 ## Distribuzione
 
 Il tag `v0.1.0` identifica il commit definitivo dopo la validazione GitHub Actions. L’atto e i limiti di destinazione sono registrati in DEC-053 e DEC-054. [Repository GitHub](https://github.com/geeksbro/Sdp) · [Note v0.1.0](release/NOTES-v0.1.0.md)
+
+## Sviluppo v0.2.0
+
+WP-009 consegna per revisione il candidato Product Context Architecture. [Roadmap v0.2.0](docs/ROADMAP-v0.2.0.md) · [Proposta comune](artifacts/README.md)

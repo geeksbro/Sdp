@@ -1,0 +1,16 @@
+# SDP v0.2.0 — Product & Engineering Definition
+
+**Piano di sviluppo · 2026-11-30.** La Foundation v0.1.0 governa autorità, protocolli, stati, qualità ed evidenze. P00 continua a governare la Product Vision. La v0.2.0 estende la copertura dalla visione adottata alla definizione di prodotto e al piano di implementazione. I sei artefatti rientrano nei protocolli SDP. [Baseline](../PROJECT-STATUS.md) · [Mandato WP-009](../work-packages/WP-009-PRODUCT-CONTEXT-ARCHITECTURE.md)
+
+| WP | Denominazione | Uscita prevista | Dipendenze e stato |
+| --- | --- | --- | --- |
+| WP-009 | Product Context Architecture | Architettura comune, interfacce, roadmap, esempi e riscontri | Foundation pubblicata. Unico WP autorizzato |
+| WP-010 | P01 — Requirements Engineering | Protocollo P01, standard PRD, template, istruzioni, esempi, criteri e G-001 | Richiede WP-009 approvato e mandato separato. Pianificato |
+| WP-011 | P02 — Experience Design | Protocollo P02, Application Flow, Design System, strumenti documentali e G-002 | Usa la base PRD e le interfacce WP-009. Pianificato |
+| WP-012 | P03 — Technical Architecture | Protocollo P03, TRD, Data Architecture, strumenti documentali e G-003 | Usa PRD e i contratti di esperienza pertinenti. Pianificato |
+| WP-013 | P04 — Implementation Planning | Protocollo P04, Implementation Plan, strumenti documentali e G-004 | Usa le versioni pertinenti degli artefatti precedenti. Pianificato |
+| WP-014 | Integrated Validation | Caso integrato da Vision a piano, regressione, prove di iterazione, portabilità e release readiness | Richiede le componenti precedenti adottate per la baseline candidata. Pianificato |
+
+I WP seguono i rispettivi mandati. L’ordine della pianificazione permette che i futuri artefatti interagiscano senza imporre un flusso di prodotto sempre sequenziale. La revisione integrata dovrà esercitare modifiche da PRD, Flow e Data Architecture, baseline coerenti, handoff, autorità indipendenti e blocco dell’implementazione senza mandato.
+
+La pubblicazione della v0.2.0 richiederà l’approvazione finale del Project Owner, verifica della portabilità e mandato di distribuzione. `main` e `v0.1.0` identificano la linea stabile durante lo sviluppo. La [specifica delle interfacce](../artifacts/INTERFACCE-P01-P04.md) è candidata, con i gate futuri riservati alle rispettive consegne.
