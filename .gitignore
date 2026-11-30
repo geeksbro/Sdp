@@ -1,0 +1,12 @@
+/SDP-0.1.0-WP-*-review.zip
+/.p00-mut-*/
+/.sdp-validation-*/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+CLAUDE.local.md
+AGENTS.override.md

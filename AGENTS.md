@@ -8,6 +8,8 @@ Gli agenti operano come Implementation Engineer. La direzione architetturale e m
 2. Verificare la radice Git effettiva e lo stato della working tree. Eseguire le operazioni Git esplicitando la directory di SDP. Preservare il lavoro esistente e operare entro i confini del mandato.
 3. Chiedere chiarimenti se il mandato lascia irrisolto un conflitto di scope che impedisce di procedere. L’apertura di un nuovo Work Package richiede autorizzazione esplicita.
 
+Per orientarsi usare il [Quick Start Foundation](docs/QUICK-START.md). L’adozione di P00 e G-000 risulta da DEC-047. Nei progetti che adottano SDP servono un atto di baseline e un mandato di progetto, distinti dall’accesso a questo repository.
+
 ## Durante l’implementazione
 
 - Usare Markdown per la documentazione. Motivare qualsiasi altro formato con una necessità tecnica concreta.
@@ -18,5 +20,6 @@ Gli agenti operano come Implementation Engineer. La direzione architetturale e m
 ## Alla consegna
 
 1. Verificare ogni criterio di accettazione con evidenze osservabili e indicare gli esiti effettivamente ottenuti.
+   Per i controlli locali della Foundation consultare [Validazione](docs/VALIDAZIONE.md).
 2. Aggiornare lo stato del progetto, l’indice e il registro delle modifiche in base al risultato. Collocare il rapporto di implementazione in `reports/`.
 3. Fermarsi dopo la consegna e attendere la revisione e l’autorizzazione prima di aprire un altro Work Package.

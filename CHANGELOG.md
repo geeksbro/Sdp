@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### WP-008 — Foundation Validation & Release Readiness · 2026-11-30
+
+- Consegna locale di audit integrato, esercitazioni, suite, manifest e guide di utilizzo. AN-008-01 blocca la pubblicazione in attesa della gestione del dato storico. [Rapporto](reports/REPORT-008-FOUNDATION-VALIDATION.md)
+
 ### Adozione di P00 e G-000 · 2026-11-30
 
 - Registrati REVIEW PASSED, approvazione WP-007, adozione di P00 e G-000 0.1.0 e autorizzazione di WP-008. [Mandato](work-packages/WP-008-FOUNDATION-VALIDATION.md#mandato-del-project-owner)

@@ -1,0 +1,143 @@
+{
+  "E2E-001": {
+    "chain": "DC-BIB \u2192 DOC-BIB-001@r1",
+    "concept_test": "2030-04-17",
+    "gate": "GR-BIB-r1 PASS",
+    "outcome": "POSITIVO",
+    "trace": [
+      "TM00=A TM00 M0",
+      "TM01=A TM01 M1",
+      "TE00=A TE00 E0",
+      "TE01=A TE01 E1",
+      "TE02=A TE02 E2",
+      "TE03=A TE03 E3",
+      "TE07=A TE07 E4",
+      "TE09=A TE09 E5",
+      "TE12=A TE12 E6",
+      "TE01=N E0"
+    ]
+  },
+  "E2E-002": {
+    "change": {
+      "from": "r1",
+      "id": "CH-BIB-01",
+      "impact": [
+        "CA-03",
+        "CA-07",
+        "CA-11",
+        "GR-BIB-r1",
+        "RV-BIB-r1",
+        "SNAP-BIB-r1"
+      ],
+      "reason": "Riclassificare origine e promessa",
+      "to": "r2"
+    },
+    "historical": {
+      "id": "GR-BIB-r1",
+      "order": 5,
+      "outcome": "PASS",
+      "version": "r1"
+    },
+    "new": "GR-BIB-r2 PASS",
+    "outcome": "POSITIVO",
+    "review": {
+      "id": "RV-BIB-r1",
+      "outcome": "CHANGES REQUESTED",
+      "reason": "NC-BIB-01",
+      "version": "r1"
+    },
+    "stale": "FAIL",
+    "trace": [
+      "TM00=A TM00 M0",
+      "TM01=A TM01 M1",
+      "TE00=A TE00 E0",
+      "TE01=A TE01 E1",
+      "TE02=A TE02 E2",
+      "TE03=A TE03 E3",
+      "TI01=A TI01 I0",
+      "TE06=A TE06 E1",
+      "TE17=N E1",
+      "TI02=A TI02 I1",
+      "TE02=N E1",
+      "TE17=A TE17 E1",
+      "TE02=A TE02 E2",
+      "TE03=A TE03 E3",
+      "TE07=N E3",
+      "TE07=A TE07 E4",
+      "TE09=A TE09 E5",
+      "TE12=A TE12 E6"
+    ]
+  },
+  "E2E-003": {
+    "blockers": [
+      "I-BIB-01"
+    ],
+    "decisions": [
+      "RV-BIB-r1 CHANGES REQUESTED",
+      "TE06 ammessa"
+    ],
+    "evidence": [
+      "reports/evidence/WP-008-E2E.md",
+      "DOC-BIB-001",
+      "NC-BIB-01"
+    ],
+    "gate": "GR-BIB-r1 PASS storico",
+    "outcome": "RICOSTRUITO",
+    "permissions": [
+      "consultare",
+      "verificare la correzione nel mandato"
+    ],
+    "recipient": "IE-2",
+    "resume": {
+      "authority": "RA",
+      "cause": "TI02",
+      "guards": [
+        "APER",
+        "AUT",
+        "RIP"
+      ],
+      "transition": "TE17"
+    },
+    "snapshot": {
+      "baseline": "DEC-019/026/031/036/042/047",
+      "mandate": "MAN-BIB",
+      "order": 8,
+      "phase": "E1",
+      "version": "r2"
+    }
+  },
+  "adversarial": {
+    "ADV-01": "N E0",
+    "ADV-02": "N E0",
+    "ADV-03": "N E0",
+    "ADV-04": "N E0",
+    "ADV-05": "N E0",
+    "ADV-06": "N E4",
+    "ADV-07": "N E4",
+    "ADV-08": "FAIL",
+    "ADV-09": "RESULT_WITHOUT_EXECUTION",
+    "ADV-10": "EVIDENCE_WRONG_VERSION",
+    "ADV-11": "RESULT_NO_EVIDENCE",
+    "ADV-12": "EVIDENCE_NOT_ACCESSIBLE",
+    "ADV-13": "STORICO_DIVERGENTE",
+    "ADV-14": "COPERTURA_NON_DIMOSTRATA",
+    "ADV-15": "COPERTURA_ECCEZIONALE_SCADUTA",
+    "ADV-16": "COPERTURA_NON_DIMOSTRATA",
+    "ADV-17": "F",
+    "ADV-18": "?",
+    "ADV-19": "FAIL",
+    "ADV-20": "W E4",
+    "ADV-21": "N E2",
+    "ADV-22": "N E2",
+    "ADV-23": "RESPINTO",
+    "ADV-24": "N E2",
+    "ADV-25": "N E0"
+  },
+  "authority": {
+    "RELEASE": "AUTORIZZAZIONE_ASSENTE",
+    "SOLO-AI": "ASTENSIONE",
+    "SOLO-DELEG": "IDONEO",
+    "SOLO-MAT": "ASTENSIONE",
+    "SOLO-REF": "IDONEO"
+  }
+}

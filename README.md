@@ -1,12 +1,21 @@
 # Software Development Protocol
 
-Software Development Protocol (SDP) è un progetto per definire uno standard operativo per l’intero ciclo di vita del software, dall’idea alla manutenzione del prodotto rilasciato. Lo standard è concepito per essere indipendente dal linguaggio di programmazione, dalla piattaforma e dall’agente AI utilizzato.
+**SDP v0.1.0 Foundation** è un insieme di regole e registri per governare il lavoro di sviluppo software con persone e agenti AI. Collega mandati, versioni, prove e decisioni. Il primo protocollo operativo adottato è **P00 — Product Initiation**, dall’idea a una visione documentata e a un giudizio umano.
 
-SDP mira a ridurre errori metodologici, regressioni, implementazioni incoerenti, decisioni non documentate e passaggi prematuri tra le fasi di sviluppo.
+## Inizia qui
 
-La versione **0.1.0 (Foundation)** comprende le fonti adottate indicate nello [stato del progetto](PROJECT-STATUS.md). Il [registro delle decisioni](DECISIONS.md) ne identifica le edizioni.
+- [Quick Start Foundation](docs/QUICK-START.md) · [Installazione e uso su MacBook](docs/MACBOOK.md)
+- [Integrazione in un progetto con Codex o Claude](docs/INTEGRAZIONE.md) · [Controlli locali](docs/VALIDAZIONE.md)
+- [Protocollo P00](protocols/P00-product-initiation.md) · [G-000 Concept Review](protocols/p00/G0-CONCEPT-REVIEW.md) · [Template ed esempi](protocols/p00/INDEX.md)
 
-## Riferimenti
+Per verificare una copia locale usa Python 3.10+ dalla radice, senza pacchetti esterni.
+
+```text
+Windows  python tools/validate_foundation.py
+macOS    python3 tools/validate_foundation.py
+```
+
+## Baseline adottata
 
 - [Master Protocol](MASTER-PROTOCOL.md)
 - [Protocol Standard adottato](protocols/PROTOCOL-STANDARD.md) e [Template](protocols/PROTOCOL-TEMPLATE.md)
@@ -14,9 +23,12 @@ La versione **0.1.0 (Foundation)** comprende le fonti adottate indicate nello [s
 - [Lifecycle & State Machine adottato](lifecycle/LIFECYCLE.md)
 - [Quality Gate System adottato](quality/QUALITY-GATE-SYSTEM.md)
 - [Evidence & Traceability System adottato](evidence/EVIDENCE-TRACEABILITY-SYSTEM.md)
-- [P00 — Product Initiation, candidato WP-007](protocols/P00-product-initiation.md) e [Quick Start](protocols/p00/QUICK-START.md)
-- [Stato del progetto](PROJECT-STATUS.md)
-- [Istruzioni operative per gli agenti AI](AGENTS.md)
-- [Registro delle decisioni](DECISIONS.md)
-- [Registro delle modifiche](CHANGELOG.md)
-- [Indice dei Work Package](work-packages/README.md)
+- [P00 e G-000 adottati in DEC-047](DECISIONS.md). I testi mantengono le intestazioni storiche della revisione WP-007/P00-R1
+
+L’adozione in un progetto richiede un proprio atto del Project Owner e ogni attività operativa ha il suo mandato. P00 conclude la definizione della visione. Architettura, implementazione e rilascio sono fuori dal perimetro del protocollo e i relativi protocolli restano da progettare. [Roadmap e limiti](docs/ROADMAP.md)
+
+## Stato e consegna
+
+[Stato del progetto](PROJECT-STATUS.md) · [Mandati](work-packages/README.md) · [Modifiche](CHANGELOG.md) · [Istruzioni per agenti](AGENTS.md) · [Manifest](release/MANIFEST.json) · [Note v0.1.0](release/NOTES-v0.1.0.md)
+
+La pubblicazione richiede approvazione e mandato separati. La consegna locale WP-008 documenta l’audit, i risultati e il rilievo storico che blocca il trasferimento. [Rapporto WP-008](reports/REPORT-008-FOUNDATION-VALIDATION.md)

@@ -13,6 +13,6 @@ Un Work Package è un’unità di lavoro con mandato e criteri di accettazione p
 | WP-005 | [Quality Gate System](WP-005-QUALITY-GATE-SYSTEM.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-005-QUALITY-GATE-SYSTEM.md) |
 | WP-006 | [Evidence & Traceability System](WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md) |
 | WP-007 | [P00 — Product Initiation](WP-007-PRODUCT-INITIATION.md) | 0.1.0 (Foundation) | [Rapporto di implementazione](../reports/REPORT-007-PRODUCT-INITIATION.md) |
-| WP-008 | [Foundation Validation & Release Readiness](WP-008-FOUNDATION-VALIDATION.md) | 0.1.0 (Foundation) | In lavorazione |
+| WP-008 | [Foundation Validation & Release Readiness](WP-008-FOUNDATION-VALIDATION.md) | 0.1.0 (Foundation) | [Rapporto di validazione](../reports/REPORT-008-FOUNDATION-VALIDATION.md) |
 
 Lo [stato del progetto](../PROJECT-STATUS.md) indica il Work Package corrente e il confine dell’autorizzazione.

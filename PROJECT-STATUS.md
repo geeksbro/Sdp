@@ -13,7 +13,7 @@
 | WP-005 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-005-QUALITY-GATE-SYSTEM.md) · [Rapporto storico](reports/REPORT-005-QUALITY-GATE-SYSTEM.md) |
 | WP-006 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) · [Rapporto](reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md) |
 | WP-007 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P00 e G-000 0.1.0, revisione WP-007/P00-R1, adottati in DEC-047. [Rapporto](reports/REPORT-007-PRODUCT-INITIATION.md) |
-| WP-008 | In lavorazione. [Mandato](work-packages/WP-008-FOUNDATION-VALIDATION.md) |
+| WP-008 | Consegna di validazione con **pubblicazione bloccata** da AN-008-01. [Mandato](work-packages/WP-008-FOUNDATION-VALIDATION.md) · [Rapporto](reports/REPORT-008-FOUNDATION-VALIDATION.md) |
 | Confine del mandato | WP-008. Gli atti di pubblicazione richiedono un mandato successivo. |
 
 ## Disponibile
@@ -25,7 +25,8 @@
 - Quality Gate System adottato in DEC-036. L’intestazione del documento identifica la consegna sottoposta a revisione. [Quality Gate System](quality/QUALITY-GATE-SYSTEM.md)
 - Evidence & Traceability System **0.1.0, testo WP-006**, adottato in DEC-042. L’intestazione identifica il testo sottoposto a revisione. [Evidence & Traceability System](evidence/EVIDENCE-TRACEABILITY-SYSTEM.md)
 - P00 e G-000 adottati secondo DEC-047. [Protocollo](protocols/P00-product-initiation.md) · [Gate](protocols/p00/G0-CONCEPT-REVIEW.md)
+- [Suite unificata e istruzioni](docs/VALIDAZIONE.md) · [Quick Start](docs/QUICK-START.md) · [Manifest](release/MANIFEST.json)
 
 ## Previsto
 
-Foundation Validation entro WP-008. Gli atti di pubblicazione dipendono da decisione umana e successivo mandato.
+Decisione competente su AN-008-01, riesame della consegna e atti di pubblicazione se autorizzati.

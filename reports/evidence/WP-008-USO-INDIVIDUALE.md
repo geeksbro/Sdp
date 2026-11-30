@@ -1,0 +1,18 @@
+# Uso individuale e indipendenza
+
+La forma di lavoro prevista è un Project Owner umano, uno o più agenti AI e i ruoli assegnati per oggetto e giudizio. MP-02.2 accerta i contributi effettivi. MP-10.2 riserva gli atti di approvazione a una persona competente. P00 §11 richiede revisione e approvazione della visione. [Master Protocol](../../MASTER-PROTOCOL.md) · [P00 §11](../../protocols/P00-product-initiation.md#11-revisione-e-approvazione)
+
+| Configurazione | Giudizio | Condizioni e conseguenze |
+| --- | --- | --- |
+| PO stabilisce mandato e criteri di riferimento, IE sviluppa la soluzione e le prove, RV indipendente | Il PO può svolgere AP per la specifica applicazione se competente e indipendente | Registrare da chi provengono soluzione, scelte ed evidenze. Chi giudica il merito dei criteri o delle proprie scelte applica una verifica distinta |
+| PO propone l’idea iniziale, indica un’esigenza e fornisce chiarimenti che lasciano all’IE le scelte del dossier | Esame per oggetto | Stabilire se il chiarimento è criterio o ha determinato direttamente la scelta valutata. Con attribuzione incerta il giudizio resta sospeso |
+| PO detta una soluzione, approva direttamente la scelta da valutare oppure riscrive una parte determinante della visione | PO si astiene da AP sul giudizio coinvolto | Designare un secondo essere umano competente e indipendente. In assenza, continuano solo le attività già consentite. La chiusura positiva attende |
+| Un agente redige, un secondo agente distinto esegue RV | Possibile con assegnazione e indipendenza dimostrate | Sessione, provider e nome dell’agente aiutano l’attribuzione. La sostanza dei contributi e il perimetro del giudizio determinano l’idoneità |
+| Agente diverso propone un’autorizzazione o approva in luogo della persona | Atto inefficace | L’AI può preparare, verificare o revisionare nei limiti assegnati. L’approvazione umana richiede un proprio atto |
+| RV e AP coincidono in una persona | Solo alle condizioni di MP-02.2 | Documentare rischio contenuto, indipendenza e assegnazione. Rischio alto o incerto richiede ruoli distinti |
+
+**Prova simulata.** SOLO-REF ha restituito IDONEO per PO estraneo a soluzione e prove. SOLO-MAT ha restituito ASTENSIONE quando PO figura tra i contributori. SOLO-DELEG ha restituito IDONEO per AP umano distinto. SOLO-AI ha restituito ASTENSIONE. ADV-06 e ADV-07 hanno negato TE09 anche con gli altri riscontri favorevoli. [Esiti](WP-008-ESITI.md)
+
+**Perimetro praticabile.** Un singolo sviluppatore può iniziare P00, incaricare gli agenti, conservare e valutare i riscontri e approvare la loro consegna quando MP-02.2 è soddisfatta. Se desidera determinare personalmente contenuti oggetto del giudizio, può organizzare un AP umano indipendente prima della consegna. Può anche mantenere il lavoro nello stato consentito e registrare un rinvio o un annullamento nelle forme disponibili. Separare in anticipo vincoli di riferimento e scelte delegate è utile solo se descrive i contributi reali. Una revisione su parti separabili richiede oggetti e giudizi distinti. Se le parti sono inseparabili l’intera decisione resta sospesa.
+
+**Richiesta RM-008-01.** Se il Project Owner vuole garantire sempre la chiusura con un’unica persona anche quando questa determina materialmente la visione, l’assetto adottato non consente tale risultato. La scelta fra mantenere la prerequisita indipendenza con AP esterno, limitare prospetticamente il proprio contributo alle condizioni consentite o aprire un riesame normativo spetta al Project Owner. Qualsiasi modifica segue MP-07 e MP-11. Nessuna modifica alla norma è proposta come già efficace.

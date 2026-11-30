@@ -1,0 +1,10 @@
+# Quick Start SDP Foundation
+
+1. Dalla radice SDP esegui `python tools/validate_foundation.py` su Windows oppure `python3 tools/validate_foundation.py` su macOS. Richiede Python 3.10+ e libreria standard. La [guida dei controlli](VALIDAZIONE.md) descrive gli stati.
+2. Leggi lo [stato del progetto](../PROJECT-STATUS.md) e il [registro](../DECISIONS.md). DEC-047 adotta P00 e G-000 0.1.0, revisione WP-007/P00-R1. Le intestazioni storiche «Per revisione» identificano i documenti immutabili approvati. Le identità sono nel [manifest](../release/MANIFEST.json).
+3. Nel nuovo progetto, il suo Project Owner registra l’adozione della baseline, il mandato specifico di P00, la durata, il perimetro e le assegnazioni. Predisponi revisione indipendente e approvazione umana prima di delegare l’elaborazione. Il [flusso di integrazione](INTEGRAZIONE.md) offre un modello compatto.
+4. Apri la radice del progetto in Codex o Claude. Comunica l’idea, il riferimento alla baseline e l’atto di mandato. Per esempio «Voglio una piccola app per annotare le scadenze. Applica la baseline identificata nel registro e avvia P00 entro il mandato MAN-01».
+5. Segui [P00](../protocols/P00-product-initiation.md) e usa i [template](../protocols/p00/TEMPLATES.md). Prima del giudizio chiedi dossier versionato, prove di G-000, stato LC, limiti e pendenze. Dopo il giudizio, consulta il consuntivo e fermati al confine del mandato.
+6. Se cambia agente, consegna i riferimenti [ETS](../evidence/TEMPLATES.md#handoff-tra-agenti) e la nuova assegnazione. Il ricevente accerta permessi e cause aperte. Con mandato incerto rimangono le sole attività amministrative consentite.
+
+SDP ha un solo protocollo operativo, P00. La conclusione di P00 non concede mandato per sviluppare. Per esercitarti senza un progetto reale usa il [caso A](../protocols/p00/examples/A-TURNI.md) e il [caso B](../protocols/p00/examples/B-AMBIGUO.md). La [guida P00 di consegna](../protocols/p00/QUICK-START.md) conserva il testo WP-007. Lo stato corrente dell’adozione è quello di DEC-047.
