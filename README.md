@@ -9,7 +9,7 @@ La versione **0.1.0 (Foundation)** comprende le fondazioni documentali e il Mast
 ## Riferimenti
 
 - [Master Protocol](MASTER-PROTOCOL.md)
-- [Protocol Standard e Template — proposta WP-003-R1](protocols/PROTOCOL-STANDARD.md)
+- [Protocol Standard adottato](protocols/PROTOCOL-STANDARD.md) e [Template](protocols/PROTOCOL-TEMPLATE.md)
 - [Istruzioni di compilazione e validazione](protocols/COMPILAZIONE-E-VALIDAZIONE.md)
 - [Stato del progetto](PROJECT-STATUS.md)
 - [Istruzioni operative per gli agenti AI](AGENTS.md)
