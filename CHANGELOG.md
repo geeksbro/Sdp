@@ -4,6 +4,11 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.2.0 (sviluppo)
 
+### WP-013 — Implementation Planning · 2026-11-30
+
+- Registrati REVIEW PASSED e approvazione WP-012. DEC-076 adotta P03, TRD Standard, Data Architecture Standard e G-003 e autorizza WP-013.
+- Consegnati per revisione P04, standard e template Implementation Plan, G-004, dossier e inventario per la futura validazione integrata. [Rapporto](reports/REPORT-013-IMPLEMENTATION-PLANNING.md)
+
 ### WP-012 — Technical Architecture · 2026-11-30
 
 - Registrati REVIEW PASSED e approvazione WP-011. DEC-071 adotta P02, Flow Standard, Design System Standard e G-002 e autorizza WP-012.

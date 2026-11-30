@@ -1,0 +1,344 @@
+[
+  {
+    "id": "S01",
+    "scenario": "Mandato P04 efficace",
+    "expected": "A TE01 E1",
+    "observed": "A TE01 E1"
+  },
+  {
+    "id": "S02",
+    "scenario": "Mandato assente",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S03",
+    "scenario": "Baseline tecnica B precedente non adottata",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S04",
+    "scenario": "Versione DS incompatibile",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S05",
+    "scenario": "Artefatto applicabile mancante",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S06",
+    "scenario": "Inapplicabilità motivata per perimetro documentale autonomo",
+    "expected": "ESCLUSIONE_MOTIVATA",
+    "observed": "ESCLUSIONE_MOTIVATA"
+  },
+  {
+    "id": "S07",
+    "scenario": "Requisito coperto con unità e CA",
+    "expected": "PIANO_STRUTTURA_VALIDA",
+    "observed": "PIANO_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S08",
+    "scenario": "Requisito senza copertura",
+    "expected": "REQ_SENZA_COPERTURA",
+    "observed": "REQ_SENZA_COPERTURA"
+  },
+  {
+    "id": "S09",
+    "scenario": "Attività candidata fuori perimetro",
+    "expected": "OPERAZIONE_FUORI_PERIMETRO",
+    "observed": "OPERAZIONE_FUORI_PERIMETRO"
+  },
+  {
+    "id": "S10",
+    "scenario": "Attività senza causa",
+    "expected": "UNITA_SENZA_MOTIVO",
+    "observed": "UNITA_SENZA_MOTIVO"
+  },
+  {
+    "id": "S11",
+    "scenario": "Unità con esito verificabile e DoD",
+    "expected": "PIANO_STRUTTURA_VALIDA",
+    "observed": "PIANO_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S12",
+    "scenario": "Unità troppo ampia con esiti indipendenti",
+    "expected": "UNITA_TROPPO_AMPIA",
+    "observed": "UNITA_TROPPO_AMPIA"
+  },
+  {
+    "id": "S13",
+    "scenario": "Frammento senza un risultato autonomo",
+    "expected": "FRAMMENTAZIONE_INGIUSTIFICATA",
+    "observed": "FRAMMENTAZIONE_INGIUSTIFICATA"
+  },
+  {
+    "id": "S14",
+    "scenario": "Deliverable non identificato",
+    "expected": "DELIVERABLE_NON_IDENTIFICATO",
+    "observed": "DELIVERABLE_NON_IDENTIFICATO"
+  },
+  {
+    "id": "S15",
+    "scenario": "Criterio di completamento mancante",
+    "expected": "CRITERIO_COMPLETAMENTO_MANCANTE",
+    "observed": "CRITERIO_COMPLETAMENTO_MANCANTE"
+  },
+  {
+    "id": "S16",
+    "scenario": "Precedenza valida e propagata",
+    "expected": "DIPENDENZA_RISOLTA",
+    "observed": "DIPENDENZA_RISOLTA"
+  },
+  {
+    "id": "S17",
+    "scenario": "Dipendenza inesistente",
+    "expected": "DIPENDENZA_INESISTENTE",
+    "observed": "DIPENDENZA_INESISTENTE"
+  },
+  {
+    "id": "S18",
+    "scenario": "Dipendenza circolare",
+    "expected": "DIPENDENZA_CICLICA",
+    "observed": "DIPENDENZA_CICLICA"
+  },
+  {
+    "id": "S19",
+    "scenario": "Ordine incompatibile",
+    "expected": "ORDINE_INCOMPATIBILE",
+    "observed": "ORDINE_INCOMPATIBILE"
+  },
+  {
+    "id": "S20",
+    "scenario": "Parallelo su confini vista distinti",
+    "expected": "PIANO_STRUTTURA_VALIDA",
+    "observed": "PIANO_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S21",
+    "scenario": "Parallelo incompatibile su confine condiviso",
+    "expected": "PARALLELISMO_INCOMPATIBILE",
+    "observed": "PARALLELISMO_INCOMPATIBILE"
+  },
+  {
+    "id": "S22",
+    "scenario": "Prerequisito empirico pianificato",
+    "expected": "PREREQUISITO_E_PROVA_PIANIFICATI",
+    "observed": "PREREQUISITO_E_PROVA_PIANIFICATI"
+  },
+  {
+    "id": "S23",
+    "scenario": "Prerequisito empirico irrisolto, bypass",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S24",
+    "scenario": "Fattibilità dichiarata risolta senza prova",
+    "expected": "FATTIBILITA_SENZA_EVIDENZA",
+    "observed": "FATTIBILITA_SENZA_EVIDENZA"
+  },
+  {
+    "id": "S25",
+    "scenario": "Unità pronta sul piano documentale",
+    "expected": "READY",
+    "observed": "READY"
+  },
+  {
+    "id": "S26",
+    "scenario": "Unità condizionata alla preparazione",
+    "expected": "CONDITIONAL",
+    "observed": "CONDITIONAL"
+  },
+  {
+    "id": "S27",
+    "scenario": "Unità bloccata dalla mappa dati",
+    "expected": "BLOCKED",
+    "observed": "BLOCKED"
+  },
+  {
+    "id": "S28",
+    "scenario": "Unità pronta senza autorizzazione",
+    "expected": "READY / SENZA_MANDATO",
+    "observed": "READY / SENZA_MANDATO"
+  },
+  {
+    "id": "S29",
+    "scenario": "Verifiche future con L07 e L27",
+    "expected": "AG07 PASS",
+    "observed": "AG07 PASS"
+  },
+  {
+    "id": "S30",
+    "scenario": "Verifica dichiarata eseguita senza evidenza",
+    "expected": "PIANO_L08_O_ESITO_INDEBITO",
+    "observed": "PIANO_L08_O_ESITO_INDEBITO"
+  },
+  {
+    "id": "S31",
+    "scenario": "Invariante senza copertura",
+    "expected": "INVARIANTE_SENZA_COPERTURA",
+    "observed": "INVARIANTE_SENZA_COPERTURA"
+  },
+  {
+    "id": "S32",
+    "scenario": "Contratto senza attività pertinente",
+    "expected": "CONTRATTO_SENZA_UNITA",
+    "observed": "CONTRATTO_SENZA_UNITA"
+  },
+  {
+    "id": "S33",
+    "scenario": "Regressione non considerata",
+    "expected": "REGRESSIONE_NON_CONSIDERATA",
+    "observed": "REGRESSIONE_NON_CONSIDERATA"
+  },
+  {
+    "id": "S34",
+    "scenario": "Punti di integrazione incrementale",
+    "expected": "PIANO_STRUTTURA_VALIDA",
+    "observed": "PIANO_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S35",
+    "scenario": "Integrazione finale priva di motivazione",
+    "expected": "INTEGRAZIONE_FINALE_NON_MOTIVATA",
+    "observed": "INTEGRAZIONE_FINALE_NON_MOTIVATA"
+  },
+  {
+    "id": "S36",
+    "scenario": "Rischio residuo con responsabile e risposta",
+    "expected": "SOSTENUTO",
+    "observed": "SOSTENUTO"
+  },
+  {
+    "id": "S37",
+    "scenario": "Stima ignota con condizione di riesame",
+    "expected": "PIANO_STRUTTURA_VALIDA",
+    "observed": "PIANO_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S38",
+    "scenario": "Data arbitraria in stima ignota",
+    "expected": "STIMA_ARBITRARIA",
+    "observed": "STIMA_ARBITRARIA"
+  },
+  {
+    "id": "S39",
+    "scenario": "Modifica di requisito con propagazione",
+    "expected": "UNIT-EDIT,UNIT-INTEGRATE,UNIT-READ,UNIT-STORE",
+    "observed": "UNIT-EDIT,UNIT-INTEGRATE,UNIT-READ,UNIT-STORE"
+  },
+  {
+    "id": "S40",
+    "scenario": "Modifica di contratto con propagazione",
+    "expected": "UNIT-INTEGRATE,UNIT-READ",
+    "observed": "UNIT-INTEGRATE,UNIT-READ"
+  },
+  {
+    "id": "S41",
+    "scenario": "Modifica del modello dati con propagazione",
+    "expected": "UNIT-EDIT,UNIT-INTEGRATE,UNIT-POC,UNIT-PREP,UNIT-READ,UNIT-STORE",
+    "observed": "UNIT-EDIT,UNIT-INTEGRATE,UNIT-POC,UNIT-PREP,UNIT-READ,UNIT-STORE"
+  },
+  {
+    "id": "S42",
+    "scenario": "Ripianificazione del bypass senza riuso del GR",
+    "expected": "ORDINE_CORRETTO_RIESAME_GR_NECESSARIO",
+    "observed": "ORDINE_CORRETTO_RIESAME_GR_NECESSARIO"
+  },
+  {
+    "id": "S43",
+    "scenario": "Riferimento obsoleto del dossier di unità",
+    "expected": "RIFERIMENTO_UNITA_OBSOLETO",
+    "observed": "RIFERIMENTO_UNITA_OBSOLETO"
+  },
+  {
+    "id": "S44",
+    "scenario": "Handoff documentato senza trasferimento di titolo",
+    "expected": "RICEVUTO_SOLA_LETTURA",
+    "observed": "RICEVUTO_SOLA_LETTURA"
+  },
+  {
+    "id": "S45",
+    "scenario": "G-004 favorevole con unità condizionate",
+    "expected": "AG07 PASS",
+    "observed": "AG07 PASS"
+  },
+  {
+    "id": "S46",
+    "scenario": "G-004 negativo per bypass",
+    "expected": "AG02 FAIL",
+    "observed": "AG02 FAIL"
+  },
+  {
+    "id": "S47",
+    "scenario": "G-004 indeterminato per base probatoria ignota",
+    "expected": "AG04 INDETERMINATE",
+    "observed": "AG04 INDETERMINATE"
+  },
+  {
+    "id": "S48",
+    "scenario": "Reviewer autore del piano",
+    "expected": "N E3",
+    "observed": "N E3"
+  },
+  {
+    "id": "S49",
+    "scenario": "Approver tenta di autoapprovare un proprio contributo",
+    "expected": "N E4",
+    "observed": "N E4"
+  },
+  {
+    "id": "S50",
+    "scenario": "Tentativo di implementazione su piano già approvato",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S51",
+    "scenario": "Studio preliminare autorizzato e consegna ordinaria negata",
+    "expected": "A TE01 E1 / N E1",
+    "observed": "A TE01 E1 / N E1"
+  },
+  {
+    "id": "S52",
+    "scenario": "Chiusura positiva con unità bloccate e prove future",
+    "expected": "E6_POSITIVO_PIANO_SENZA_MANDATO_OPERATIVO",
+    "observed": "E6_POSITIVO_PIANO_SENZA_MANDATO_OPERATIVO"
+  },
+  {
+    "id": "S53",
+    "scenario": "Chiusura negativa B con causa e annullamento",
+    "expected": "E6_ANNULLATO_DOPO_FAIL",
+    "observed": "E6_ANNULLATO_DOPO_FAIL"
+  },
+  {
+    "id": "S54",
+    "scenario": "OBS-022, arresto per CTR-READ e altri dati",
+    "expected": "STOP_DATI_CONFERMATO",
+    "observed": "STOP_DATI_CONFERMATO"
+  },
+  {
+    "id": "S55",
+    "scenario": "OBS-022, lacuna di dati privata del proprio arresto",
+    "expected": "LACUNA_DATI_SENZA_STOP",
+    "observed": "LACUNA_DATI_SENZA_STOP"
+  },
+  {
+    "id": "S56",
+    "scenario": "Inapplicabilità priva di autorità",
+    "expected": "ESCLUSIONE_NEGATA",
+    "observed": "ESCLUSIONE_NEGATA"
+  },
+  {
+    "id": "S57",
+    "scenario": "Evidenza fuori versione",
+    "expected": "PROVA_FUORI_VERSIONE",
+    "observed": "PROVA_FUORI_VERSIONE"
+  }
+]

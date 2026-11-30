@@ -19,8 +19,9 @@
 | WP-009 | **APPROVATO** dal Project Owner dopo **REVIEW PASSED** indipendente. DEC-060 adotta l’architettura comune nella baseline locale di sviluppo. [Rapporto](reports/REPORT-009-PRODUCT-CONTEXT-ARCHITECTURE.md) · [Decisioni](DECISIONS.md) |
 | WP-010 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P01, standard PRD e G-001 adottati da DEC-066 per la baseline di sviluppo. [Rapporto](reports/REPORT-010-REQUIREMENTS-ENGINEERING.md) |
 | WP-011 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P02, standard Flow e DS e G-002 adottati in DEC-071 per la baseline di sviluppo. [Rapporto](reports/REPORT-011-EXPERIENCE-DESIGN.md) |
-| WP-012 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. P03, standard TRD e Data Architecture e G-003 sono candidati. [Mandato](work-packages/WP-012-TECHNICAL-ARCHITECTURE.md) · [Rapporto](reports/REPORT-012-TECHNICAL-ARCHITECTURE.md) |
-| Confine del mandato | DEC-071 autorizza WP-012. P04, WP-013–014 e ogni pubblicazione richiedono i propri mandati. |
+| WP-012 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P03, standard TRD/Data e G-003 adottati in DEC-076 nello sviluppo. [Rapporto](reports/REPORT-012-TECHNICAL-ARCHITECTURE.md) |
+| WP-013 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. P04, Implementation Plan Standard e G-004 sono candidati. [Mandato](work-packages/WP-013-IMPLEMENTATION-PLANNING.md) · [Rapporto](reports/REPORT-013-IMPLEMENTATION-PLANNING.md) |
+| Confine del mandato | DEC-076 autorizza WP-013. WP-014, implementazione di prodotto e pubblicazione richiedono i propri mandati. |
 
 ## Disponibile
 
@@ -39,4 +40,4 @@ Il tag `v0.1.0` identifica il commit definitivo dopo la validazione GitHub Actio
 
 ## Sviluppo v0.2.0
 
-La Product Context Architecture adottata è identificata in DEC-060. P01, PRD e G-001 sono adottati in DEC-066. P02, Flow Standard, Design System Standard e G-002 sono adottati in DEC-071. P03, gli standard tecnici e G-003 sono disponibili per il giudizio indipendente. [Roadmap v0.2.0](docs/ROADMAP-v0.2.0.md) · [Architettura comune](artifacts/README.md) · [Validazione WP-012](docs/VALIDAZIONE-WP-012.md)
+La Product Context Architecture è adottata in DEC-060. P01, P02 e P03 con standard e gate sono adottati in DEC-066, DEC-071 e DEC-076. P04, Implementation Plan Standard e G-004 sono disponibili per il giudizio indipendente. [Roadmap v0.2.0](docs/ROADMAP-v0.2.0.md) · [Architettura comune](artifacts/README.md) · [Validazione WP-013](docs/VALIDAZIONE-WP-013.md)
