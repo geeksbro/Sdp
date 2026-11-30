@@ -12,8 +12,9 @@
 | WP-004 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-004-LIFECYCLE-STATE-MACHINE.md) · [Rapporto storico](reports/REPORT-004-LIFECYCLE-STATE-MACHINE.md) |
 | WP-005 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-005-QUALITY-GATE-SYSTEM.md) · [Rapporto storico](reports/REPORT-005-QUALITY-GATE-SYSTEM.md) |
 | WP-006 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) · [Rapporto](reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md) |
-| WP-007 | **READY FOR REVIEW**. P00 — Product Initiation 0.1.0, revisione WP-007/P00-R1. [Mandato](work-packages/WP-007-PRODUCT-INITIATION.md) · [Rapporto](reports/REPORT-007-PRODUCT-INITIATION.md) |
-| Confine del mandato | WP-007. WP-008 richiede un’autorizzazione separata. |
+| WP-007 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P00 e G-000 0.1.0, revisione WP-007/P00-R1, adottati in DEC-047. [Rapporto](reports/REPORT-007-PRODUCT-INITIATION.md) |
+| WP-008 | In lavorazione. [Mandato](work-packages/WP-008-FOUNDATION-VALIDATION.md) |
+| Confine del mandato | WP-008. Gli atti di pubblicazione richiedono un mandato successivo. |
 
 ## Disponibile
 
@@ -23,8 +24,8 @@
 - Lifecycle adottato secondo DEC-031. L’intestazione del file identifica la consegna sottoposta a revisione. [Lifecycle](lifecycle/LIFECYCLE.md)
 - Quality Gate System adottato in DEC-036. L’intestazione del documento identifica la consegna sottoposta a revisione. [Quality Gate System](quality/QUALITY-GATE-SYSTEM.md)
 - Evidence & Traceability System **0.1.0, testo WP-006**, adottato in DEC-042. L’intestazione identifica il testo sottoposto a revisione. [Evidence & Traceability System](evidence/EVIDENCE-TRACEABILITY-SYSTEM.md)
-- Candidato P00 con guida, G0, template, esempi e verifiche locali. [Protocollo](protocols/P00-product-initiation.md) · [Quick Start](protocols/p00/QUICK-START.md)
+- P00 e G-000 adottati secondo DEC-047. [Protocollo](protocols/P00-product-initiation.md) · [Gate](protocols/p00/G0-CONCEPT-REVIEW.md)
 
 ## Previsto
 
-Revisione indipendente di WP-007 e atti competenti sull’adozione. Foundation Validation e pubblicazione dipendono dai rispettivi mandati.
+Foundation Validation entro WP-008. Gli atti di pubblicazione dipendono da decisione umana e successivo mandato.

@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### Adozione di P00 e G-000 · 2026-11-30
+
+- Registrati REVIEW PASSED, approvazione WP-007, adozione di P00 e G-000 0.1.0 e autorizzazione di WP-008. [Mandato](work-packages/WP-008-FOUNDATION-VALIDATION.md#mandato-del-project-owner)
+
 ### WP-007 — P00 Product Initiation · 2026-11-30
 
 - Consegnati per revisione P00, Quick Start, guida, G0, template, matrici, due esecuzioni fittizie, verifiche ripetibili e inventario per Foundation Validation. [Rapporto WP-007](reports/REPORT-007-PRODUCT-INITIATION.md)
