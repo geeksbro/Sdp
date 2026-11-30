@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### Adozione dell’Evidence & Traceability System · 2026-11-30
+
+- Registrati REVIEW PASSED, approvazione WP-006, adozione del sistema 0.1.0, assegnazione di P00 e autorizzazione WP-007. [Mandato del Project Owner](work-packages/WP-007-PRODUCT-INITIATION.md#mandato-del-project-owner)
+
 ### WP-006 — Evidence & Traceability System · 2026-11-30
 
 - Consegnati per revisione standard di identità, catalogo delle prove, relazioni, storia, analisi d’impatto, Decision Snapshot, template e handoff verificabile. [Rapporto WP-006](reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md)

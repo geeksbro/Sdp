@@ -11,8 +11,9 @@
 | WP-003-R1 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Rapporto storico](reports/REPORT-003-R1-PROTOCOL-STANDARD-REFINEMENT.md) |
 | WP-004 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-004-LIFECYCLE-STATE-MACHINE.md) · [Rapporto storico](reports/REPORT-004-LIFECYCLE-STATE-MACHINE.md) |
 | WP-005 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-005-QUALITY-GATE-SYSTEM.md) · [Rapporto storico](reports/REPORT-005-QUALITY-GATE-SYSTEM.md) |
-| WP-006 | **READY FOR REVIEW**. Candidato Evidence & Traceability System consegnato per revisione indipendente. [Mandato](work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) · [Rapporto](reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md) |
-| Confine del mandato | WP-006. WP-007 e i successivi richiedono autorizzazioni separate. |
+| WP-006 | **APPROVATO** dal Project Owner dopo revisione indipendente con esito **REVIEW PASSED**. [Mandato](work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md) · [Rapporto](reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md) |
+| WP-007 | In lavorazione. P00 assegnato al Project Owner. [Mandato](work-packages/WP-007-PRODUCT-INITIATION.md) |
+| Confine del mandato | WP-007. WP-008 richiede un’autorizzazione separata. |
 
 ## Disponibile
 
@@ -21,8 +22,8 @@
 - Standard strutturale adottato per i protocolli subordinati secondo DEC-026. Il file conserva l’intestazione della consegna sottoposta a revisione. [Standard](protocols/PROTOCOL-STANDARD.md) · [Template](protocols/PROTOCOL-TEMPLATE.md) · [Istruzioni e checklist](protocols/COMPILAZIONE-E-VALIDAZIONE.md)
 - Lifecycle adottato secondo DEC-031. L’intestazione del file identifica la consegna sottoposta a revisione. [Lifecycle](lifecycle/LIFECYCLE.md)
 - Quality Gate System adottato in DEC-036. L’intestazione del documento identifica la consegna sottoposta a revisione. [Quality Gate System](quality/QUALITY-GATE-SYSTEM.md)
-- Evidence & Traceability System candidato, con riferimenti, quadro decisionale, template e handoff ripetibile. [Norma proposta](evidence/EVIDENCE-TRACEABILITY-SYSTEM.md)
+- Evidence & Traceability System **0.1.0, testo WP-006**, adottato in DEC-042. L’intestazione identifica il testo sottoposto a revisione. [Evidence & Traceability System](evidence/EVIDENCE-TRACEABILITY-SYSTEM.md)
 
 ## Previsto
 
-Revisione indipendente di WP-006 e decisione del Project Owner. I successivi elementi di governo e la pubblicazione dipendono dai rispettivi mandati.
+Consegna di WP-007 per revisione indipendente. Foundation Validation e pubblicazione dipendono dai rispettivi mandati.
