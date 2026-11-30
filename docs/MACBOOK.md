@@ -3,13 +3,13 @@
 Questa guida presuppone la futura pubblicazione privata e l’accesso autorizzato. Prima della pubblicazione si può usare lo ZIP locale per ripetere i controlli documentali senza storia Git.
 
 1. Apri Terminale e verifica `git --version`. Se Git manca, usa una distribuzione dalla [guida ufficiale Git per macOS](https://git-scm.com/install/mac). SDP usa Git per il clone e la verifica delle adozioni.
-2. Verifica l’accesso GitHub con l’account autorizzato al repository privato. Con GitHub CLI installata, usa i comandi sotto. Lascia al browser il login e al client la gestione delle credenziali. Usa la destinazione confermata al rilascio. Qui compare quella proposta. [Login GitHub CLI](https://cli.github.com/manual/gh_auth_login) · [Clone GitHub CLI](https://cli.github.com/manual/gh_repo_clone)
+2. Dopo la pubblicazione, verifica l’accesso GitHub con l’account autorizzato al repository privato. Con GitHub CLI installata, usa i comandi sotto. Lascia al browser il login e al client la gestione delle credenziali. Usa la destinazione confermata nel mandato di rilascio. [Login GitHub CLI](https://cli.github.com/manual/gh_auth_login) · [Clone GitHub CLI](https://cli.github.com/manual/gh_repo_clone)
 
 ```sh
 gh auth login --hostname github.com --web --git-protocol https
 gh auth status --hostname github.com
-gh repo clone geeksbro/SDP
-cd SDP
+gh repo clone geeksbro/Sdp
+cd Sdp
 git status --short
 ```
 

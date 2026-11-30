@@ -7,6 +7,7 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 ### WP-008 — Foundation Validation & Release Readiness · 2026-11-30
 
 - Consegna locale di audit integrato, esercitazioni, suite, manifest e guide di utilizzo. AN-008-01 blocca la pubblicazione in attesa della gestione del dato storico. [Rapporto](reports/REPORT-008-FOUNDATION-VALIDATION.md)
+- DEC-053 autorizza l’inclusione del contatto storico nel solo repository privato `geeksbro/Sdp`. L’audit circoscritto chiude AN-008-01 e la consegna passa a READY FOR REVIEW.
 
 ### Adozione di P00 e G-000 · 2026-11-30
 

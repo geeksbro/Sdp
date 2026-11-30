@@ -15,6 +15,6 @@ Le invarianti sono confrontate con il modello adottato e con la [traccia osserva
 | FI-09 | Decisione coerente con il quadro | LC INV05/13, ETS-05 | ADV-20 attende, E2E-002 respinge invio con giudizio r1 |
 | FI-10 | Completezza separata dal merito | MP-06, MP-12, G-000 | ADV-09/11/12, P00 caso B e riesame. I modelli hanno avuto premesse in parte strutturate, prive di prova sufficiente |
 | FI-11 | Istanza successiva con titolo proprio | MP-05.2, LC-07, LC INV09/12 | E2E-001 positivo e nuovo avvio negato, ADV-25 |
-| FI-12 | Autorizzazione umana della release distinta dai controlli | Mandato WP-008, MP-01.2/10.2 | Esercizio RELEASE con esito tecnico favorevole e atto mancante. Pubblicazione bloccata anche dall’audit; nessun remoto o tag definitivo osservato |
+| FI-12 | Autorizzazione umana della release distinta dai controlli | Mandato WP-008, MP-01.2/10.2 | Esercizio RELEASE con esito tecnico favorevole e atto mancante. DEC-053 riguarda il dato storico. Nessun remoto configurato nel clone di lavoro o tag definitivo osservato |
 
 Un giudizio di conformità va riferito alla prescrizione, alla versione e a quanto effettivamente osservato. Esecuzione reale di un progetto, affidabilità di un agente e autentica identità del soggetto restano giudizi del progetto.

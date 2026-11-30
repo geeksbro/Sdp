@@ -22,10 +22,13 @@ NAME_BLOCK = re.compile(r"(?i)(?:^|/)(?:\.env(?:[.-].*)?|id_(?:rsa|ed25519)|cred
 ARTIFACT = re.compile(r"(?i)\.(?:zip|exe|dmg|dll|o|pyc|sqlite|xlsx|mp[34])$")
 PSEUDONYM = re.compile(rb"(?i)(?:\.invalid|@users\.noreply\.github\.com)$")
 MAIL = re.compile(rb"^(?:author|committer|tagger) .+ <([^<>]+)> \d+ [+-]\d{4}$",re.M)
+# DEC-053 covers only the metadata already reachable from the reviewed commit.
+PRIVATE_REPOSITORY = "geeksbro/Sdp"
+REVIEWED_HISTORY = "67809ba6fe4967e39a507317dea87dd2f901c568"
 
 
 def git(*args):
-    return subprocess.check_output(["git","-C",str(ROOT),*args],stderr=subprocess.PIPE)
+    return subprocess.check_output(["git","--no-replace-objects","-C",str(ROOT),*args],stderr=subprocess.PIPE)
 
 
 def git_paths(*args):
@@ -45,11 +48,15 @@ def redact_paths(paths):
     return sorted(name for name in paths if not categories(name.encode("utf-8")) and "\n" not in name)
 
 
-def scan_history():
-    commits = git("rev-list","--all","--reflog","HEAD").decode("ascii").splitlines()
+def scan_history(private_candidate=False):
+    # The reviewed transfer concerns HEAD and its ancestors, never other refs or reflogs.
+    revisions = ("HEAD",) if private_candidate else ("--all","--reflog","HEAD")
+    commits = git("rev-list",*revisions).decode("ascii").splitlines()
+    approved = set(git("rev-list",REVIEWED_HISTORY).decode("ascii").splitlines()) if private_candidate else set()
     objects = defaultdict(set)
-    metadata_commits = 0
+    metadata_commits = approved_metadata_commits = 0
     contacts = set()
+    uncovered_contacts = set()
     message_categories = Counter()
     for commit in commits:
         commit_contents = git("cat-file","commit",commit)
@@ -58,18 +65,24 @@ def scan_history():
         if emails:
             metadata_commits += 1
             contacts.update(emails)
+            if commit in approved:
+                approved_metadata_commits += 1
+            else:
+                uncovered_contacts.update(emails)
         message_categories.update(categories(message))
         for record in git("ls-tree","-r","-z",commit).split(b"\0"):
             if record:
                 prefix, _, name = record.partition(b"\t")
                 mode, kind, oid = prefix.split()
                 objects[(kind,oid,mode)].add(name.decode("utf-8"))
-    tags = git("for-each-ref","--format=%(objecttype) %(objectname)","refs/tags").splitlines()
+    tags = [] if private_candidate else git("for-each-ref","--format=%(objecttype) %(objectname)","refs/tags").splitlines()
     for line in tags:
         kind, oid = line.split()
         if kind == b"tag":
             header, _, message = git("cat-file","tag",oid.decode("ascii")).partition(b"\n\n")
-            contacts.update(value for value in MAIL.findall(header) if not PSEUDONYM.search(value))
+            emails = {value for value in MAIL.findall(header) if not PSEUDONYM.search(value)}
+            contacts.update(emails)
+            uncovered_contacts.update(emails)
             message_categories.update(categories(message))
     findings = defaultdict(set)
     counts = Counter()
@@ -86,6 +99,7 @@ def scan_history():
             findings[mark].update(names)
             counts[mark] += 1
     return {"commits":len(commits),"objects":len(objects),"metadata_commits":metadata_commits,
+            "approved_metadata_commits":approved_metadata_commits,"uncovered_identity_count":len(uncovered_contacts),
             "identity_count":len(contacts),"tag_count":len(tags),"message_categories":dict(message_categories),
             "findings":{mark:{"objects":count,"path_count":len(findings[mark]),
                               "paths":redact_paths(findings[mark])} for mark,count in sorted(counts.items())}}
@@ -130,6 +144,8 @@ def self_test():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--self-test",action="store_true")
+    parser.add_argument("--private-repository",choices=[PRIVATE_REPOSITORY],
+                        help="Applica DEC-053 ai soli antenati di HEAD per la destinazione privata indicata.")
     args = parser.parse_args()
     self_test()
     if args.self_test:
@@ -138,12 +154,22 @@ def main():
     if Path(git("rev-parse","--show-toplevel").decode("utf-8").strip()).resolve() != ROOT:
         print("Audit della cronologia non eseguito: usare il clone del repository.",file=sys.stderr)
         return 2
-    history, current = scan_history(), scan_current()
+    if args.private_repository and git("rev-parse","--is-shallow-repository").strip() != b"false":
+        print("Audit mirato non eseguito: serve una cronologia Git completa.",file=sys.stderr)
+        return 2
+    try:
+        if args.private_repository:
+            git("merge-base","--is-ancestor",REVIEWED_HISTORY,"HEAD")
+        history, current = scan_history(bool(args.private_repository)), scan_current()
+    except subprocess.CalledProcessError:
+        print("Audit non eseguito: riferimenti Git necessari indisponibili.",file=sys.stderr)
+        return 2
     private = set(SIGNATURES) - {"percorso workspace"}
     private |= {"nome sensibile","tipo speciale","binario","artefatto"}
-    blocking = (history["identity_count"] or set(history["findings"]) & private
+    blocking = (history["uncovered_identity_count"] or set(history["findings"]) & private
                 or set(history["message_categories"]) & private or set(current["findings"]) & private)
-    result = {"history":history,"current":current,"publication":"BLOCCATA" if blocking else "DA_DECIDERE"}
+    result = {"history":history,"current":current,"private_repository":args.private_repository,
+              "publication":"BLOCCATA" if blocking else "DA_DECIDERE"}
     print(json.dumps(result,ensure_ascii=True,sort_keys=True))
     return 3 if blocking else 0
 

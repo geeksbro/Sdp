@@ -31,4 +31,4 @@ L’adozione in un progetto richiede un proprio atto del Project Owner e ogni at
 
 [Stato del progetto](PROJECT-STATUS.md) · [Mandati](work-packages/README.md) · [Modifiche](CHANGELOG.md) · [Istruzioni per agenti](AGENTS.md) · [Manifest](release/MANIFEST.json) · [Note v0.1.0](release/NOTES-v0.1.0.md)
 
-La pubblicazione richiede approvazione e mandato separati. La consegna locale WP-008 documenta l’audit, i risultati e il rilievo storico che blocca il trasferimento. [Rapporto WP-008](reports/REPORT-008-FOUNDATION-VALIDATION.md)
+WP-008 attende revisione indipendente. DEC-053 chiude il rilievo sui metadati storici per `geeksbro/Sdp` privato. La pubblicazione richiede approvazione e mandato separati. [Rapporto WP-008](reports/REPORT-008-FOUNDATION-VALIDATION.md)

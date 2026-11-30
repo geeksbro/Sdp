@@ -9,4 +9,4 @@ Bozza delle note della prima release. La Foundation comprende le fonti di govern
 
 Per iniziare usa il [Quick Start](../docs/QUICK-START.md). [Inventario](MANIFEST.json) · [Limiti e roadmap](../docs/ROADMAP.md) · [Rapporto WP-008](../reports/REPORT-008-FOUNDATION-VALIDATION.md)
 
-**Distribuzione.** Destinazione proposta GitHub `geeksbro/SDP`, privata, con versione proposta `v0.1.0`. Visibilità, destinazione, licenza e autorizzazione restano da deliberare. Il [rapporto di sicurezza](../reports/evidence/WP-008-SICUREZZA.md) governa la rimozione del blocco prima di qualsiasi trasferimento.
+**Distribuzione.** Destinazione privata verificata su GitHub `geeksbro/Sdp`, con versione proposta `v0.1.0`. L’inclusione del contatto storico è autorizzata entro DEC-053. Il mandato successivo conferma destinazione, visibilità e condizioni di licenza e pubblicazione. [Rapporto di sicurezza](../reports/evidence/WP-008-SICUREZZA.md)
