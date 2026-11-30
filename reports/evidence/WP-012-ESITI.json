@@ -1,0 +1,368 @@
+[
+  {
+    "id": "S01",
+    "scenario": "Mandato P03 efficace",
+    "expected": "A TE01 E1",
+    "observed": "A TE01 E1"
+  },
+  {
+    "id": "S02",
+    "scenario": "Mandato P03 assente",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S03",
+    "scenario": "PRD non adottato",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S04",
+    "scenario": "Flow non adottato, coppia B storica",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S05",
+    "scenario": "Versione DS incompatibile",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S06",
+    "scenario": "Requisito privo di responsabilità tecnica",
+    "expected": "REQUISITO_SENZA_RESPONSABILITA",
+    "observed": "REQUISITO_SENZA_RESPONSABILITA"
+  },
+  {
+    "id": "S07",
+    "scenario": "Componente privo di motivazione",
+    "expected": "COMPONENTE_SENZA_MOTIVO",
+    "observed": "COMPONENTE_SENZA_MOTIVO"
+  },
+  {
+    "id": "S08",
+    "scenario": "Responsabilità duplicate",
+    "expected": "RESPONSABILITA_DUPLICATA",
+    "observed": "RESPONSABILITA_DUPLICATA"
+  },
+  {
+    "id": "S09",
+    "scenario": "Contratto completo con prima/evento/dopo",
+    "expected": "COPPIA_STRUTTURA_VALIDA",
+    "observed": "COPPIA_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S10",
+    "scenario": "Contratto incompleto, rivalutazione assente",
+    "expected": "CONTRATTO_INCOMPLETO",
+    "observed": "CONTRATTO_INCOMPLETO"
+  },
+  {
+    "id": "S11",
+    "scenario": "Contratto incompatibile con Flow",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S12",
+    "scenario": "Dipendenza ciclica non gestita",
+    "expected": "DIPENDENZA_CICLICA",
+    "observed": "DIPENDENZA_CICLICA"
+  },
+  {
+    "id": "S13",
+    "scenario": "Tecnologia motivata su alternative e prova",
+    "expected": "COPPIA_STRUTTURA_VALIDA",
+    "observed": "COPPIA_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S14",
+    "scenario": "Tecnologia scelta senza alternative",
+    "expected": "TECNOLOGIA_ARBITRARIA",
+    "observed": "TECNOLOGIA_ARBITRARIA"
+  },
+  {
+    "id": "S15",
+    "scenario": "Compatibilità determinante indeterminata",
+    "expected": "DUBBIO",
+    "observed": "DUBBIO"
+  },
+  {
+    "id": "S16",
+    "scenario": "PoC pianificata con L27 e senza prova",
+    "expected": "POC_PIANIFICATA",
+    "observed": "POC_PIANIFICATA"
+  },
+  {
+    "id": "S17",
+    "scenario": "PoC dichiarata senza evidenza",
+    "expected": "PIANO_L08_O_ESITO_INDEBITO",
+    "observed": "PIANO_L08_O_ESITO_INDEBITO"
+  },
+  {
+    "id": "S18",
+    "scenario": "Prestazione senza copertura",
+    "expected": "PRESTAZIONE_SENZA_COPERTURA",
+    "observed": "PRESTAZIONE_SENZA_COPERTURA"
+  },
+  {
+    "id": "S19",
+    "scenario": "Architettura sproporzionata accertata nella specifica",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S20",
+    "scenario": "Entità e identità risolte",
+    "expected": "COPPIA_STRUTTURA_VALIDA",
+    "observed": "COPPIA_STRUTTURA_VALIDA"
+  },
+  {
+    "id": "S21",
+    "scenario": "Identità duplicata nel modello",
+    "expected": "ID_DUPLICATO",
+    "observed": "ID_DUPLICATO"
+  },
+  {
+    "id": "S22",
+    "scenario": "Attributo senza semantica",
+    "expected": "ATTRIBUTO_AMBIGUO",
+    "observed": "ATTRIBUTO_AMBIGUO"
+  },
+  {
+    "id": "S23",
+    "scenario": "Relazione incoerente con entità inesistente",
+    "expected": "RELAZIONE_INCOERENTE",
+    "observed": "RELAZIONE_INCOERENTE"
+  },
+  {
+    "id": "S24",
+    "scenario": "Cardinalità non definita",
+    "expected": "CARDINALITA_NON_DEFINITA",
+    "observed": "CARDINALITA_NON_DEFINITA"
+  },
+  {
+    "id": "S25",
+    "scenario": "Invariante assegnata alla sola UI",
+    "expected": "INVARIANTE_SENZA_RESPONSABILE",
+    "observed": "INVARIANTE_SENZA_RESPONSABILE"
+  },
+  {
+    "id": "S26",
+    "scenario": "Dato necessario al Flow mancante",
+    "expected": "DATO_FLOW_ASSENTE",
+    "observed": "DATO_FLOW_ASSENTE"
+  },
+  {
+    "id": "S27",
+    "scenario": "Violazione accertata d’integrità sul ritento",
+    "expected": "NEGATIVO",
+    "observed": "NEGATIVO"
+  },
+  {
+    "id": "S28",
+    "scenario": "Aggiornamento atomico pianificato",
+    "expected": "COMMIT_ATOMICO_PIANIFICATO",
+    "observed": "COMMIT_ATOMICO_PIANIFICATO"
+  },
+  {
+    "id": "S29",
+    "scenario": "Scrittura parzialmente completata",
+    "expected": "PARZIALE_CONSERVA_INTERO",
+    "observed": "PARZIALE_CONSERVA_INTERO"
+  },
+  {
+    "id": "S30",
+    "scenario": "Recupero dopo interruzione",
+    "expected": "RECUPERO_DA_VERSIONE_INTERA",
+    "observed": "RECUPERO_DA_VERSIONE_INTERA"
+  },
+  {
+    "id": "S31",
+    "scenario": "Accesso offline nella specifica",
+    "expected": "OFFLINE_DICHIARATO",
+    "observed": "OFFLINE_DICHIARATO"
+  },
+  {
+    "id": "S32",
+    "scenario": "Due aggiornamenti incompatibili",
+    "expected": "CONFLITTO_RIFIUTATO_RILETTURA",
+    "observed": "CONFLITTO_RIFIUTATO_RILETTURA"
+  },
+  {
+    "id": "S33",
+    "scenario": "Persistenza remota incompatibile con PRD locale",
+    "expected": "PERSISTENZA_INCOMPATIBILE_CON_PRD",
+    "observed": "PERSISTENZA_INCOMPATIBILE_CON_PRD"
+  },
+  {
+    "id": "S34",
+    "scenario": "Migrazione pianificata con custodia",
+    "expected": "MIGRAZIONE_PIANIFICATA",
+    "observed": "MIGRAZIONE_PIANIFICATA"
+  },
+  {
+    "id": "S35",
+    "scenario": "Migrazione dichiarata incompatibile",
+    "expected": "MIGRAZIONE_INCOMPATIBILE",
+    "observed": "MIGRAZIONE_INCOMPATIBILE"
+  },
+  {
+    "id": "S36",
+    "scenario": "Perdita non gestita, rientro di migrazione assente",
+    "expected": "PERDITA_DATI_NON_GESTITA",
+    "observed": "PERDITA_DATI_NON_GESTITA"
+  },
+  {
+    "id": "S37",
+    "scenario": "Dato sensibile senza classificazione",
+    "expected": "DATO_NON_CLASSIFICATO",
+    "observed": "DATO_NON_CLASSIFICATO"
+  },
+  {
+    "id": "S38",
+    "scenario": "Autorizzazione incompatibile, indirizzo in audit",
+    "expected": "AUTORIZZAZIONE_INCOMPATIBILE",
+    "observed": "AUTORIZZAZIONE_INCOMPATIBILE"
+  },
+  {
+    "id": "S39",
+    "scenario": "Segreto in configurazione non protetta",
+    "expected": "SEGRETO_IN_CONFIGURAZIONE_NON_PROTETTA",
+    "observed": "SEGRETO_IN_CONFIGURAZIONE_NON_PROTETTA"
+  },
+  {
+    "id": "S40",
+    "scenario": "Mitigazione dichiarata verificata senza prova",
+    "expected": "MITIGAZIONE_SENZA_PROVA",
+    "observed": "MITIGAZIONE_SENZA_PROVA"
+  },
+  {
+    "id": "S41",
+    "scenario": "Cambio di contratto e delta TRD",
+    "expected": "DATA_E_PROVE_DA_RIVALUTARE",
+    "observed": "DATA_E_PROVE_DA_RIVALUTARE"
+  },
+  {
+    "id": "S42",
+    "scenario": "Cambio modello dati con coinvolgimento contratti",
+    "expected": "PROVE_E_CONTRATTI_DA_RIVALUTARE",
+    "observed": "PROVE_E_CONTRATTI_DA_RIVALUTARE"
+  },
+  {
+    "id": "S43",
+    "scenario": "Impatto trasversale da PRD a valle",
+    "expected": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO",
+    "observed": "PRD->DATA,DS,FLOW,PLAN,TRD; RIESAME; STORICO_INTEGRO"
+  },
+  {
+    "id": "S44",
+    "scenario": "Evidenza fuori versione",
+    "expected": "PROVA_FUORI_VERSIONE",
+    "observed": "PROVA_FUORI_VERSIONE"
+  },
+  {
+    "id": "S45",
+    "scenario": "G-003 favorevole",
+    "expected": "AG07 PASS",
+    "observed": "AG07 PASS"
+  },
+  {
+    "id": "S46",
+    "scenario": "G-003 negativo",
+    "expected": "AG02 FAIL",
+    "observed": "AG02 FAIL"
+  },
+  {
+    "id": "S47",
+    "scenario": "G-003 indeterminato senza difetto accertato",
+    "expected": "AG04 INDETERMINATE",
+    "observed": "AG04 INDETERMINATE"
+  },
+  {
+    "id": "S48",
+    "scenario": "Reviewer autore, anche con provider diverso",
+    "expected": "N E3",
+    "observed": "N E3"
+  },
+  {
+    "id": "S49",
+    "scenario": "Tentativo P04 senza titolo",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S50",
+    "scenario": "Tentativo di implementazione senza titolo",
+    "expected": "N E0",
+    "observed": "N E0"
+  },
+  {
+    "id": "S51",
+    "scenario": "Studio preliminare autorizzato e consegna negata",
+    "expected": "A TE01 E1 / N E1",
+    "observed": "A TE01 E1 / N E1"
+  },
+  {
+    "id": "S52",
+    "scenario": "Uscita positiva con prove di prodotto, PoC e benchmark futuri",
+    "expected": "E6_POSITIVO_CON_PROVE_FUTURE",
+    "observed": "E6_POSITIVO_CON_PROVE_FUTURE"
+  },
+  {
+    "id": "S53",
+    "scenario": "Annullamento B dopo FAIL e causa registrata",
+    "expected": "E6_ANNULLATO_DOPO_FAIL",
+    "observed": "E6_ANNULLATO_DOPO_FAIL"
+  },
+  {
+    "id": "S54",
+    "scenario": "PO esprime vincoli, IE distinto, RV e AP idonei",
+    "expected": "A TE07 E4 / A TE09 E5",
+    "observed": "A TE07 E4 / A TE09 E5"
+  },
+  {
+    "id": "S55",
+    "scenario": "Unico AP umano coinvolto nella redazione",
+    "expected": "N E4",
+    "observed": "N E4"
+  },
+  {
+    "id": "S56",
+    "scenario": "OBS-021, nuova lettura pertinente vuota",
+    "expected": "ST_EMPTY_DA_NUOVA_LETTURA",
+    "observed": "ST_EMPTY_DA_NUOVA_LETTURA"
+  },
+  {
+    "id": "S57",
+    "scenario": "OBS-021, risposta vuota precedente e tardiva",
+    "expected": "MANTIENE_ST_LIST_RISPOSTA_TARDIVA",
+    "observed": "MANTIENE_ST_LIST_RISPOSTA_TARDIVA"
+  },
+  {
+    "id": "S58",
+    "scenario": "OBS-021, riposo esplicito",
+    "expected": "RIPOSO_DISTINTO_DAL_VUOTO",
+    "observed": "RIPOSO_DISTINTO_DAL_VUOTO"
+  },
+  {
+    "id": "S59",
+    "scenario": "OBS-021, nuova lettura fallita",
+    "expected": "MANTIENE_ST_LIST_ESITO_NON_CONCLUSIVO",
+    "observed": "MANTIENE_ST_LIST_ESITO_NON_CONCLUSIVO"
+  },
+  {
+    "id": "S60",
+    "scenario": "ADR senza Decision Snapshot",
+    "expected": "DECISIONE_SENZA_FONDAMENTO",
+    "observed": "DECISIONE_SENZA_FONDAMENTO"
+  },
+  {
+    "id": "S61",
+    "scenario": "Delta d’architettura alla fonte PRD",
+    "expected": "PROPOSTA_PRD_CON_STORICO_INTEGRO",
+    "observed": "PROPOSTA_PRD_CON_STORICO_INTEGRO"
+  }
+]

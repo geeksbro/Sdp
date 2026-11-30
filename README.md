@@ -35,4 +35,4 @@ WP-008 ha superato la revisione indipendente e la Foundation è stata approvata.
 
 ## Sviluppo v0.2.0
 
-Sul branch `development/v0.2.0`, DEC-060 adotta l’architettura comune e DEC-066 adotta P01, lo standard PRD e G-001. WP-011 consegna per revisione P02, Application Flow, Design System e G-002. [Roadmap](docs/ROADMAP-v0.2.0.md) · [P01](protocols/P01-requirements-engineering.md) · [P02](protocols/P02-experience-design.md) · [Validazione WP-011](docs/VALIDAZIONE-WP-011.md)
+Sul branch `development/v0.2.0`, DEC-060 adotta l’architettura comune, DEC-066 adotta P01 e DEC-071 adotta P02 con i rispettivi standard e gate. WP-012 consegna per revisione P03, TRD, Data Architecture e G-003. [Roadmap](docs/ROADMAP-v0.2.0.md) · [P01](protocols/P01-requirements-engineering.md) · [P02](protocols/P02-experience-design.md) · [P03](protocols/P03-technical-architecture.md) · [Validazione WP-012](docs/VALIDAZIONE-WP-012.md)

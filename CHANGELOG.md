@@ -4,6 +4,11 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.2.0 (sviluppo)
 
+### WP-012 — Technical Architecture · 2026-11-30
+
+- Registrati REVIEW PASSED e approvazione WP-011. DEC-071 adotta P02, Flow Standard, Design System Standard e G-002 e autorizza WP-012.
+- Consegnati per revisione P03, standard e template TRD e Data Architecture, G-003, dossier illustrativi, matrici LC/ETS, OBS-020 e OBS-021, scenari e strumenti. [Rapporto](reports/REPORT-012-TECHNICAL-ARCHITECTURE.md)
+
 ### WP-011 — Experience Design · 2026-11-30
 
 - Registrati REVIEW PASSED e approvazione WP-010. DEC-066 adotta P01, lo standard PRD e G-001 nella baseline di sviluppo e autorizza WP-011.
