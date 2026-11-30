@@ -4,6 +4,10 @@ Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
 ## 0.1.0 (Foundation)
 
+### Adozione del Quality Gate System · 2026-11-30
+
+- Registrati REVIEW PASSED, approvazione WP-005, adozione del Quality Gate System 0.1.0 e autorizzazione WP-006. [Mandato del Project Owner](work-packages/WP-006-EVIDENCE-TRACEABILITY-SYSTEM.md#mandato-del-project-owner)
+
 ### WP-005 — Quality Gate System · 2026-11-30
 
 - Consegnati per revisione standard, template, risultati, integrazione delle guardie, catalogo, esempi e verifiche dei Quality Gate. [Rapporto WP-005](reports/REPORT-005-QUALITY-GATE-SYSTEM.md)
