@@ -1,0 +1,49 @@
+{
+  "episode": "A3 dopo la sola adozione simulata del piano",
+  "unit": "UNIT-READ",
+  "assignment": {
+    "id": "ASG-A3-RCV",
+    "receiver": "Ricevente A3",
+    "allowed": [
+      "read",
+      "report-discrepancies"
+    ],
+    "simulated": true
+  },
+  "sourceRoles": {
+    "authority": {
+      "file": "reports/evidence/wp014/TURNI-R3.md",
+      "needles": [
+        "MAN-A3-PLAN",
+        "APP-A3-PLAN",
+        "Autorità operativa pendente",
+        "P-COMMIT-A",
+        "UNIT-READ",
+        "VFY-474/475",
+        "APP-A3-ARCH",
+        "ALIAS-A1"
+      ]
+    },
+    "requirements": {
+      "file": "artifacts/prd/examples/CASO-A-TURNI.md",
+      "needles": [
+        "REQ-001@2",
+        "CA-01@2",
+        "REQ-104@1",
+        "CA-04@1",
+        "entro 8 s"
+      ]
+    },
+    "context": {
+      "file": "artifacts/planning/examples/turni/PLAN.md",
+      "needles": [
+        "UNIT-READ",
+        "UNIT-STORE",
+        "VFY-474",
+        "VFY-475",
+        "L27",
+        "PLANNED"
+      ]
+    }
+  }
+}

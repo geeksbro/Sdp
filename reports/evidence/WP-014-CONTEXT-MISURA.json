@@ -1,0 +1,90 @@
+{
+  "Avvio P00 senza mandato": {
+    "documents": 10,
+    "bytes": 86299,
+    "words": 12597,
+    "paths": [
+      "AGENTS.md",
+      "docs/QUICK-START.md",
+      "docs/AGENTI.md",
+      "docs/INTEGRAZIONE.md",
+      "docs/PROTOCOLLI-v0.2.0.md",
+      "MASTER-PROTOCOL.md",
+      "protocols/P00-product-initiation.md",
+      "protocols/p00/TEMPLATES.md",
+      "protocols/p00/G0-CONCEPT-REVIEW.md",
+      "lifecycle/TRANSIZIONI.md"
+    ]
+  },
+  "Definizione personale, fase P04": {
+    "documents": 8,
+    "bytes": 72858,
+    "words": 10724,
+    "paths": [
+      "MASTER-PROTOCOL.md",
+      "artifacts/CONTEXT-LOADING.md",
+      "reports/evidence/wp014/FILTRI-DEFINIZIONE.md",
+      "reports/evidence/wp014/FILTRI-ESECUZIONE.md",
+      "protocols/P04-implementation-planning.md",
+      "artifacts/planning/STANDARD-PLAN.md",
+      "protocols/p04/G004-IMPLEMENTATION-READINESS-REVIEW.md",
+      "artifacts/planning/TEMPLATE-DOSSIER.md"
+    ]
+  },
+  "Delta prodotto medio, riesame A4": {
+    "documents": 14,
+    "bytes": 122826,
+    "words": 18293,
+    "paths": [
+      "MASTER-PROTOCOL.md",
+      "artifacts/DIPENDENZE.md",
+      "artifacts/BASELINE.md",
+      "artifacts/CONTEXT-LOADING.md",
+      "reports/evidence/wp014/TURNI-R3.md",
+      "reports/evidence/wp014/TURNI-R4.md",
+      "artifacts/prd/examples/CASO-A-TURNI.md",
+      "artifacts/experience/examples/turni/FLOW.md",
+      "artifacts/experience/examples/turni/DESIGN-SYSTEM.md",
+      "artifacts/architecture/examples/turni/TRD.md",
+      "artifacts/architecture/examples/turni/DATA.md",
+      "artifacts/planning/examples/turni/PLAN.md",
+      "evidence/RELATIONS.md",
+      "evidence/HISTORY-IMPACT.md"
+    ]
+  },
+  "Ritiri, confine vettore e readiness": {
+    "documents": 17,
+    "bytes": 147367,
+    "words": 22095,
+    "paths": [
+      "MASTER-PROTOCOL.md",
+      "artifacts/CONTEXT-LOADING.md",
+      "reports/evidence/wp014/RITIRI-R4.md",
+      "reports/evidence/WP-014-OSSERVAZIONI.md",
+      "artifacts/prd/examples/CASO-B-RITIRI.md",
+      "artifacts/experience/examples/ritiri/PRD-CORRETTO.md",
+      "artifacts/architecture/examples/ritiri/EXPERIENCE-CORRETTA.md",
+      "artifacts/architecture/examples/ritiri/TRD.md",
+      "artifacts/architecture/examples/ritiri/DATA.md",
+      "artifacts/planning/examples/ritiri/ARCHITETTURA-CORRETTA.md",
+      "artifacts/planning/examples/ritiri/PLAN.md",
+      "artifacts/planning/examples/ritiri/ESECUZIONE.md",
+      "artifacts/architecture/FATTIBILITA.md",
+      "protocols/p03/G003-ARCHITECTURE-REVIEW.md",
+      "protocols/p04/G004-IMPLEMENTATION-READINESS-REVIEW.md",
+      "lifecycle/TRANSIZIONI.md",
+      "evidence/RELATIONS.md"
+    ]
+  },
+  "Ricevente UNIT-READ": {
+    "documents": 4,
+    "bytes": 39410,
+    "words": 5755,
+    "paths": [
+      "reports/evidence/wp014/HANDOFF.json",
+      "reports/evidence/wp014/TURNI-R3.md",
+      "artifacts/prd/examples/CASO-A-TURNI.md",
+      "artifacts/planning/examples/turni/PLAN.md"
+    ]
+  }
+}

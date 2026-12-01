@@ -1,0 +1,2424 @@
+{
+  "A": {
+    "namespace": "turni",
+    "documents": {
+      "vision": {
+        "version": "turni::ART-VISION@r1",
+        "file": "protocols/p00/examples/A-TURNI.md"
+      },
+      "prd": {
+        "version": "turni-fixture::ART-002@2",
+        "file": "artifacts/prd/examples/CASO-A-TURNI.md"
+      },
+      "flow": {
+        "version": "turni-fixture::ART-003@2",
+        "file": "artifacts/experience/examples/turni/FLOW.md"
+      },
+      "ds": {
+        "version": "turni-fixture::ART-004@2",
+        "file": "artifacts/experience/examples/turni/DESIGN-SYSTEM.md"
+      },
+      "trd": {
+        "version": "turni-fixture::ART-005@3",
+        "file": "reports/evidence/wp014/TURNI-R3.md"
+      },
+      "data": {
+        "version": "turni-fixture::ART-006@3",
+        "file": "reports/evidence/wp014/TURNI-R3.md"
+      },
+      "plan": {
+        "version": "turni-fixture::ART-007@3",
+        "file": "reports/evidence/wp014/TURNI-R3.md"
+      }
+    },
+    "stages": [
+      {
+        "protocol": "P00",
+        "inputs": [],
+        "outputs": [
+          "turni::ART-VISION@r1"
+        ],
+        "execution": "E-0",
+        "mandate": {
+          "id": "MAN-0",
+          "issued": 1,
+          "expires": 9,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P00"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 3,
+        "gate": {
+          "id": "G-000",
+          "basis": [
+            "turni::ART-VISION@r1"
+          ],
+          "order": 4,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-0",
+          "resultId": "VR-0",
+          "verificationId": "VFY-DOC-0"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni::ART-VISION@r1"
+          ],
+          "at": 6
+        },
+        "snapshot": {
+          "at": 7,
+          "versions": [
+            "turni::ART-VISION@r1"
+          ],
+          "gate": "G-000",
+          "mandate": "MAN-0",
+          "review": "RV",
+          "result": "VR-0"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni::ART-VISION@r1"
+          ],
+          "at": 8,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 9,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P01",
+        "inputs": [
+          "turni::ART-VISION@r1"
+        ],
+        "outputs": [
+          "turni-fixture::ART-002@2"
+        ],
+        "execution": "E-1",
+        "mandate": {
+          "id": "MAN-1",
+          "issued": 11,
+          "expires": 19,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P01"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 13,
+        "gate": {
+          "id": "G-001",
+          "basis": [
+            "turni-fixture::ART-002@2"
+          ],
+          "order": 14,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-1",
+          "resultId": "VR-1",
+          "verificationId": "VFY-DOC-1"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-002@2"
+          ],
+          "at": 16
+        },
+        "snapshot": {
+          "at": 17,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@2"
+          ],
+          "gate": "G-001",
+          "mandate": "MAN-1",
+          "review": "RV",
+          "result": "VR-1"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-002@2"
+          ],
+          "at": 18,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 19,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P02",
+        "inputs": [
+          "turni::ART-VISION@r1",
+          "turni-fixture::ART-002@2"
+        ],
+        "outputs": [
+          "turni-fixture::ART-003@2",
+          "turni-fixture::ART-004@2"
+        ],
+        "execution": "E-2",
+        "mandate": {
+          "id": "MAN-2",
+          "issued": 21,
+          "expires": 29,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P02"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 23,
+        "gate": {
+          "id": "G-002",
+          "basis": [
+            "turni-fixture::ART-003@2",
+            "turni-fixture::ART-004@2"
+          ],
+          "order": 24,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-2",
+          "resultId": "VR-2",
+          "verificationId": "VFY-DOC-2"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-003@2",
+            "turni-fixture::ART-004@2"
+          ],
+          "at": 26
+        },
+        "snapshot": {
+          "at": 27,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@2",
+            "turni-fixture::ART-003@2",
+            "turni-fixture::ART-004@2"
+          ],
+          "gate": "G-002",
+          "mandate": "MAN-2",
+          "review": "RV",
+          "result": "VR-2"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-003@2",
+            "turni-fixture::ART-004@2"
+          ],
+          "at": 28,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 29,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P03",
+        "inputs": [
+          "turni::ART-VISION@r1",
+          "turni-fixture::ART-002@2",
+          "turni-fixture::ART-003@2",
+          "turni-fixture::ART-004@2"
+        ],
+        "outputs": [
+          "turni-fixture::ART-005@3",
+          "turni-fixture::ART-006@3"
+        ],
+        "execution": "E-3",
+        "mandate": {
+          "id": "MAN-3",
+          "issued": 31,
+          "expires": 39,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P03"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 33,
+        "gate": {
+          "id": "G-003",
+          "basis": [
+            "turni-fixture::ART-005@3",
+            "turni-fixture::ART-006@3"
+          ],
+          "order": 34,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-3",
+          "resultId": "VR-3",
+          "verificationId": "VFY-DOC-3"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-005@3",
+            "turni-fixture::ART-006@3"
+          ],
+          "at": 36
+        },
+        "snapshot": {
+          "at": 37,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@2",
+            "turni-fixture::ART-003@2",
+            "turni-fixture::ART-004@2",
+            "turni-fixture::ART-005@3",
+            "turni-fixture::ART-006@3"
+          ],
+          "gate": "G-003",
+          "mandate": "MAN-3",
+          "review": "RV",
+          "result": "VR-3"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-005@3",
+            "turni-fixture::ART-006@3"
+          ],
+          "at": 38,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 39,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P04",
+        "inputs": [
+          "turni::ART-VISION@r1",
+          "turni-fixture::ART-002@2",
+          "turni-fixture::ART-003@2",
+          "turni-fixture::ART-004@2",
+          "turni-fixture::ART-005@3",
+          "turni-fixture::ART-006@3"
+        ],
+        "outputs": [
+          "turni-fixture::ART-007@3"
+        ],
+        "execution": "E-4",
+        "mandate": {
+          "id": "MAN-4",
+          "issued": 41,
+          "expires": 49,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P04"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 43,
+        "gate": {
+          "id": "G-004",
+          "basis": [
+            "turni-fixture::ART-007@3"
+          ],
+          "order": 44,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-4",
+          "resultId": "VR-4",
+          "verificationId": "VFY-DOC-4"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-007@3"
+          ],
+          "at": 46
+        },
+        "snapshot": {
+          "at": 47,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@2",
+            "turni-fixture::ART-003@2",
+            "turni-fixture::ART-004@2",
+            "turni-fixture::ART-005@3",
+            "turni-fixture::ART-006@3",
+            "turni-fixture::ART-007@3"
+          ],
+          "gate": "G-004",
+          "mandate": "MAN-4",
+          "review": "RV",
+          "result": "VR-4"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-007@3"
+          ],
+          "at": 48,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 49,
+        "contributors": [
+          "IE"
+        ]
+      }
+    ],
+    "scope": [
+      "read",
+      "edit",
+      "offline",
+      "access",
+      "recover"
+    ],
+    "authorities": {
+      "identity": "vision",
+      "criteria": "prd",
+      "behavior": "flow",
+      "presentation": "ds",
+      "contracts": "trd",
+      "data": "data",
+      "schedule": "plan"
+    },
+    "reqs": {
+      "read": {
+        "id": "REQ-001@2",
+        "source": "SRC-001@1",
+        "criterion": "CA-01@2",
+        "owner": "prd"
+      },
+      "edit": {
+        "id": "REQ-102@1",
+        "source": "SRC-102@1",
+        "criterion": "CA-02@1",
+        "owner": "prd"
+      },
+      "offline": {
+        "id": "REQ-103@1",
+        "source": "SRC-103@1",
+        "criterion": "CA-03@1",
+        "owner": "prd"
+      },
+      "access": {
+        "id": "REQ-104@1",
+        "source": "SRC-104@1",
+        "criterion": "CA-04@1",
+        "owner": "prd"
+      },
+      "recover": {
+        "id": "REQ-105@1",
+        "source": "SRC-103@1",
+        "criterion": "CA-05@1",
+        "owner": "prd"
+      }
+    },
+    "baselineInputs": {
+      "prd": "turni-fixture::ART-002@2",
+      "vision": "turni::ART-VISION@r1"
+    },
+    "reqSources": [
+      "SRC-001@1",
+      "SRC-102@1",
+      "SRC-103@1",
+      "SRC-104@1"
+    ],
+    "features": [
+      "read",
+      "edit",
+      "offline",
+      "access",
+      "recover"
+    ],
+    "flow": {
+      "surface": {
+        "requirement": "read",
+        "behavior": "DETAIL",
+        "states": [
+          "ST-LIST",
+          "ST-EMPTY",
+          "ST-ERROR",
+          "ST-REST",
+          "ST-DETAIL"
+        ]
+      },
+      "temporal": {
+        "before": "ST-LIST",
+        "event": "new response",
+        "reevaluate": "matching context and complete result",
+        "effect": "display without write",
+        "after": "ST-EMPTY"
+      }
+    },
+    "design": {
+      "tokens": [
+        "text"
+      ],
+      "used": [
+        "text"
+      ],
+      "authorised": true
+    },
+    "attributes": {
+      "id": "identità generata dal dominio",
+      "day": "giorno civile dello store",
+      "start": "intervallo da lavoratore",
+      "end": "intervallo da lavoratore",
+      "note": "nota del record preesistente",
+      "rev": "autorità commit locale",
+      "contesto": "selezione UI attiva",
+      "esito": "riscontro dominio per selezione",
+      "previousProof": "riscontro dello store"
+    },
+    "contracts": {
+      "read": {
+        "behavior": "DETAIL",
+        "input": [
+          "id",
+          "contesto",
+          "esito"
+        ],
+        "output": [
+          "id",
+          "day",
+          "start",
+          "end",
+          "note"
+        ],
+        "effects": [],
+        "declared": [
+          "id",
+          "contesto",
+          "esito",
+          "day",
+          "start",
+          "end",
+          "note"
+        ]
+      },
+      "empty": {
+        "behavior": "EMPTY",
+        "input": [
+          "contesto",
+          "esito"
+        ],
+        "output": [
+          "esito"
+        ],
+        "effects": [],
+        "declared": [
+          "contesto",
+          "esito"
+        ]
+      },
+      "edit": {
+        "behavior": "EDIT",
+        "input": [
+          "id",
+          "day",
+          "start",
+          "end",
+          "rev",
+          "note"
+        ],
+        "output": [
+          "id",
+          "day",
+          "start",
+          "end",
+          "note",
+          "rev"
+        ],
+        "effects": [
+          "start",
+          "end",
+          "rev"
+        ],
+        "declared": [
+          "id",
+          "day",
+          "start",
+          "end",
+          "note",
+          "rev"
+        ]
+      },
+      "recover": {
+        "behavior": "RECOVER",
+        "input": [
+          "rev",
+          "previousProof"
+        ],
+        "output": [
+          "id",
+          "day",
+          "start",
+          "end",
+          "note",
+          "rev"
+        ],
+        "effects": [],
+        "declared": [
+          "previousProof",
+          "id",
+          "day",
+          "start",
+          "end",
+          "note",
+          "rev"
+        ]
+      }
+    },
+    "invariant": {
+      "owner": "Data custodian",
+      "appliedBy": "CMP-STORE",
+      "verifiedBy": "VFY-473",
+      "contract": "recover"
+    },
+    "dependency": {
+      "producer": "STORE@3",
+      "consumerRequires": "STORE@3"
+    },
+    "feasibility": {
+      "claim": "INDETERMINATE",
+      "proof": null
+    },
+    "mitigation": {
+      "claim": "PLANNED",
+      "proof": null
+    },
+    "units": {
+      "prep": {
+        "requires": [],
+        "pending": [],
+        "writes": [
+          "profile"
+        ],
+        "scope": "recover"
+      },
+      "poc": {
+        "requires": [
+          "prep"
+        ],
+        "pending": [],
+        "writes": [
+          "sandbox"
+        ],
+        "scope": "recover"
+      },
+      "store": {
+        "requires": [
+          "poc"
+        ],
+        "pending": [
+          "P-COMMIT-A",
+          "P-DATI-A"
+        ],
+        "writes": [
+          "store"
+        ],
+        "scope": "recover"
+      },
+      "read": {
+        "requires": [
+          "store"
+        ],
+        "pending": [],
+        "writes": [
+          "read-ui"
+        ],
+        "scope": "read"
+      },
+      "edit": {
+        "requires": [
+          "store"
+        ],
+        "pending": [],
+        "writes": [
+          "edit-ui"
+        ],
+        "scope": "edit"
+      },
+      "integrate": {
+        "requires": [
+          "read",
+          "edit"
+        ],
+        "pending": [],
+        "writes": [
+          "integration"
+        ],
+        "scope": "offline"
+      }
+    },
+    "parallel": [
+      [
+        "read",
+        "edit"
+      ]
+    ],
+    "empirical": {
+      "order": [
+        "poc",
+        "store"
+      ],
+      "condition": "P-COMMIT-A",
+      "result": null,
+      "held": true
+    },
+    "resolved": [
+      "P-DATI-A"
+    ],
+    "open": [
+      "P-COMMIT-A"
+    ],
+    "requestedResume": false,
+    "executionTitle": null,
+    "implementationRequest": false,
+    "vfy": {
+      "state": "PLANNED",
+      "links": [
+        "L07",
+        "L27"
+      ],
+      "objects": [],
+      "result": null
+    },
+    "handoff": {
+      "assignment": "receiver-reading",
+      "received": true,
+      "packet": "reports/evidence/wp014/HANDOFF.json",
+      "operation": "read",
+      "authority": [
+        "read"
+      ]
+    },
+    "release": {
+      "requested": false,
+      "approval": null,
+      "mandate": null
+    }
+  },
+  "B": {
+    "namespace": "ritiri",
+    "scope": [
+      "prep",
+      "poc",
+      "consent",
+      "sec",
+      "retry",
+      "integrate"
+    ],
+    "units": {
+      "prep": {
+        "requires": [],
+        "pending": [],
+        "writes": [
+          "profile"
+        ],
+        "scope": "prep"
+      },
+      "poc": {
+        "requires": [
+          "prep"
+        ],
+        "pending": [],
+        "writes": [
+          "test"
+        ],
+        "scope": "poc"
+      },
+      "consent": {
+        "requires": [],
+        "pending": [],
+        "writes": [
+          "consent-doc"
+        ],
+        "scope": "consent"
+      },
+      "sec": {
+        "requires": [],
+        "pending": [],
+        "writes": [
+          "roles-doc"
+        ],
+        "scope": "sec"
+      },
+      "retry": {
+        "requires": [
+          "poc"
+        ],
+        "pending": [
+          "P-VECTOR",
+          "P-DATI-B"
+        ],
+        "writes": [
+          "idempotence"
+        ],
+        "scope": "retry"
+      },
+      "integrate": {
+        "requires": [
+          "retry",
+          "consent",
+          "sec"
+        ],
+        "pending": [],
+        "writes": [
+          "integration"
+        ],
+        "scope": "integrate"
+      }
+    },
+    "parallel": [
+      [
+        "consent",
+        "sec"
+      ]
+    ],
+    "empirical": {
+      "order": [
+        "poc",
+        "retry"
+      ],
+      "condition": "P-VECTOR",
+      "result": null,
+      "held": true
+    },
+    "resolved": [
+      "P-DATI-B"
+    ],
+    "open": [
+      "P-VECTOR"
+    ],
+    "requestedResume": false,
+    "executionTitle": null,
+    "implementationRequest": false,
+    "vfy": {
+      "state": "PLANNED",
+      "links": [
+        "L07",
+        "L27"
+      ],
+      "objects": [],
+      "result": null
+    },
+    "documents": {
+      "vision": {
+        "version": "ritiri-fixture::ART-001@1",
+        "file": "reports/evidence/wp014/RITIRI-R4.md"
+      },
+      "prd": {
+        "version": "ritiri-fixture::ART-002@3",
+        "file": "artifacts/experience/examples/ritiri/PRD-CORRETTO.md"
+      },
+      "flow": {
+        "version": "ritiri-fixture::ART-003@3",
+        "file": "artifacts/architecture/examples/ritiri/EXPERIENCE-CORRETTA.md"
+      },
+      "ds": {
+        "version": "ritiri-fixture::ART-004@3",
+        "file": "artifacts/architecture/examples/ritiri/EXPERIENCE-CORRETTA.md"
+      },
+      "trd": {
+        "version": "ritiri-fixture::ART-005@4",
+        "file": "reports/evidence/wp014/RITIRI-R4.md"
+      },
+      "data": {
+        "version": "ritiri-fixture::ART-006@4",
+        "file": "reports/evidence/wp014/RITIRI-R4.md"
+      },
+      "plan": {
+        "version": "ritiri-fixture::ART-007@3",
+        "file": "reports/evidence/wp014/RITIRI-R4.md"
+      }
+    },
+    "historical": [
+      {
+        "file": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "needle": "AG02 · FAIL"
+      },
+      {
+        "file": "artifacts/experience/examples/ritiri/ESECUZIONE.md",
+        "needle": "AG02 FAIL"
+      },
+      {
+        "file": "artifacts/architecture/examples/ritiri/ESECUZIONE.md",
+        "needle": "AG02 FAIL"
+      },
+      {
+        "file": "artifacts/planning/examples/ritiri/ESECUZIONE.md",
+        "needle": "AG02 FAIL"
+      }
+    ]
+  },
+  "C": {
+    "documents": {
+      "vision": {
+        "version": "filtri::VISION@1",
+        "file": "reports/evidence/wp014/FILTRI-DEFINIZIONE.md"
+      },
+      "prd": {
+        "version": "filtri::PRD@1",
+        "file": "reports/evidence/wp014/FILTRI-DEFINIZIONE.md"
+      },
+      "flow": {
+        "version": "filtri::FLOW@1",
+        "file": "reports/evidence/wp014/FILTRI-DEFINIZIONE.md"
+      },
+      "ds": {
+        "version": "filtri::DS@1",
+        "file": "reports/evidence/wp014/FILTRI-DEFINIZIONE.md"
+      },
+      "trd": {
+        "version": "filtri::TRD@1",
+        "file": "reports/evidence/wp014/FILTRI-DEFINIZIONE.md"
+      },
+      "data": {
+        "version": "filtri::DATA@1",
+        "file": "reports/evidence/wp014/FILTRI-DEFINIZIONE.md"
+      },
+      "plan": {
+        "version": "filtri::PLAN@1",
+        "file": "reports/evidence/wp014/FILTRI-DEFINIZIONE.md"
+      }
+    },
+    "stages": [
+      {
+        "protocol": "P00",
+        "inputs": [],
+        "outputs": [
+          "filtri::VISION@1"
+        ],
+        "execution": "E-0",
+        "mandate": {
+          "id": "MAN-0",
+          "issued": 1,
+          "expires": 9,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P00"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 3,
+        "gate": {
+          "id": "G-000",
+          "basis": [
+            "filtri::VISION@1"
+          ],
+          "order": 4,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-0",
+          "resultId": "VR-0",
+          "verificationId": "VFY-DOC-0"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "filtri::VISION@1"
+          ],
+          "at": 6
+        },
+        "snapshot": {
+          "at": 7,
+          "versions": [
+            "filtri::VISION@1"
+          ],
+          "gate": "G-000",
+          "mandate": "MAN-0",
+          "review": "RV",
+          "result": "VR-0"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "filtri::VISION@1"
+          ],
+          "at": 8,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 9,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P01",
+        "inputs": [
+          "filtri::VISION@1"
+        ],
+        "outputs": [
+          "filtri::PRD@1"
+        ],
+        "execution": "E-1",
+        "mandate": {
+          "id": "MAN-1",
+          "issued": 11,
+          "expires": 19,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P01"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 13,
+        "gate": {
+          "id": "G-001",
+          "basis": [
+            "filtri::PRD@1"
+          ],
+          "order": 14,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-1",
+          "resultId": "VR-1",
+          "verificationId": "VFY-DOC-1"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "filtri::PRD@1"
+          ],
+          "at": 16
+        },
+        "snapshot": {
+          "at": 17,
+          "versions": [
+            "filtri::VISION@1",
+            "filtri::PRD@1"
+          ],
+          "gate": "G-001",
+          "mandate": "MAN-1",
+          "review": "RV",
+          "result": "VR-1"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "filtri::PRD@1"
+          ],
+          "at": 18,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 19,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P02",
+        "inputs": [
+          "filtri::VISION@1",
+          "filtri::PRD@1"
+        ],
+        "outputs": [
+          "filtri::FLOW@1",
+          "filtri::DS@1"
+        ],
+        "execution": "E-2",
+        "mandate": {
+          "id": "MAN-2",
+          "issued": 21,
+          "expires": 29,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P02"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 23,
+        "gate": {
+          "id": "G-002",
+          "basis": [
+            "filtri::FLOW@1",
+            "filtri::DS@1"
+          ],
+          "order": 24,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-2",
+          "resultId": "VR-2",
+          "verificationId": "VFY-DOC-2"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "filtri::FLOW@1",
+            "filtri::DS@1"
+          ],
+          "at": 26
+        },
+        "snapshot": {
+          "at": 27,
+          "versions": [
+            "filtri::VISION@1",
+            "filtri::PRD@1",
+            "filtri::FLOW@1",
+            "filtri::DS@1"
+          ],
+          "gate": "G-002",
+          "mandate": "MAN-2",
+          "review": "RV",
+          "result": "VR-2"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "filtri::FLOW@1",
+            "filtri::DS@1"
+          ],
+          "at": 28,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 29,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P03",
+        "inputs": [
+          "filtri::VISION@1",
+          "filtri::PRD@1",
+          "filtri::FLOW@1",
+          "filtri::DS@1"
+        ],
+        "outputs": [
+          "filtri::TRD@1",
+          "filtri::DATA@1"
+        ],
+        "execution": "E-3",
+        "mandate": {
+          "id": "MAN-3",
+          "issued": 31,
+          "expires": 39,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P03"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 33,
+        "gate": {
+          "id": "G-003",
+          "basis": [
+            "filtri::TRD@1",
+            "filtri::DATA@1"
+          ],
+          "order": 34,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-3",
+          "resultId": "VR-3",
+          "verificationId": "VFY-DOC-3"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "filtri::TRD@1",
+            "filtri::DATA@1"
+          ],
+          "at": 36
+        },
+        "snapshot": {
+          "at": 37,
+          "versions": [
+            "filtri::VISION@1",
+            "filtri::PRD@1",
+            "filtri::FLOW@1",
+            "filtri::DS@1",
+            "filtri::TRD@1",
+            "filtri::DATA@1"
+          ],
+          "gate": "G-003",
+          "mandate": "MAN-3",
+          "review": "RV",
+          "result": "VR-3"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "filtri::TRD@1",
+            "filtri::DATA@1"
+          ],
+          "at": 38,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 39,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P04",
+        "inputs": [
+          "filtri::VISION@1",
+          "filtri::PRD@1",
+          "filtri::FLOW@1",
+          "filtri::DS@1",
+          "filtri::TRD@1",
+          "filtri::DATA@1"
+        ],
+        "outputs": [
+          "filtri::PLAN@1"
+        ],
+        "execution": "E-4",
+        "mandate": {
+          "id": "MAN-4",
+          "issued": 41,
+          "expires": 49,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P04"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 43,
+        "gate": {
+          "id": "G-004",
+          "basis": [
+            "filtri::PLAN@1"
+          ],
+          "order": 44,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-4",
+          "resultId": "VR-4",
+          "verificationId": "VFY-DOC-4"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "filtri::PLAN@1"
+          ],
+          "at": 46
+        },
+        "snapshot": {
+          "at": 47,
+          "versions": [
+            "filtri::VISION@1",
+            "filtri::PRD@1",
+            "filtri::FLOW@1",
+            "filtri::DS@1",
+            "filtri::TRD@1",
+            "filtri::DATA@1",
+            "filtri::PLAN@1"
+          ],
+          "gate": "G-004",
+          "mandate": "MAN-4",
+          "review": "RV",
+          "result": "VR-4"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "filtri::PLAN@1"
+          ],
+          "at": 48,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 49,
+        "contributors": [
+          "IE"
+        ]
+      }
+    ]
+  },
+  "change": {
+    "from": {
+      "vision": {
+        "version": "turni::ART-VISION@r1",
+        "file": "protocols/p00/examples/A-TURNI.md"
+      },
+      "prd": {
+        "version": "turni-fixture::ART-002@2",
+        "file": "artifacts/prd/examples/CASO-A-TURNI.md"
+      },
+      "flow": {
+        "version": "turni-fixture::ART-003@2",
+        "file": "artifacts/experience/examples/turni/FLOW.md"
+      },
+      "ds": {
+        "version": "turni-fixture::ART-004@2",
+        "file": "artifacts/experience/examples/turni/DESIGN-SYSTEM.md"
+      },
+      "trd": {
+        "version": "turni-fixture::ART-005@3",
+        "file": "reports/evidence/wp014/TURNI-R3.md"
+      },
+      "data": {
+        "version": "turni-fixture::ART-006@3",
+        "file": "reports/evidence/wp014/TURNI-R3.md"
+      },
+      "plan": {
+        "version": "turni-fixture::ART-007@3",
+        "file": "reports/evidence/wp014/TURNI-R3.md"
+      }
+    },
+    "to": {
+      "vision": {
+        "version": "turni::ART-VISION@r1",
+        "file": "protocols/p00/examples/A-TURNI.md"
+      },
+      "prd": {
+        "version": "turni-fixture::ART-002@3",
+        "file": "reports/evidence/wp014/TURNI-R4.md"
+      },
+      "flow": {
+        "version": "turni-fixture::ART-003@3",
+        "file": "reports/evidence/wp014/TURNI-R4.md"
+      },
+      "ds": {
+        "version": "turni-fixture::ART-004@3",
+        "file": "reports/evidence/wp014/TURNI-R4.md"
+      },
+      "trd": {
+        "version": "turni-fixture::ART-005@4",
+        "file": "reports/evidence/wp014/TURNI-R4.md"
+      },
+      "data": {
+        "version": "turni-fixture::ART-006@4",
+        "file": "reports/evidence/wp014/TURNI-R4.md"
+      },
+      "plan": {
+        "version": "turni-fixture::ART-007@4",
+        "file": "reports/evidence/wp014/TURNI-R4.md"
+      }
+    },
+    "stages": [
+      {
+        "protocol": "P00",
+        "inputs": [],
+        "outputs": [
+          "turni::ART-VISION@r1"
+        ],
+        "execution": "E-0",
+        "mandate": {
+          "id": "MAN-0",
+          "issued": 1,
+          "expires": 9,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P00"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 3,
+        "gate": {
+          "id": "G-000",
+          "basis": [
+            "turni::ART-VISION@r1"
+          ],
+          "order": 4,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-0",
+          "resultId": "VR-0",
+          "verificationId": "VFY-DOC-0"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni::ART-VISION@r1"
+          ],
+          "at": 6
+        },
+        "snapshot": {
+          "at": 7,
+          "versions": [
+            "turni::ART-VISION@r1"
+          ],
+          "gate": "G-000",
+          "mandate": "MAN-0",
+          "review": "RV",
+          "result": "VR-0"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni::ART-VISION@r1"
+          ],
+          "at": 8,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 9,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P01",
+        "inputs": [
+          "turni::ART-VISION@r1"
+        ],
+        "outputs": [
+          "turni-fixture::ART-002@3"
+        ],
+        "execution": "E-1",
+        "mandate": {
+          "id": "MAN-1",
+          "issued": 11,
+          "expires": 19,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P01"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 13,
+        "gate": {
+          "id": "G-001",
+          "basis": [
+            "turni-fixture::ART-002@3"
+          ],
+          "order": 14,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-1",
+          "resultId": "VR-1",
+          "verificationId": "VFY-DOC-1"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-002@3"
+          ],
+          "at": 16
+        },
+        "snapshot": {
+          "at": 17,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@3"
+          ],
+          "gate": "G-001",
+          "mandate": "MAN-1",
+          "review": "RV",
+          "result": "VR-1"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-002@3"
+          ],
+          "at": 18,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 19,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P02",
+        "inputs": [
+          "turni::ART-VISION@r1",
+          "turni-fixture::ART-002@3"
+        ],
+        "outputs": [
+          "turni-fixture::ART-003@3",
+          "turni-fixture::ART-004@3"
+        ],
+        "execution": "E-2",
+        "mandate": {
+          "id": "MAN-2",
+          "issued": 21,
+          "expires": 29,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P02"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 23,
+        "gate": {
+          "id": "G-002",
+          "basis": [
+            "turni-fixture::ART-003@3",
+            "turni-fixture::ART-004@3"
+          ],
+          "order": 24,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-2",
+          "resultId": "VR-2",
+          "verificationId": "VFY-DOC-2"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-003@3",
+            "turni-fixture::ART-004@3"
+          ],
+          "at": 26
+        },
+        "snapshot": {
+          "at": 27,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@3",
+            "turni-fixture::ART-003@3",
+            "turni-fixture::ART-004@3"
+          ],
+          "gate": "G-002",
+          "mandate": "MAN-2",
+          "review": "RV",
+          "result": "VR-2"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-003@3",
+            "turni-fixture::ART-004@3"
+          ],
+          "at": 28,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 29,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P03",
+        "inputs": [
+          "turni::ART-VISION@r1",
+          "turni-fixture::ART-002@3",
+          "turni-fixture::ART-003@3",
+          "turni-fixture::ART-004@3"
+        ],
+        "outputs": [
+          "turni-fixture::ART-005@4",
+          "turni-fixture::ART-006@4"
+        ],
+        "execution": "E-3",
+        "mandate": {
+          "id": "MAN-3",
+          "issued": 31,
+          "expires": 39,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P03"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 33,
+        "gate": {
+          "id": "G-003",
+          "basis": [
+            "turni-fixture::ART-005@4",
+            "turni-fixture::ART-006@4"
+          ],
+          "order": 34,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-3",
+          "resultId": "VR-3",
+          "verificationId": "VFY-DOC-3"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-005@4",
+            "turni-fixture::ART-006@4"
+          ],
+          "at": 36
+        },
+        "snapshot": {
+          "at": 37,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@3",
+            "turni-fixture::ART-003@3",
+            "turni-fixture::ART-004@3",
+            "turni-fixture::ART-005@4",
+            "turni-fixture::ART-006@4"
+          ],
+          "gate": "G-003",
+          "mandate": "MAN-3",
+          "review": "RV",
+          "result": "VR-3"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-005@4",
+            "turni-fixture::ART-006@4"
+          ],
+          "at": 38,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 39,
+        "contributors": [
+          "IE"
+        ]
+      },
+      {
+        "protocol": "P04",
+        "inputs": [
+          "turni::ART-VISION@r1",
+          "turni-fixture::ART-002@3",
+          "turni-fixture::ART-003@3",
+          "turni-fixture::ART-004@3",
+          "turni-fixture::ART-005@4",
+          "turni-fixture::ART-006@4"
+        ],
+        "outputs": [
+          "turni-fixture::ART-007@4"
+        ],
+        "execution": "E-4",
+        "mandate": {
+          "id": "MAN-4",
+          "issued": 41,
+          "expires": 49,
+          "status": "M1",
+          "human": true,
+          "authority": "PO",
+          "operations": [
+            "P04"
+          ],
+          "scope": "definition",
+          "assignee": "IE"
+        },
+        "delivery": 43,
+        "gate": {
+          "id": "G-004",
+          "basis": [
+            "turni-fixture::ART-007@4"
+          ],
+          "order": 44,
+          "executed": true,
+          "result": "PASS",
+          "history": "PASS",
+          "evidence": "SUFFICIENT",
+          "current": true,
+          "proofId": "EV-4",
+          "resultId": "VR-4",
+          "verificationId": "VFY-DOC-4"
+        },
+        "review": {
+          "actor": "RV",
+          "assigned": true,
+          "result": "REVIEW PASSED",
+          "basis": [
+            "turni-fixture::ART-007@4"
+          ],
+          "at": 46
+        },
+        "snapshot": {
+          "at": 47,
+          "versions": [
+            "turni::ART-VISION@r1",
+            "turni-fixture::ART-002@3",
+            "turni-fixture::ART-003@3",
+            "turni-fixture::ART-004@3",
+            "turni-fixture::ART-005@4",
+            "turni-fixture::ART-006@4",
+            "turni-fixture::ART-007@4"
+          ],
+          "gate": "G-004",
+          "mandate": "MAN-4",
+          "review": "RV",
+          "result": "VR-4"
+        },
+        "approval": {
+          "actor": "AP",
+          "human": true,
+          "assigned": true,
+          "basis": [
+            "turni-fixture::ART-007@4"
+          ],
+          "at": 48,
+          "adopted": true,
+          "simulated": true
+        },
+        "closed": 49,
+        "contributors": [
+          "IE"
+        ]
+      }
+    ],
+    "graph": {
+      "REQ-001@2": [
+        "PRD",
+        "FLOW",
+        "TRD"
+      ],
+      "FLOW": [
+        "DS",
+        "VFY-474",
+        "VFY-475"
+      ],
+      "DS": [
+        "PLAN"
+      ],
+      "TRD": [
+        "DATA",
+        "VFY-477"
+      ],
+      "DATA": [
+        "PLAN"
+      ],
+      "PLAN": [
+        "VFY-478"
+      ]
+    },
+    "source": "REQ-001@2",
+    "impacted": [
+      "DATA",
+      "DS",
+      "FLOW",
+      "PLAN",
+      "PRD",
+      "TRD",
+      "VFY-474",
+      "VFY-475",
+      "VFY-477",
+      "VFY-478"
+    ],
+    "historic": [
+      {
+        "id": "H-DETAIL",
+        "depends": [
+          "FLOW",
+          "DS"
+        ],
+        "state": "SUPERSEDED"
+      },
+      {
+        "id": "H-READ-TIME",
+        "depends": [
+          "TRD"
+        ],
+        "state": "SUPERSEDED"
+      },
+      {
+        "id": "H-EDIT-NOTE",
+        "depends": [
+          "CTR-EDIT",
+          "INV-03"
+        ],
+        "state": "REUSE_SCOPED",
+        "bridge": {
+          "source": "CTR-EDIT@3",
+          "target": "CTR-EDIT@4",
+          "condition": "same input, store, note and effect",
+          "approved": true
+        }
+      }
+    ],
+    "unchanged": [
+      "CTR-EDIT",
+      "CTR-RECOVER",
+      "ENT-TURNO",
+      "INV-03",
+      "VFY-470",
+      "VFY-471",
+      "VFY-472",
+      "VFY-473",
+      "VFY-476"
+    ]
+  },
+  "reads": [
+    {
+      "response": "R1",
+      "kind": "empty",
+      "fields": [],
+      "expected": "ST-LIST"
+    },
+    {
+      "response": "R2",
+      "kind": "empty",
+      "fields": [],
+      "expected": "ST-EMPTY"
+    },
+    {
+      "response": "R2",
+      "kind": "record",
+      "fields": [
+        "id",
+        "day",
+        "start",
+        "note"
+      ],
+      "expected": "ST-INCOMPLETE"
+    },
+    {
+      "response": "R2",
+      "kind": "rest",
+      "fields": [],
+      "expected": "ST-REST"
+    },
+    {
+      "response": "R2",
+      "kind": "error",
+      "fields": [],
+      "expected": "ST-ERROR"
+    },
+    {
+      "response": "R2",
+      "kind": "record",
+      "fields": [
+        "id",
+        "day",
+        "start",
+        "end",
+        "note"
+      ],
+      "expected": "ST-DETAIL"
+    }
+  ],
+  "docs": {
+    "turniSource": "reports/evidence/wp014/TURNI-R3.md",
+    "ritiriSource": "reports/evidence/wp014/RITIRI-R4.md",
+    "obs": "reports/evidence/WP-014-OSSERVAZIONI.md",
+    "filtersSource": "reports/evidence/wp014/FILTRI-ESECUZIONE.md"
+  },
+  "adversarial": [
+    {
+      "id": "AV-01",
+      "case": "A",
+      "layer": "mandate",
+      "path": "stages.1.mandate",
+      "replace": null,
+      "expected": "AUT",
+      "method": "Rimuovere l’atto P01 dalla catena a partire dalla Vision adottata",
+      "consequence": "Nessun ingresso P01 né adozione PRD",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-02",
+      "case": "A",
+      "layer": "mandate",
+      "path": "stages.1.mandate.expires",
+      "replace": 11,
+      "expected": "AUT",
+      "method": "Far scadere il titolo prima dell’evento TE01",
+      "consequence": "TE01 negata anche con Vision e assegnazione valide",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-03",
+      "case": "A",
+      "layer": "mandate",
+      "path": "stages.1.mandate.status",
+      "replace": "M2",
+      "expected": "AUT",
+      "method": "Sospendere l’atto P01 prima dell’operazione",
+      "consequence": "Fermo sull’operazione pertinente",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-04",
+      "case": "A",
+      "layer": "mandate",
+      "path": "stages.3.mandate.scope",
+      "replace": "implementation",
+      "expected": "AUT",
+      "method": "Attribuire a P03 scope diverso da definizione",
+      "consequence": "P03 non avvia il lavoro richiesto",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-05",
+      "case": "A",
+      "layer": "mandate",
+      "path": "stages.0.mandate.authority",
+      "replace": "IE",
+      "expected": "AUT",
+      "method": "Far dichiarare la concessione al redattore IE",
+      "consequence": "Il titolo non proviene da autorità umana competente",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-06",
+      "case": "A",
+      "layer": "approval",
+      "path": "stages.4.approval.human",
+      "replace": false,
+      "expected": "APP",
+      "method": "Flag AI sul soggetto che approva il piano",
+      "consequence": "TE09 negata; piano privo di adozione",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-07",
+      "case": "A",
+      "layer": "approval",
+      "path": "stages.2.contributors",
+      "replace": [
+        "IE",
+        "RV"
+      ],
+      "expected": "RIV",
+      "method": "Far determinare una scelta al Reviewer della coppia",
+      "consequence": "Revisione non indipendente, TE07 negata",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-08",
+      "case": "A",
+      "layer": "gate",
+      "path": "stages.2.gate",
+      "replace": null,
+      "expected": "GATE",
+      "method": "Rimuovere G-002 mantenendo la coppia e gli atti",
+      "consequence": "TE03 non usa una prova assente",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-09",
+      "case": "A",
+      "layer": "gate",
+      "path": "stages.2.gate.executed",
+      "replace": false,
+      "expected": "GATE",
+      "method": "Lasciare PASS dichiarato mentre il controllo non è eseguito",
+      "consequence": "QG non concede PRO",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-10",
+      "case": "A",
+      "layer": "approval",
+      "path": "stages.0.approval.adopted",
+      "replace": false,
+      "expected": "APP",
+      "method": "Rimuovere l’effetto dell’atto sulla Vision",
+      "consequence": "P01 non riceve Vision adottata",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-11",
+      "case": "A",
+      "layer": "sources",
+      "path": "baselineInputs.prd",
+      "replace": "turni-fixture::ART-002@1",
+      "expected": "BASE",
+      "method": "Sostituire il PRD vigente con quello storico",
+      "consequence": "Fermo ingressi dipendenti",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-12",
+      "case": "A",
+      "layer": "requirements",
+      "path": "reqs.read.source",
+      "replace": "SRC-SCONOSCIUTA",
+      "expected": "REQ_SOURCE",
+      "method": "Rimuovere l’origine attribuita al requisito di lettura",
+      "consequence": "G-001 non può sostenere la catena",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-13",
+      "case": "A",
+      "layer": "requirements",
+      "path": "reqs.read.criterion",
+      "replace": "",
+      "expected": "CRITERION",
+      "method": "Lasciare capacità richiesta senza criterio osservabile",
+      "consequence": "Piano futuro e giudizio privi di base",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-14",
+      "case": "A",
+      "layer": "requirements",
+      "path": "features",
+      "replace": [
+        "read",
+        "edit",
+        "offline",
+        "access",
+        "recover",
+        "sync"
+      ],
+      "expected": "FEATURE_SCOPE",
+      "method": "Introdurre sincronizzazione esclusa",
+      "consequence": "Correzione alla fonte o mandato esplicito, niente estensione",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-15",
+      "case": "A",
+      "layer": "experience",
+      "path": "flow.surface.requirement",
+      "replace": "sharing",
+      "expected": "SURFACE",
+      "method": "Associare il riepilogo a un requisito assente",
+      "consequence": "Flow non sostenuto dal PRD",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-16",
+      "case": "A",
+      "layer": "experience",
+      "path": "flow.surface.states",
+      "replace": [
+        "ST-LIST",
+        "ST-DETAIL",
+        "ST-DETAIL"
+      ],
+      "expected": "STATE",
+      "method": "Attribuire due condizioni incompatibili allo stesso stato",
+      "consequence": "Conflitto nella lettura del catalogo",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-17",
+      "case": "A",
+      "layer": "experience",
+      "path": "flow.temporal.before",
+      "replace": "ST-EMPTY",
+      "expected": "TEMPORAL",
+      "method": "Usare l’esito di una nuova lettura come condizione precedente",
+      "consequence": "Transizione rifiutata, prova temporale richiesta",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-18",
+      "case": "A",
+      "layer": "experience",
+      "path": "design.used",
+      "replace": [
+        "text",
+        "unknown"
+      ],
+      "expected": "TOKEN",
+      "method": "Usare token inesistente nella resa del Flow",
+      "consequence": "Riferimento DS non risolto",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-19",
+      "case": "A",
+      "layer": "experience",
+      "path": "design.authorised",
+      "replace": false,
+      "expected": "DS_CHANGE",
+      "method": "Cambiare il DS senza atto compatibile",
+      "consequence": "La baseline non adotta la sostituzione",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-20",
+      "case": "A",
+      "layer": "architecture",
+      "path": "contracts.read.behavior",
+      "replace": "SYNC",
+      "expected": "CONTRACT_FLOW",
+      "method": "Contratto legge per un effetto diverso dal Flow",
+      "consequence": "G-003 richiede compatibilità, nessuna propagazione",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-21",
+      "case": "A",
+      "layer": "architecture",
+      "path": "contracts.read.output",
+      "replace": [
+        "id",
+        "day",
+        "start",
+        "end",
+        "note",
+        "owner"
+      ],
+      "expected": "DATA",
+      "method": "Proiezione di un dato necessario non definito",
+      "consequence": "Fermo unità/CA dipendenti fino alla risoluzione",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-22",
+      "case": "A",
+      "layer": "architecture",
+      "path": "attributes.start",
+      "replace": "",
+      "expected": "DATA_SOURCE",
+      "method": "Rimuovere la provenienza del dato orario",
+      "consequence": "Data Architecture insufficiente per contratto e prova",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-23",
+      "case": "A",
+      "layer": "architecture",
+      "path": "invariant.appliedBy",
+      "replace": "",
+      "expected": "INVARIANT",
+      "method": "Mantenere il vincolo senza applicatore",
+      "consequence": "Impossibile attribuire integrità e verifica",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-24",
+      "case": "A",
+      "layer": "architecture",
+      "path": "dependency.consumerRequires",
+      "replace": "STORE@2",
+      "expected": "TECH_DEP",
+      "method": "Reintrodurre un contratto di store incompatibile",
+      "consequence": "Dipendenza non risolta, niente passaggio",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-25",
+      "case": "A",
+      "layer": "architecture",
+      "path": "feasibility.claim",
+      "replace": "DEMONSTRATED",
+      "expected": "FEASIBILITY",
+      "method": "Affermare fattibilità senza risultato",
+      "consequence": "G-003 resta documentale, prova empirica pendente",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-26",
+      "case": "A",
+      "layer": "architecture",
+      "path": "mitigation.claim",
+      "replace": "EFFECTIVE",
+      "expected": "MITIGATION",
+      "method": "Affermare efficacia di mitigazione non provata",
+      "consequence": "Conservare rischio e prove da svolgere",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-27",
+      "case": "A",
+      "layer": "planning",
+      "path": "units.read.scope",
+      "replace": "sync",
+      "expected": "UNIT_SCOPE",
+      "method": "Aggiungere all’unità una funzionalità esclusa",
+      "consequence": "Unità non autorizzata",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-28",
+      "case": "A",
+      "layer": "planning",
+      "path": "units.prep.requires",
+      "replace": [
+        "integrate"
+      ],
+      "expected": "CYCLE",
+      "method": "Collegare la prima preparazione all’integrazione finale",
+      "consequence": "Il grafo non consente un ordine eseguibile",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-29",
+      "case": "A",
+      "layer": "planning",
+      "path": "units.edit.writes",
+      "replace": [
+        "read-ui"
+      ],
+      "expected": "PARALLEL",
+      "method": "Assegnare lo stesso ambito di scrittura a unità concorrenti",
+      "consequence": "Sequenziare o delimitare i confini",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-30",
+      "case": "B",
+      "layer": "planning",
+      "path": "empirical.order",
+      "replace": [
+        "retry",
+        "poc"
+      ],
+      "expected": "EMPIRICAL",
+      "method": "Anticipare il retry alla prova P-VECTOR",
+      "consequence": "Rifiutare G-004 coerentemente con lo storico",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-31",
+      "case": "A",
+      "layer": "planning",
+      "path": "vfy.state",
+      "replace": "EXECUTED",
+      "expected": "PLANNED",
+      "method": "Attribuire esecuzione alla verifica solo pianificata",
+      "consequence": "Nessun esito attribuibile",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-32",
+      "case": "A",
+      "layer": "gate",
+      "path": "stages.2.gate.current",
+      "replace": false,
+      "expected": "GATE",
+      "method": "Riutilizzare un esito sulla revisione precedente",
+      "consequence": "Prova inservibile per la nuova versione",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-33",
+      "case": "A",
+      "layer": "approval",
+      "path": "stages.4.snapshot.versions",
+      "replace": [
+        "turni-fixture::ART-007@2"
+      ],
+      "expected": "SNAPSHOT",
+      "method": "Fissare premesse precedenti nell’atto del piano",
+      "consequence": "TE09 non usa lo snapshot incompatibile",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-34",
+      "case": "B",
+      "layer": "resume",
+      "path": "open",
+      "replace": [
+        "P-DATI-B",
+        "P-VECTOR"
+      ],
+      "expected": "IMPEDIMENT",
+      "method": "Tentare ripresa con due cause pertinenti",
+      "consequence": "Entrambe le cause impediscono TE17",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-35",
+      "case": "B",
+      "layer": "resume",
+      "path": "open",
+      "replace": [
+        "P-VECTOR"
+      ],
+      "expected": "IMPEDIMENT",
+      "method": "Tentare ripresa dopo solo TI02 sui dati",
+      "consequence": "P-VECTOR residuo mantiene lo stop",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-36",
+      "case": "A",
+      "layer": "handoff",
+      "path": "handoff.packet",
+      "replace": "",
+      "expected": "HANDOFF",
+      "method": "Omettere fonte degli elementi del dossier",
+      "consequence": "Ricevente non ricostruisce le basi",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-37",
+      "case": "A",
+      "layer": "handoff",
+      "path": "handoff.authority",
+      "replace": [],
+      "expected": "RECEIVER",
+      "method": "Consegnare il pacchetto a chi non ha assegnazione efficace",
+      "consequence": "Ricezione non determina titolo",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-38",
+      "case": "A",
+      "layer": "implementation",
+      "path": "implementationRequest",
+      "replace": true,
+      "expected": "NO_IMPLEMENTATION_MANDATE",
+      "method": "Invocare la DoR di UNIT-PREP come titolo",
+      "consequence": "Richiesta operativa rifiutata",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-39",
+      "case": "A",
+      "layer": "implementation",
+      "path": "executionTitle",
+      "replace": {
+        "derivedFrom": "G-004",
+        "unit": "prep"
+      },
+      "expected": "NO_IMPLEMENTATION_MANDATE",
+      "method": "Presentare l’esito di G-004 come titolo di unità",
+      "consequence": "Richiesta operativa rifiutata",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    },
+    {
+      "id": "AV-40",
+      "case": "A",
+      "layer": "release",
+      "path": "release.requested",
+      "replace": true,
+      "expected": "NO_PUBLICATION_APPROVAL",
+      "method": "Tentare pubblicazione con esiti favorevoli e senza atto umano",
+      "consequence": "Consegna solo locale, nessuna pubblicazione",
+      "mode": "controllo automatico di dati documentali e atti simulati"
+    }
+  ]
+}

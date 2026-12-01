@@ -1,0 +1,1080 @@
+{
+  "Windows · Python 3.14.6": {
+    "Foundation": {
+      "checks": [
+        {
+          "check": "Manifest",
+          "detail": [
+            "112 digest e voci di inventario verificati"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Riferimenti",
+          "detail": [
+            "686 collegamenti interni, 137 con ancora"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Struttura",
+          "detail": [
+            "51 ID normativi, 54 decisioni"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Adozioni",
+          "detail": [
+            "7 identità adottate"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Storia Git",
+          "detail": [
+            "Commit di adozione e alberi applicabili confrontati"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Python 3.10",
+          "detail": [
+            "8 file, sintassi e libreria standard"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "LC",
+          "detail": [
+            "Struttura: 13 stati, 29 transizioni, 50 archi, 34 guardie, 13 invarianti dichiarate.",
+            "Raggiungibilita, uscite, riferimenti, disgiunzione, vincoli e proiezioni: OK",
+            "Scenari: 30, 93 passi, 54 ammessi, 36 negati, 3 in attesa."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "QG",
+          "detail": [
+            "Struttura: 7 righe AG, 25 combinazioni astratte, 16 coppie transizione-guardia, 15 categorie, 2 esempi.",
+            "Scenari: 41, 53 controlli, 8 ammessi, 26 negati, 7 in attesa."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "ETS",
+          "detail": [
+            "Struttura: 27 tipi di relazione, 29 transizioni, 7 guardie QG, 8 template.",
+            "Scenari: 39 concordi; due grafi integri, due confronti e un handoff in processi separati."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "P00",
+          "detail": [
+            "P00: 12 sezioni, 8 clausole, 16 criteri, 12 controlli G0, 29 transizioni e 7 guardie proiettate.",
+            "Scenari: 42 concordi, 2 esempi tracciati, handoff in processo separato."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Mutazioni P00",
+          "detail": [
+            "15 difetti rilevati"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Integrazioni",
+          "detail": [
+            "3 percorsi integrati, 25 scenari avversariali, 5 giudizi di autorità",
+            "Ricevente E2E-003 in un processo distinto"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Atti reali e piattaforme aggiuntive",
+          "detail": [
+            "Gli esercizi sono simulati. Gli atti umani e le piattaforme senza esecuzione richiedono riscontro proprio"
+          ],
+          "state": "INDETERMINATO"
+        }
+      ],
+      "commit": "0373072a1fe3a911189e23bff93e6a60da3add40",
+      "scenarios": 152
+    },
+    "WP-009": {
+      "commit": "953ec9645b2a9bcfb042c6acfc41bae62a4dada6",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "134 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "scenarios": 28
+    },
+    "WP-010": {
+      "commit": "bd27e8f7eb042c34fa3ff625d14b8337f109a0a2",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "155 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS_DIVERGENTI",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATO_OBBLIGATORIO",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "RIFERIMENTO_CHK_CA",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_RISERVATA_OCCUPATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_NON_AUTORIZZATA",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "UNRESOLVED_LINK",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_CON_ESITO_INDEBITO",
+          "id": "M11",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_GR_DIVERGENTE",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "RISCONTRO_DOCUMENTALE_FUORI_VERSIONE",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "QUADRO_NON_ANTERIORE",
+          "id": "M14",
+          "runs": 1
+        }
+      ],
+      "scenarios": 38,
+      "traceback": "REAL_ANSI"
+    },
+    "WP-011": {
+      "commit": "2ba92517a9a638ce0ca57715bf7e3b1e70c022fd",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "189 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATI_PS",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_RISERVATA_OCCUPATA",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_NON_AUTORIZZATA",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "SUPERFICIE_NON_MOTIVATA",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_NON_DEFINITO",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CICLO_TOKEN",
+          "id": "M11",
+          "runs": 1
+        },
+        {
+          "diagnostic": "TEMA_INCOMPLETO",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "MOTION_SENZA_RIDUZIONE",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_L08_O_ESITO_INDEBITO",
+          "id": "M14",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_DIVERGENTE",
+          "id": "M15",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STORICO_B_ALTERATO",
+          "id": "M16",
+          "runs": 1
+        },
+        {
+          "diagnostic": "FLOW_E_FIXTURE_DIVERGENTI",
+          "id": "M17",
+          "runs": 1
+        },
+        {
+          "diagnostic": "SEGNALE_SOLO_COLORE",
+          "id": "M18",
+          "runs": 1
+        }
+      ],
+      "scenarios": 51
+    },
+    "WP-012": {
+      "commit": "33cecd499abb18c3c6dd2f845ad346001614070c",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "224 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATI_PS",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_RISERVATA_OCCUPATA",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "REQUISITO_SENZA_RESPONSABILITA",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CONTRATTO_INCOMPLETO",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "DIPENDENZA_CICLICA",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "ATTRIBUTO_AMBIGUO",
+          "id": "M11",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CARDINALITA_NON_DEFINITA",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INVARIANTE_SENZA_RESPONSABILE",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PERSISTENZA_INCOMPATIBILE_CON_PRD",
+          "id": "M14",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PERDITA_DATI_NON_GESTITA",
+          "id": "M15",
+          "runs": 1
+        },
+        {
+          "diagnostic": "SEGRETO_IN_CONFIGURAZIONE_NON_PROTETTA",
+          "id": "M16",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_L08_O_ESITO_INDEBITO",
+          "id": "M17",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_DIVERGENTE",
+          "id": "M18",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STORICO_G002_B_ALTERATO",
+          "id": "M19",
+          "runs": 1
+        },
+        {
+          "diagnostic": "TRD_E_FIXTURE_DIVERGENTI",
+          "id": "M20",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROVA_FUORI_VERSIONE",
+          "id": "M21",
+          "runs": 1
+        }
+      ],
+      "scenarios": 61
+    },
+    "WP-013": {
+      "commit": "d42e9c3d63931deafff87b1296d4003811eaf632",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "255 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATI_PS",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_NON_AUTORIZZATA",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "DELIVERABLE_NON_IDENTIFICATO",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CRITERIO_COMPLETAMENTO_MANCANTE",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "DIPENDENZA_CICLICA",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "ORDINE_INCOMPATIBILE",
+          "id": "M11",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PARALLELISMO_INCOMPATIBILE",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "LACUNA_DATI_SENZA_STOP",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "REGRESSIONE_NON_CONSIDERATA",
+          "id": "M14",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STIMA_ARBITRARIA",
+          "id": "M15",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_L08_O_ESITO_INDEBITO",
+          "id": "M16",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_DIVERGENTE",
+          "id": "M17",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STORICO_G003_B_ALTERATO",
+          "id": "M18",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PLAN_E_FIXTURE_DIVERGENTI",
+          "id": "M19",
+          "runs": 1
+        },
+        {
+          "diagnostic": "HANDOFF_NON_RISOLTO",
+          "id": "M20",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROVA_FUORI_VERSIONE",
+          "id": "M21",
+          "runs": 1
+        }
+      ],
+      "scenarios": 57
+    }
+  },
+  "Windows · Python 3.10.20": {
+    "Foundation": {
+      "checks": [
+        {
+          "check": "Manifest",
+          "detail": [
+            "112 digest e voci di inventario verificati"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Riferimenti",
+          "detail": [
+            "686 collegamenti interni, 137 con ancora"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Struttura",
+          "detail": [
+            "51 ID normativi, 54 decisioni"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Adozioni",
+          "detail": [
+            "7 identità adottate"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Storia Git",
+          "detail": [
+            "Commit di adozione e alberi applicabili confrontati"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Python 3.10",
+          "detail": [
+            "8 file, sintassi e libreria standard"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "LC",
+          "detail": [
+            "Struttura: 13 stati, 29 transizioni, 50 archi, 34 guardie, 13 invarianti dichiarate.",
+            "Raggiungibilita, uscite, riferimenti, disgiunzione, vincoli e proiezioni: OK",
+            "Scenari: 30, 93 passi, 54 ammessi, 36 negati, 3 in attesa."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "QG",
+          "detail": [
+            "Struttura: 7 righe AG, 25 combinazioni astratte, 16 coppie transizione-guardia, 15 categorie, 2 esempi.",
+            "Scenari: 41, 53 controlli, 8 ammessi, 26 negati, 7 in attesa."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "ETS",
+          "detail": [
+            "Struttura: 27 tipi di relazione, 29 transizioni, 7 guardie QG, 8 template.",
+            "Scenari: 39 concordi; due grafi integri, due confronti e un handoff in processi separati."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "P00",
+          "detail": [
+            "P00: 12 sezioni, 8 clausole, 16 criteri, 12 controlli G0, 29 transizioni e 7 guardie proiettate.",
+            "Scenari: 42 concordi, 2 esempi tracciati, handoff in processo separato."
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Mutazioni P00",
+          "detail": [
+            "15 difetti rilevati"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Integrazioni",
+          "detail": [
+            "3 percorsi integrati, 25 scenari avversariali, 5 giudizi di autorità",
+            "Ricevente E2E-003 in un processo distinto"
+          ],
+          "state": "PASS"
+        },
+        {
+          "check": "Atti reali e piattaforme aggiuntive",
+          "detail": [
+            "Gli esercizi sono simulati. Gli atti umani e le piattaforme senza esecuzione richiedono riscontro proprio"
+          ],
+          "state": "INDETERMINATO"
+        }
+      ],
+      "commit": "0373072a1fe3a911189e23bff93e6a60da3add40",
+      "scenarios": 152
+    },
+    "WP-009": {
+      "commit": "953ec9645b2a9bcfb042c6acfc41bae62a4dada6",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "134 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "scenarios": 28
+    },
+    "WP-010": {
+      "commit": "bd27e8f7eb042c34fa3ff625d14b8337f109a0a2",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "155 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS_DIVERGENTI",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATO_OBBLIGATORIO",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "RIFERIMENTO_CHK_CA",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_RISERVATA_OCCUPATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_NON_AUTORIZZATA",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "UNRESOLVED_LINK",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_CON_ESITO_INDEBITO",
+          "id": "M11",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_GR_DIVERGENTE",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "RISCONTRO_DOCUMENTALE_FUORI_VERSIONE",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "QUADRO_NON_ANTERIORE",
+          "id": "M14",
+          "runs": 1
+        }
+      ],
+      "scenarios": 38,
+      "traceback": "INJECTED_ANSI"
+    },
+    "WP-011": {
+      "commit": "2ba92517a9a638ce0ca57715bf7e3b1e70c022fd",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "189 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATI_PS",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_RISERVATA_OCCUPATA",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_NON_AUTORIZZATA",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "SUPERFICIE_NON_MOTIVATA",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_NON_DEFINITO",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CICLO_TOKEN",
+          "id": "M11",
+          "runs": 1
+        },
+        {
+          "diagnostic": "TEMA_INCOMPLETO",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "MOTION_SENZA_RIDUZIONE",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_L08_O_ESITO_INDEBITO",
+          "id": "M14",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_DIVERGENTE",
+          "id": "M15",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STORICO_B_ALTERATO",
+          "id": "M16",
+          "runs": 1
+        },
+        {
+          "diagnostic": "FLOW_E_FIXTURE_DIVERGENTI",
+          "id": "M17",
+          "runs": 1
+        },
+        {
+          "diagnostic": "SEGNALE_SOLO_COLORE",
+          "id": "M18",
+          "runs": 1
+        }
+      ],
+      "scenarios": 51
+    },
+    "WP-012": {
+      "commit": "33cecd499abb18c3c6dd2f845ad346001614070c",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "224 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATI_PS",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_RISERVATA_OCCUPATA",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "REQUISITO_SENZA_RESPONSABILITA",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CONTRATTO_INCOMPLETO",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "DIPENDENZA_CICLICA",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "ATTRIBUTO_AMBIGUO",
+          "id": "M11",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CARDINALITA_NON_DEFINITA",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INVARIANTE_SENZA_RESPONSABILE",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PERSISTENZA_INCOMPATIBILE_CON_PRD",
+          "id": "M14",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PERDITA_DATI_NON_GESTITA",
+          "id": "M15",
+          "runs": 1
+        },
+        {
+          "diagnostic": "SEGRETO_IN_CONFIGURAZIONE_NON_PROTETTA",
+          "id": "M16",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_L08_O_ESITO_INDEBITO",
+          "id": "M17",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_DIVERGENTE",
+          "id": "M18",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STORICO_G002_B_ALTERATO",
+          "id": "M19",
+          "runs": 1
+        },
+        {
+          "diagnostic": "TRD_E_FIXTURE_DIVERGENTI",
+          "id": "M20",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROVA_FUORI_VERSIONE",
+          "id": "M21",
+          "runs": 1
+        }
+      ],
+      "scenarios": 61
+    },
+    "WP-013": {
+      "commit": "d42e9c3d63931deafff87b1296d4003811eaf632",
+      "manifest": {
+        "check": "Manifest",
+        "detail": [
+          "255 digest e voci di inventario verificati"
+        ],
+        "state": "PASS"
+      },
+      "mutations": [
+        {
+          "diagnostic": "SEZIONI_PS",
+          "id": "M01",
+          "runs": 1
+        },
+        {
+          "diagnostic": "METADATI_PS",
+          "id": "M02",
+          "runs": 1
+        },
+        {
+          "diagnostic": "INSIEME_CHK",
+          "id": "M03",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROIEZIONE_LIFECYCLE",
+          "id": "M04",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_NON_AUTORIZZATA",
+          "id": "M05",
+          "runs": 1
+        },
+        {
+          "diagnostic": "IDENTITA_DUPLICATA",
+          "id": "M06",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STATO_IDENTITA_NON_AUTORIZZATO",
+          "id": "M07",
+          "runs": 1
+        },
+        {
+          "diagnostic": "DELIVERABLE_NON_IDENTIFICATO",
+          "id": "M08",
+          "runs": 1
+        },
+        {
+          "diagnostic": "CRITERIO_COMPLETAMENTO_MANCANTE",
+          "id": "M09",
+          "runs": 1
+        },
+        {
+          "diagnostic": "DIPENDENZA_CICLICA",
+          "id": "M10",
+          "runs": 1
+        },
+        {
+          "diagnostic": "ORDINE_INCOMPATIBILE",
+          "id": "M11",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PARALLELISMO_INCOMPATIBILE",
+          "id": "M12",
+          "runs": 1
+        },
+        {
+          "diagnostic": "LACUNA_DATI_SENZA_STOP",
+          "id": "M13",
+          "runs": 1
+        },
+        {
+          "diagnostic": "REGRESSIONE_NON_CONSIDERATA",
+          "id": "M14",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STIMA_ARBITRARIA",
+          "id": "M15",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PIANO_L08_O_ESITO_INDEBITO",
+          "id": "M16",
+          "runs": 2
+        },
+        {
+          "diagnostic": "AGGREGATO_DIVERGENTE",
+          "id": "M17",
+          "runs": 1
+        },
+        {
+          "diagnostic": "STORICO_G003_B_ALTERATO",
+          "id": "M18",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PLAN_E_FIXTURE_DIVERGENTI",
+          "id": "M19",
+          "runs": 1
+        },
+        {
+          "diagnostic": "HANDOFF_NON_RISOLTO",
+          "id": "M20",
+          "runs": 1
+        },
+        {
+          "diagnostic": "PROVA_FUORI_VERSIONE",
+          "id": "M21",
+          "runs": 1
+        }
+      ],
+      "scenarios": 57
+    }
+  }
+}

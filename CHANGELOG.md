@@ -2,7 +2,12 @@
 
 Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
-## 0.2.0 (sviluppo)
+## 0.2.0 (candidato)
+
+### WP-014 — Integrated Validation & Release Readiness · 2026-12-01
+
+- Registrati REVIEW PASSED e approvazione di WP-013. DEC-081 adotta P04, Implementation Plan Standard e G-004 nella baseline di sviluppo.
+- Consegnati audit, esercizi di continuità, caso filtri, regressioni, guide, matrice CI candidata e pacchetto di revisione. [Rapporto](reports/REPORT-014-INTEGRATED-VALIDATION.md) · [Note di release](release/NOTES-v0.2.0.md)
 
 ### WP-013 — Implementation Planning · 2026-11-30
 

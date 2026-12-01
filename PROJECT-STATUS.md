@@ -2,7 +2,7 @@
 
 | Voce | Stato |
 | --- | --- |
-| Versione | 0.1.0 (Foundation) |
+| Versioni | **0.1.0 Foundation** pubblicata. **0.2.0 Product & Engineering Definition** candidata. |
 | WP-001 | Approvato in revisione documentale con osservazioni non bloccanti, come comunicato nel mandato di WP-002 del 27 novembre 2026. |
 | WP-002 | Approvato tramite WP-002-R1. La prima consegna aveva ricevuto **CHANGES REQUESTED**. [Rapporto storico](reports/REPORT-002-MASTER-PROTOCOL.md) |
 | WP-002-R1 | **APPROVATO** dal Project Owner dopo revisione indipendente, come comunicato nel mandato WP-003. [Rapporto della revisione correttiva](reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md) |
@@ -20,8 +20,9 @@
 | WP-010 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P01, standard PRD e G-001 adottati da DEC-066 per la baseline di sviluppo. [Rapporto](reports/REPORT-010-REQUIREMENTS-ENGINEERING.md) |
 | WP-011 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P02, standard Flow e DS e G-002 adottati in DEC-071 per la baseline di sviluppo. [Rapporto](reports/REPORT-011-EXPERIENCE-DESIGN.md) |
 | WP-012 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P03, standard TRD/Data e G-003 adottati in DEC-076 nello sviluppo. [Rapporto](reports/REPORT-012-TECHNICAL-ARCHITECTURE.md) |
-| WP-013 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. P04, Implementation Plan Standard e G-004 sono candidati. [Mandato](work-packages/WP-013-IMPLEMENTATION-PLANNING.md) · [Rapporto](reports/REPORT-013-IMPLEMENTATION-PLANNING.md) |
-| Confine del mandato | DEC-076 autorizza WP-013. WP-014, implementazione di prodotto e pubblicazione richiedono i propri mandati. |
+| WP-013 | **APPROVATO** dopo **REVIEW PASSED**. P04, Implementation Plan Standard e G-004 adottati in DEC-081 nella baseline di sviluppo. [Rapporto](reports/REPORT-013-IMPLEMENTATION-PLANNING.md) |
+| WP-014 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. [Mandato](work-packages/WP-014-INTEGRATED-VALIDATION.md) · [Rapporto](reports/REPORT-014-INTEGRATED-VALIDATION.md) |
+| Confine del mandato | DEC-081 autorizza WP-014. La versione richiede giudizio indipendente, approvazione umana e un mandato separato per la pubblicazione. |
 
 ## Disponibile
 
@@ -38,6 +39,6 @@
 
 Il tag `v0.1.0` identifica il commit definitivo dopo la validazione GitHub Actions. L’atto e i limiti di destinazione sono registrati in DEC-053 e DEC-054. [Repository GitHub](https://github.com/geeksbro/Sdp) · [Note v0.1.0](release/NOTES-v0.1.0.md)
 
-## Sviluppo v0.2.0
+## Candidato v0.2.0
 
-La Product Context Architecture è adottata in DEC-060. P01, P02 e P03 con standard e gate sono adottati in DEC-066, DEC-071 e DEC-076. P04, Implementation Plan Standard e G-004 sono disponibili per il giudizio indipendente. [Roadmap v0.2.0](docs/ROADMAP-v0.2.0.md) · [Architettura comune](artifacts/README.md) · [Validazione WP-013](docs/VALIDAZIONE-WP-013.md)
+DEC-060 adotta Product Context. DEC-066, DEC-071, DEC-076 e DEC-081 adottano P01–P04, i relativi standard e gate. Pronti per revisione integrata 6/6 Work Package (100%), indipendentemente revisionati e approvati 5/6 (83,3%). L’idoneità della nuova versione e il trasferimento sul remoto dipendono da atti futuri. [Protocolli](docs/PROTOCOLLI-v0.2.0.md) · [Artefatti](docs/ARTEFATTI-v0.2.0.md) · [Validazione](docs/VALIDAZIONE-v0.2.0-CANDIDATO.md) · [Note candidate](release/NOTES-v0.2.0.md)

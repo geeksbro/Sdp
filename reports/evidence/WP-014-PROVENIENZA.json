@@ -1,0 +1,1777 @@
+{
+  "WP-001": {
+    "delivery": "f77902cae46599a9fdb4b8189766e0b994344067",
+    "starting_point": null,
+    "adoption": null,
+    "changes": [
+      {
+        "path": "AGENTS.md",
+        "change": "A",
+        "object": "888cc59eb64c0b3caa68f9b5255eda3a4551310c"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "change": "A",
+        "object": "a785ce8c88f315e5564db98c99bc94b0c5ff808c"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "A",
+        "object": "8382ad1bf23da172519b4f55030c16c79c8f64b9"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "A",
+        "object": "6494cecc2cc7cd40aba90420b9527420160c4aca"
+      },
+      {
+        "path": "README.md",
+        "change": "A",
+        "object": "e7f14ddeddcc9d528e3417156af0b46e8dc24ba0"
+      },
+      {
+        "path": "reports/REPORT-001-REPOSITORY-INITIALIZATION.md",
+        "change": "A",
+        "object": "b0a08edadafbf0bdb439319faedd9e12dc70c973"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "A",
+        "object": "452c8103553ff1ab35e936c3a286626cf97dcb39"
+      }
+    ]
+  },
+  "WP-002": {
+    "delivery": "2244b3c7788da35166a9c3a7e7c88bea3c3605d1",
+    "starting_point": "f77902cae46599a9fdb4b8189766e0b994344067",
+    "adoption": null,
+    "changes": [
+      {
+        "path": "AGENTS.md",
+        "change": "M",
+        "object": "617baba6956d06e1c092db94aa39867ed3ca720f"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "502debbfca6974d224039d73d3b47fa9d8ea00f9"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "fea862726d0fc9d126ff4b9db222c0490ae54d79"
+      },
+      {
+        "path": "MASTER-PROTOCOL.md",
+        "change": "A",
+        "object": "a5e23b129437c7d73cab7397b0c0db251de6f409"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "13400f501b6505a6189f396bec2e1db38ab2af2d"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "52f9bd3caf0984114e95ec5d4b53b03a0f08f0b5"
+      },
+      {
+        "path": "reports/REPORT-002-MASTER-PROTOCOL.md",
+        "change": "A",
+        "object": "db6ec033828af0578535de7d972f95fea8cf473a"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "cd1be7082a847ca04f896c0deddf2f031f2b321f"
+      },
+      {
+        "path": "work-packages/WP-002-MASTER-PROTOCOL.md",
+        "change": "A",
+        "object": "2ba225a0d4986760b3d977c58544e67d78f9281d"
+      }
+    ]
+  },
+  "WP-002-R1": {
+    "delivery": "ab19b2302ccb50e787da64ef76e72fe6bdbe59e2",
+    "starting_point": "2244b3c7788da35166a9c3a7e7c88bea3c3605d1",
+    "adoption": "DEC-019",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "d99c56826587eeab3654132235de8d6e1170f480"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "4981eeb3cd52cc569e9d1710a12ad1e8333d6762"
+      },
+      {
+        "path": "MASTER-PROTOCOL.md",
+        "change": "M",
+        "object": "d5c51e924e13cd168523bb6a9e608254e1c29978"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "1db9ad145026ec881cdf258eea98c43402ffed2d"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "24df1ac4607ae26a92ce9c650cd067506dc939a0"
+      },
+      {
+        "path": "reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md",
+        "change": "A",
+        "object": "dff17da06faab1339bd4fa134558f242381cbcbe"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "0626be6e1031d0b9d955db9c747da745e9422b8f"
+      },
+      {
+        "path": "work-packages/WP-002-R1-MASTER-PROTOCOL-REFINEMENT.md",
+        "change": "A",
+        "object": "448a544d331c5b78fa532d4a0b80abba6c55346b"
+      }
+    ]
+  },
+  "WP-003": {
+    "delivery": "85c9ff6644ba753b771da5356a62e5ede350d158",
+    "starting_point": "dae99fb489b42bdfa371002df99edadb77e913d1",
+    "adoption": null,
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "e38fffa82bff5f0a4579a0029c23f05dfffed3d4"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "f77f32924d560585f6e35c88c198794a4257777d"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "ddafcb78d68057d451218489065d65a6ba99fd59"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "bd8198bbf3721e11ea936b3861fcd00d569c3a5e"
+      },
+      {
+        "path": "protocols/COMPILAZIONE-E-VALIDAZIONE.md",
+        "change": "A",
+        "object": "a7bc6bfbbed61b9324fc3fa13f96067b5936fd2c"
+      },
+      {
+        "path": "protocols/PROTOCOL-STANDARD.md",
+        "change": "A",
+        "object": "5ab5755d819e8760c78109c5a6f8a7771a5f331a"
+      },
+      {
+        "path": "protocols/PROTOCOL-TEMPLATE.md",
+        "change": "A",
+        "object": "824c73fcd0e6433716d4894e498d6496a7b7ad9e"
+      },
+      {
+        "path": "protocols/examples/CASI-NON-CONFORMI.md",
+        "change": "A",
+        "object": "0c8e9599304c20cfc6ee0e723559987ef84458ea"
+      },
+      {
+        "path": "protocols/examples/P90-dossier-documentale.md",
+        "change": "A",
+        "object": "0a1cce0d0f5f88c070d0a84c437d140392d07729"
+      },
+      {
+        "path": "reports/REPORT-003-PROTOCOL-STANDARD.md",
+        "change": "A",
+        "object": "563e7658b0b84c1bb27dec9840cb90f98fc99b33"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "9d3149d79eafd4dddccea7b49e9d72acf06e3f23"
+      }
+    ]
+  },
+  "WP-003-R1": {
+    "delivery": "45092fe1ea3f70dfc69879762530bbb149b618c8",
+    "starting_point": "85c9ff6644ba753b771da5356a62e5ede350d158",
+    "adoption": "DEC-026",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "2b819f05901cc1c94844fc21355bd0a14c1e13c7"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "e76da076457927b7c566780f3e8a450bf4871b33"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "1c381f10070a381d1b990aca0abaa66c5d5cbc64"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "ac9b8ba5b6c793cdf70f06702dfe0509d0627f79"
+      },
+      {
+        "path": "protocols/COMPILAZIONE-E-VALIDAZIONE.md",
+        "change": "M",
+        "object": "7f309c4b03536c3b6620306a79f07cbe240f8aa2"
+      },
+      {
+        "path": "protocols/PROTOCOL-STANDARD.md",
+        "change": "M",
+        "object": "2a2757d4b8bcf223b22188b6996362b5f6623c6b"
+      },
+      {
+        "path": "protocols/PROTOCOL-TEMPLATE.md",
+        "change": "M",
+        "object": "c6b579d93ed3117947b47cca9c946135f7196629"
+      },
+      {
+        "path": "protocols/examples/CASI-NON-CONFORMI.md",
+        "change": "M",
+        "object": "0cbd38a5f0c0fdd04b6e85a09a21f150e2b33c83"
+      },
+      {
+        "path": "protocols/examples/P90-dossier-documentale.md",
+        "change": "M",
+        "object": "2991a30a8125609f7f4c7aa698d8130dec4ecb46"
+      },
+      {
+        "path": "protocols/examples/P91-verifica-pacchetto.md",
+        "change": "A",
+        "object": "d256fa461d9e5e424c5d6a13c9445b669e5c9bb8"
+      },
+      {
+        "path": "reports/REPORT-003-R1-PROTOCOL-STANDARD-REFINEMENT.md",
+        "change": "A",
+        "object": "8c863c429e412051c0af5abe6250b719ccaf3ab2"
+      },
+      {
+        "path": "reports/evidence/WP-003-R1-CASI-VALIDAZIONE.md",
+        "change": "A",
+        "object": "fa1ec1e7755b7e0b9dfb11b60cd5862d93c21365"
+      },
+      {
+        "path": "reports/evidence/WP-003-R1-MATRICE-OCF.md",
+        "change": "A",
+        "object": "12c7a2e0d3beefbcf8130001e103368b0f199521"
+      },
+      {
+        "path": "reports/evidence/WP-003-R1-REGISTRO-V01-V16.md",
+        "change": "A",
+        "object": "9fc58479f1b5419ff322c5e9dd665d3fcf6ce630"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "21903beaf179ab11725551b74f07032c68ea8650"
+      },
+      {
+        "path": "work-packages/WP-003-R1-PROTOCOL-STANDARD-REFINEMENT.md",
+        "change": "A",
+        "object": "b7e3b6a821ac57b0aac61c4f7ff0bf780ce2a04b"
+      }
+    ]
+  },
+  "WP-004": {
+    "delivery": "f80cc54caadc72f3683e87d8589af3e6f74714b1",
+    "starting_point": "6ad056da31402a6e8d549235f21a020611452459",
+    "adoption": "DEC-031",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "f1fc07407abb16cfb9be13622c8bdbbb74720f9d"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "a3e366c17bebe0a6163a1668b459fc94953b2d2c"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "70a5ed018c34949af68bbf79ee9ff3837bc731da"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "11a40c52002bf11a5dd587f4a14d9563ae4eb4f2"
+      },
+      {
+        "path": "lifecycle/DIAGRAMMI.md",
+        "change": "A",
+        "object": "8e4cb98d9abea65f0920419ce776eb293ac8355e"
+      },
+      {
+        "path": "lifecycle/GLOSSARY.md",
+        "change": "A",
+        "object": "eda3055c0646423d00a6df42ecee5e02daee5f2a"
+      },
+      {
+        "path": "lifecycle/INVARIANTI.md",
+        "change": "A",
+        "object": "c147eb04ac0bfc153adbb5f87a335761f0de02c7"
+      },
+      {
+        "path": "lifecycle/LIFECYCLE.md",
+        "change": "A",
+        "object": "4530ca1fdb9bdcf3c4faffed1f5663b029b19742"
+      },
+      {
+        "path": "lifecycle/MATRICE-TRANSIZIONI.md",
+        "change": "A",
+        "object": "99c21f8be550dd9af3055b2eed31f27df6a70548"
+      },
+      {
+        "path": "lifecycle/STATI.md",
+        "change": "A",
+        "object": "77ee41c49a04d92d9226fd389daedc7921580f26"
+      },
+      {
+        "path": "lifecycle/TRANSIZIONI.md",
+        "change": "A",
+        "object": "dd62943c91b387cf06c0ebe2b2884548f2663963"
+      },
+      {
+        "path": "lifecycle/checks/validate_model.py",
+        "change": "A",
+        "object": "5e2c82889fd2bcf91bcd8eaf2618fd6897eca606"
+      },
+      {
+        "path": "reports/REPORT-004-LIFECYCLE-STATE-MACHINE.md",
+        "change": "A",
+        "object": "5ba9c8372263289fa94b07c56821650a8591deb4"
+      },
+      {
+        "path": "reports/evidence/WP-004-RISCONTRI.md",
+        "change": "A",
+        "object": "7797a5b866f34da3dc75d528bb2f988a980f5356"
+      },
+      {
+        "path": "reports/evidence/WP-004-SCENARI.md",
+        "change": "A",
+        "object": "e943344218ba58a5b81297c45c2958275358abac"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "c1faf4e48c55295ebfcd0b584154c52e8726e78c"
+      }
+    ]
+  },
+  "WP-005": {
+    "delivery": "9316c4774b827bd235fef50406851e0b35d416a8",
+    "starting_point": "c9da68fd058ed8a60de5434218aeae92fd8f70f0",
+    "adoption": "DEC-036",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "b0c0e492252031464907018c49a6bf9b98a10f1b"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "8ea70e74bd11cae4c0edbe89b8ef650056434caf"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "5a402dbb480c47e48fef72f83ab17390990c4cb6"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "ecf0a7a4400dbbb6ff424d0c07a5c31c86f204e8"
+      },
+      {
+        "path": "quality/CONTROL-CATALOG.md",
+        "change": "A",
+        "object": "a480810b37696a23fd707a853b940171059939fa"
+      },
+      {
+        "path": "quality/DEFINITION-TEMPLATE.md",
+        "change": "A",
+        "object": "84034a6c3b978d647ae6a0173a21e6cb37f6d1b9"
+      },
+      {
+        "path": "quality/EXECUTION-TEMPLATE.md",
+        "change": "A",
+        "object": "0bcf7ac7455f0ccc0872a50202fb84065d3fed63"
+      },
+      {
+        "path": "quality/GLOSSARY.md",
+        "change": "A",
+        "object": "ed89782810e454869f3e0ca93d1e3870f31a6506"
+      },
+      {
+        "path": "quality/LIFECYCLE-INTEGRATION.md",
+        "change": "A",
+        "object": "9bfc8b0596d360af35a535267b628ab96d62a8e2"
+      },
+      {
+        "path": "quality/QUALITY-GATE-SYSTEM.md",
+        "change": "A",
+        "object": "42be10bf6b8a2cf020754cb2ca8156c93f035085"
+      },
+      {
+        "path": "quality/RESULTS.md",
+        "change": "A",
+        "object": "d31acdf3626949c279e5c7f9e1737e69668a53f2"
+      },
+      {
+        "path": "quality/STANDARD.md",
+        "change": "A",
+        "object": "9f43f1d6fcb5dc6b9c59f16941611f6020ca0751"
+      },
+      {
+        "path": "quality/checks/validate_model.py",
+        "change": "A",
+        "object": "9f4aa38cf3a55ef35d83d89fe9a56182828a6255"
+      },
+      {
+        "path": "quality/examples/G-901-DOSSIER.md",
+        "change": "A",
+        "object": "769bd753e00e8f2d313bef9c576c4d9c6ec7f265"
+      },
+      {
+        "path": "quality/examples/G-902-ARCHIVIO.md",
+        "change": "A",
+        "object": "015d6050a9a8633cca7e7372db87933c6f670387"
+      },
+      {
+        "path": "reports/REPORT-005-QUALITY-GATE-SYSTEM.md",
+        "change": "A",
+        "object": "683d167ea3a202de7b9e30b207e4017f81bd91b1"
+      },
+      {
+        "path": "reports/evidence/WP-005-RISCONTRI.md",
+        "change": "A",
+        "object": "d21dbe8acc42e70da575608277c6e992280c2de2"
+      },
+      {
+        "path": "reports/evidence/WP-005-SCENARI.md",
+        "change": "A",
+        "object": "1aaa2ef0e641d30ba62a8210610fce67ee87e6a6"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "9df76e2e9d0c265dd0d3a4b318f7289d01318421"
+      }
+    ]
+  },
+  "WP-006": {
+    "delivery": "aeda04f846c14c792e4ec538b536c7d16c789ff6",
+    "starting_point": "bead3736bcc9dccf941a4a7659bdfabd136f6455",
+    "adoption": "DEC-042",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "08c485e1d8ef135260aea6e718354bd5f37f1cbc"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "31483c2e68930311815f8a57874fa375a859138a"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "af22e308ad0d2fd59729d8e747d266e30fb4540f"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "3da51401a93a3e898e208465c8646b795663e72e"
+      },
+      {
+        "path": "evidence/EVIDENCE-CATALOG.md",
+        "change": "A",
+        "object": "79c1b514fa010a270735a65fb2b44e09e9585161"
+      },
+      {
+        "path": "evidence/EVIDENCE-TRACEABILITY-SYSTEM.md",
+        "change": "A",
+        "object": "715ca84f3e9b2179e2051b475a5e358623455a6f"
+      },
+      {
+        "path": "evidence/GLOSSARY.md",
+        "change": "A",
+        "object": "ab4ee59d069ff3096af68bdf41b69a0eb25f94ac"
+      },
+      {
+        "path": "evidence/HISTORY-IMPACT.md",
+        "change": "A",
+        "object": "0b15cafd57e879616778601dd4415eb82b7a2949"
+      },
+      {
+        "path": "evidence/IDENTIFICATION.md",
+        "change": "A",
+        "object": "0fc2e0e5f763308032c9f7fb52f3f929aaa04ce5"
+      },
+      {
+        "path": "evidence/INTEGRATION.md",
+        "change": "A",
+        "object": "d34ac90e84de88bca503a67135181d2e672d90be"
+      },
+      {
+        "path": "evidence/RELATIONS.md",
+        "change": "A",
+        "object": "024b651d055f52a1dd92a88419ec3f49d79e03bf"
+      },
+      {
+        "path": "evidence/SNAPSHOTS.md",
+        "change": "A",
+        "object": "92cf6e49d86cc62755a72496f52df4d9cc72d722"
+      },
+      {
+        "path": "evidence/TEMPLATES.md",
+        "change": "A",
+        "object": "389b5bcc513ca5c7f8a96f7702e38ffc9adc1b95"
+      },
+      {
+        "path": "evidence/checks/validate_model.py",
+        "change": "A",
+        "object": "44d14d02994c44cc074e63047713a0fcf9cfd6f4"
+      },
+      {
+        "path": "evidence/examples/DOSSIER.md",
+        "change": "A",
+        "object": "6bbc669df1e8ef0cd2a2c608373252a7ab68c3a3"
+      },
+      {
+        "path": "evidence/examples/FIXTURES.json",
+        "change": "A",
+        "object": "7f9b7f636d5f1614ab6941fae396d0cb835663b0"
+      },
+      {
+        "path": "evidence/examples/HANDOFF.md",
+        "change": "A",
+        "object": "9f7cf1dfbf2ae6b2c9e78f53e7ff9fbacc29ba41"
+      },
+      {
+        "path": "reports/REPORT-006-EVIDENCE-TRACEABILITY-SYSTEM.md",
+        "change": "A",
+        "object": "9d23995569fc6ce6822177dbb9f28d206be36833"
+      },
+      {
+        "path": "reports/evidence/WP-006-CASI.json",
+        "change": "A",
+        "object": "b2d56a6cab78106aaecec8ab7308443c4030b33d"
+      },
+      {
+        "path": "reports/evidence/WP-006-RISCONTRI.md",
+        "change": "A",
+        "object": "81f9414589e40044a3668e9c5ea6d8266e45e45e"
+      },
+      {
+        "path": "reports/evidence/WP-006-SCENARI.md",
+        "change": "A",
+        "object": "fd3cb10e4055f48afb957ba28df76737aa8f6ad2"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "2646f70da21d5bf25964b8cfd5635d2c078f9f07"
+      }
+    ]
+  },
+  "WP-007": {
+    "delivery": "2e1e4b9ad1f1009bc48ffdd51e7dd01c2e6ef822",
+    "starting_point": "85d7e66a245b4f9df6d7e878039398d9b5d79ce6",
+    "adoption": "DEC-047",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "220b79a289d3f19b97f407796b283d67f75fe274"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "ab462e7171c6cb4133ca625c300bac725475e9ab"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "ea8c40e3f64c188e377430ee7479ea43fffc654a"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "073d4dd6231e1f7259eeda06fcf171b12be70946"
+      },
+      {
+        "path": "protocols/P00-product-initiation.md",
+        "change": "A",
+        "object": "130bff1dd8238ef469cea3c50fb86b16c2d4a5d4"
+      },
+      {
+        "path": "protocols/p00/G0-CONCEPT-REVIEW.md",
+        "change": "A",
+        "object": "a76657bb10337836f722147566d7ac6a8f4206fc"
+      },
+      {
+        "path": "protocols/p00/INDEX.md",
+        "change": "A",
+        "object": "3f8fc928ee9c26835a6ff3ad2430d99df634e689"
+      },
+      {
+        "path": "protocols/p00/INTEGRATION.md",
+        "change": "A",
+        "object": "94e54b18fcb3a60d4ae82c9567912659364959f1"
+      },
+      {
+        "path": "protocols/p00/OPERATING-GUIDE.md",
+        "change": "A",
+        "object": "705ce1832977a8456cdbf79aaee850fdff6e9b76"
+      },
+      {
+        "path": "protocols/p00/QUICK-START.md",
+        "change": "A",
+        "object": "aede9658ba7c89ccf1afebf93be1ba1962035e54"
+      },
+      {
+        "path": "protocols/p00/TEMPLATES.md",
+        "change": "A",
+        "object": "a4197949c0db22a5983a12dfd3ae15ec37ca5414"
+      },
+      {
+        "path": "protocols/p00/checks/negative_mutations.py",
+        "change": "A",
+        "object": "8628ed05a5267e62506b7e76e8ec1ea2c33ba470"
+      },
+      {
+        "path": "protocols/p00/checks/validate_p00.py",
+        "change": "A",
+        "object": "c05ca19291bf547e10688a68ddd8a9202d49ca57"
+      },
+      {
+        "path": "protocols/p00/examples/A-TURNI.md",
+        "change": "A",
+        "object": "098b23bf4d129915dce3431cf24d0e1fbf7ee800"
+      },
+      {
+        "path": "protocols/p00/examples/B-AMBIGUO.md",
+        "change": "A",
+        "object": "726d885cb107e32a0c318b1246b6e3d4dabf6611"
+      },
+      {
+        "path": "protocols/p00/examples/SCENARIO-INPUTS.json",
+        "change": "A",
+        "object": "a93e28c3d00d08236730f9ed975840b037bbb19d"
+      },
+      {
+        "path": "reports/REPORT-007-PRODUCT-INITIATION.md",
+        "change": "A",
+        "object": "e3671726a0b23baced287632c5b99ef68d6469e4"
+      },
+      {
+        "path": "reports/evidence/WP-007-CASI.json",
+        "change": "A",
+        "object": "ecd5a4962310a0399c07566a73aee4e6686be6df"
+      },
+      {
+        "path": "reports/evidence/WP-007-INVENTARIO-FOUNDATION.md",
+        "change": "A",
+        "object": "48ae3c834b7127cc04d0341456839fcd119096c7"
+      },
+      {
+        "path": "reports/evidence/WP-007-RISCONTRI.md",
+        "change": "A",
+        "object": "ebbba3cb81738b9fd001b1e5ecac694ea537ba84"
+      },
+      {
+        "path": "reports/evidence/WP-007-SCENARI.md",
+        "change": "A",
+        "object": "8f47b73a7db9fdf16af8cbbfa8ea98851ebcda9f"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "107160d2767e348325c29cb66182f06e125b93a0"
+      }
+    ]
+  },
+  "WP-008": {
+    "delivery": "4c7ec732462c30bbdafcdac8868a649ef4cea935",
+    "starting_point": "7deccd463e0b076ef42badefb52ad25bc7366198",
+    "adoption": "DEC-054",
+    "changes": [
+      {
+        "path": ".gitattributes",
+        "change": "A",
+        "object": "6313b56c57848efce05faa7aa7e901ccfc2886ea"
+      },
+      {
+        "path": ".github/workflows/foundation.yml",
+        "change": "A",
+        "object": "08df130a0eabfbeb90cc2aad6958b22f8aa3f1c9"
+      },
+      {
+        "path": ".gitignore",
+        "change": "A",
+        "object": "5ef61d82ab48b539ea3a0461dc9aae201b662804"
+      },
+      {
+        "path": "AGENTS.md",
+        "change": "M",
+        "object": "e786a714bad3c72939a59744b512ae69b18b9a15"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "414b471951ba09c00663a46bf47fb4d78f4279b6"
+      },
+      {
+        "path": "CLAUDE.md",
+        "change": "A",
+        "object": "89b64deacc950de817b569dbbfea138ec2733677"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "90ca9c2476fa68d07039c194a0c41fc024b06db5"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "44a1e50b9efbab27ab8c4bf595b274ceb8d6abda"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "d59f8b6e6e8acca3721f11d7ff623872aa355a84"
+      },
+      {
+        "path": "docs/INTEGRAZIONE.md",
+        "change": "A",
+        "object": "d94c24b7be58ec3313827dd1203f446e23c27aa2"
+      },
+      {
+        "path": "docs/MACBOOK.md",
+        "change": "A",
+        "object": "605442b53eef617a59c721d4da2deef6847df65f"
+      },
+      {
+        "path": "docs/QUICK-START.md",
+        "change": "A",
+        "object": "256cc8a3d79c18d29344c6a0f3d1aa28fbc422f3"
+      },
+      {
+        "path": "docs/ROADMAP.md",
+        "change": "A",
+        "object": "16223ab7744464bc85f6f65835a5061c6fe0ad10"
+      },
+      {
+        "path": "docs/VALIDAZIONE.md",
+        "change": "A",
+        "object": "5ba884f539acec3249b67ed16a953c7bc352d9a2"
+      },
+      {
+        "path": "release/MANIFEST.json",
+        "change": "A",
+        "object": "2abbb606de19ad0066ef1b755bf7cfc26c9fbfee"
+      },
+      {
+        "path": "release/NOTES-v0.1.0.md",
+        "change": "A",
+        "object": "cda11f817444246706299f08aca5e0ffbb78f2d0"
+      },
+      {
+        "path": "reports/REPORT-008-FOUNDATION-VALIDATION.md",
+        "change": "A",
+        "object": "102774956a9e6dd49b3fab8da4851fb1de721e92"
+      },
+      {
+        "path": "reports/evidence/WP-008-ANOMALIE.md",
+        "change": "A",
+        "object": "a145afd0e74dc96bafebda4eeaa6563165340aa9"
+      },
+      {
+        "path": "reports/evidence/WP-008-AUDIT-NORMATIVO.md",
+        "change": "A",
+        "object": "cac4340bed1cb7b3034cbc3b0d75bb9a28780a03"
+      },
+      {
+        "path": "reports/evidence/WP-008-E2E.md",
+        "change": "A",
+        "object": "9238c490ad83eb16532e1c1ca5183604c2e1a346"
+      },
+      {
+        "path": "reports/evidence/WP-008-ESITI.json",
+        "change": "A",
+        "object": "732fb5552622585f1388169f3c13acc3289f5d05"
+      },
+      {
+        "path": "reports/evidence/WP-008-ESITI.md",
+        "change": "A",
+        "object": "1a6c92d9df8ca9c85947de21dae2882d42a1cb2e"
+      },
+      {
+        "path": "reports/evidence/WP-008-INVARIANTI.md",
+        "change": "A",
+        "object": "7c02bc5d74a2ca4f9a8e4c399b6cb26579632f61"
+      },
+      {
+        "path": "reports/evidence/WP-008-PORTABILITA.md",
+        "change": "A",
+        "object": "4855e9ec84e0bc0f3c841f1182f223c42c34ddad"
+      },
+      {
+        "path": "reports/evidence/WP-008-SICUREZZA.md",
+        "change": "A",
+        "object": "ce3c717ff85a16749f188971c36e9dceb164bc1a"
+      },
+      {
+        "path": "reports/evidence/WP-008-USO-INDIVIDUALE.md",
+        "change": "A",
+        "object": "ece2eeeef005828c0a2a840cf4f2fb279b065875"
+      },
+      {
+        "path": "tools/audit_history.py",
+        "change": "A",
+        "object": "6b618c655c0d6e90eb6c5b40936d335d1ff8eaf2"
+      },
+      {
+        "path": "tools/foundation_exercises.py",
+        "change": "A",
+        "object": "1690bf9902c24958bf829ea9485a9393531ea1e6"
+      },
+      {
+        "path": "tools/validate_foundation.py",
+        "change": "A",
+        "object": "9bd3cdc3488a8b3e31f2c0d9a64169876e7d7c15"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "51fe4750bcfbc00962ca85f70611bf878b045194"
+      }
+    ]
+  },
+  "WP-009": {
+    "delivery": "953ec9645b2a9bcfb042c6acfc41bae62a4dada6",
+    "starting_point": "0373072a1fe3a911189e23bff93e6a60da3add40",
+    "adoption": "DEC-060",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "b2e2d00dacf1f91324dc6198f1c5a715d72c0344"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "d409acac3b1191f5b29f7929c57c3cce94121573"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "c93063a59eea3365c5cb58ef7dd930633edbd586"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "c41b45e635b441aed6e61df27cf7c566f3abadbd"
+      },
+      {
+        "path": "artifacts/BASELINE.md",
+        "change": "A",
+        "object": "175363b1cdea506c5a9b7200655e71a619818c37"
+      },
+      {
+        "path": "artifacts/CATALOGO.md",
+        "change": "A",
+        "object": "fe18bbdc08b7dc287aeb9082c1f8a69a08b55bd9"
+      },
+      {
+        "path": "artifacts/CONTEXT-LOADING.md",
+        "change": "A",
+        "object": "525199589da5192e0a8447f3ee511bd5d1c8a5ef"
+      },
+      {
+        "path": "artifacts/DIPENDENZE.md",
+        "change": "A",
+        "object": "143c443b0a522ccc210ff640ba41eafa0aa1044a"
+      },
+      {
+        "path": "artifacts/GLOSSARIO.md",
+        "change": "A",
+        "object": "1a88c08c8a818df2909f3fa2857a2e59eb379218"
+      },
+      {
+        "path": "artifacts/INTERFACCE-P01-P04.md",
+        "change": "A",
+        "object": "c81d2241f474ae66f97a203f2bc6b54c2eb19493"
+      },
+      {
+        "path": "artifacts/PROPORZIONALITA.md",
+        "change": "A",
+        "object": "51024fe6466d7ddffbdade0f50e22a6cf711f689"
+      },
+      {
+        "path": "artifacts/README.md",
+        "change": "A",
+        "object": "44fe5c10fc1a5b9035a806682c4eca3effe6229b"
+      },
+      {
+        "path": "artifacts/STANDARD.md",
+        "change": "A",
+        "object": "32b142b7c871cdb2452ee78358003c8678002ba0"
+      },
+      {
+        "path": "artifacts/TRACCIABILITA.md",
+        "change": "A",
+        "object": "62b255d4c6b36bb58128af26f5d9eb26eb4eb0d4"
+      },
+      {
+        "path": "artifacts/examples/CASO-A-TURNI.md",
+        "change": "A",
+        "object": "8dc2eaa8b5fc3c3b375ba832278e815f359762ba"
+      },
+      {
+        "path": "artifacts/examples/CASO-B-RITIRI.md",
+        "change": "A",
+        "object": "bd9f824e70489ea885f830e76b03d3b3497ca478"
+      },
+      {
+        "path": "artifacts/examples/FIXTURES.json",
+        "change": "A",
+        "object": "6b191eb632f42d5b2e2abd7dfebd4e46099ccd75"
+      },
+      {
+        "path": "development/MANIFEST-WP-009.json",
+        "change": "A",
+        "object": "c69a0daecf0ade2fffaee4fc78812e9cf6bcd294"
+      },
+      {
+        "path": "docs/ROADMAP-v0.2.0.md",
+        "change": "A",
+        "object": "a4c0784631a109360a1e386cf654d41f2aa09fdd"
+      },
+      {
+        "path": "docs/VALIDAZIONE-v0.2.0.md",
+        "change": "A",
+        "object": "34910f3c333c7e5fc8e4635cc26d8e84b14e9552"
+      },
+      {
+        "path": "reports/REPORT-009-PRODUCT-CONTEXT-ARCHITECTURE.md",
+        "change": "A",
+        "object": "8c3857c86feaa12bacfe8a0ac0b096421fd0f27e"
+      },
+      {
+        "path": "reports/evidence/WP-009-ESITI.json",
+        "change": "A",
+        "object": "070cf8653e828112b652d21ca17c8c80db0a4523"
+      },
+      {
+        "path": "reports/evidence/WP-009-INDIPENDENZA.md",
+        "change": "A",
+        "object": "023be007ea3f6cfa59da9fdfc3b43f34220a5ff9"
+      },
+      {
+        "path": "reports/evidence/WP-009-SCENARI.md",
+        "change": "A",
+        "object": "468089f883463e778104d80b0a2d2d43249ae6a5"
+      },
+      {
+        "path": "tools/validate_wp009.py",
+        "change": "A",
+        "object": "2c15f8815d43b768b84bdff1cc6388ab0bf97312"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "0e28cfca388dcf1f929f2e90b3baa1769ef3437f"
+      },
+      {
+        "path": "work-packages/WP-009-PRODUCT-CONTEXT-ARCHITECTURE.md",
+        "change": "A",
+        "object": "70cede47d3692e93dd396896ab6a16f4fbd25c62"
+      }
+    ]
+  },
+  "WP-010": {
+    "delivery": "bd27e8f7eb042c34fa3ff625d14b8337f109a0a2",
+    "starting_point": "953ec9645b2a9bcfb042c6acfc41bae62a4dada6",
+    "adoption": "DEC-066",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "c3345b7f1fb3938d6feb8a48d6d7647575eb4f38"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "cd665ed90dd9e18d72cc73b4393fbb736950a75c"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "2ef6032f59316e8cb5086f7738e5537cb98e779f"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "80d99bbc3905b663f4982280066facf70bb263d2"
+      },
+      {
+        "path": "artifacts/prd/MODELLO.md",
+        "change": "A",
+        "object": "bbe09d2e528a40733bdd20fb8462d6d6797f044f"
+      },
+      {
+        "path": "artifacts/prd/STANDARD.md",
+        "change": "A",
+        "object": "5ad81fc70550616be56527dec97d405f16f77174"
+      },
+      {
+        "path": "artifacts/prd/TEMPLATE.md",
+        "change": "A",
+        "object": "cbdaf0100844ecdb9579cf810b66df551185a807"
+      },
+      {
+        "path": "artifacts/prd/examples/CASO-A-TURNI.md",
+        "change": "A",
+        "object": "c55303a4d6801dc342ca2c73eac5497433ca3e2f"
+      },
+      {
+        "path": "artifacts/prd/examples/CASO-B-RITIRI.md",
+        "change": "A",
+        "object": "86b9f8196adcddd0ea6df7783fc249456bf60e76"
+      },
+      {
+        "path": "artifacts/prd/examples/FIXTURES.json",
+        "change": "A",
+        "object": "9ec3182be7c4e6a739d6297689e3b40bdb0bb7f8"
+      },
+      {
+        "path": "development/IDENTITA-WP-010.json",
+        "change": "A",
+        "object": "bca2baf4260340c78a73b5b656921f96a6d48861"
+      },
+      {
+        "path": "development/MANIFEST-WP-010.json",
+        "change": "A",
+        "object": "8d17e9b0acdc4a4644e43644d14538a81eff3726"
+      },
+      {
+        "path": "docs/ROADMAP-v0.2.0.md",
+        "change": "M",
+        "object": "dde164b398837dd858a85d02367770f26889075c"
+      },
+      {
+        "path": "docs/VALIDAZIONE-WP-010.md",
+        "change": "A",
+        "object": "ed989de021b076a8a04b46c50adc6681d0d89955"
+      },
+      {
+        "path": "docs/VALIDAZIONE-v0.2.0.md",
+        "change": "M",
+        "object": "0097f9ed1b454f028c889549b1545940fcc674c1"
+      },
+      {
+        "path": "protocols/P01-requirements-engineering.md",
+        "change": "A",
+        "object": "aca299cb555e76fdf3fb3332740180b5d7ecf66e"
+      },
+      {
+        "path": "protocols/p01/G001-REQUIREMENTS-REVIEW.md",
+        "change": "A",
+        "object": "3e4d60ee8458c7d8b39404605653b19e7aaf913e"
+      },
+      {
+        "path": "protocols/p01/GUIDA.md",
+        "change": "A",
+        "object": "f34b67f7d7365bc12af6090d95853f689333cee1"
+      },
+      {
+        "path": "protocols/p01/INTEGRAZIONE.md",
+        "change": "A",
+        "object": "2cb02084e7b3b9a859ec074e945ecdf6cab9350a"
+      },
+      {
+        "path": "protocols/p01/TEMPLATE-DEFINIZIONE-G001.md",
+        "change": "A",
+        "object": "082d7cffccf9e68f83fd6072adbf07532f2e6d66"
+      },
+      {
+        "path": "protocols/p01/TEMPLATE-GR.md",
+        "change": "A",
+        "object": "257353cef577766479cb764a7d1e2b36459dcfd8"
+      },
+      {
+        "path": "reports/REPORT-010-REQUIREMENTS-ENGINEERING.md",
+        "change": "A",
+        "object": "39a8d35962a42bdb0c77acda7e43a884eff670ff"
+      },
+      {
+        "path": "reports/evidence/WP-010-CONFORMITA.md",
+        "change": "A",
+        "object": "da36ab3473963e688c5cfd22b18aa0c02489b8b7"
+      },
+      {
+        "path": "reports/evidence/WP-010-ESITI.json",
+        "change": "A",
+        "object": "c9ea663c74e9c06f774596c682c415d44e89d0a9"
+      },
+      {
+        "path": "reports/evidence/WP-010-SCENARI.md",
+        "change": "A",
+        "object": "86d9dfa0683fc5f0e9e2e7a8d8c4683403876b10"
+      },
+      {
+        "path": "tools/validate_wp010.py",
+        "change": "A",
+        "object": "e457696dc6eaf2cc076704e70ce32d204954ebf5"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "c3809143a5675aaeceb48d4e85d5f9226e619705"
+      },
+      {
+        "path": "work-packages/WP-010-REQUIREMENTS-ENGINEERING.md",
+        "change": "A",
+        "object": "414423b7c7ab0ea60d62ad9478725d110cd50ab1"
+      }
+    ]
+  },
+  "WP-011": {
+    "delivery": "2ba92517a9a638ce0ca57715bf7e3b1e70c022fd",
+    "starting_point": "bd27e8f7eb042c34fa3ff625d14b8337f109a0a2",
+    "adoption": "DEC-071",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "827df3657cb15d33f6b431c13e65d2c7049d711c"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "772c72c3a5f333900e088f9924e23dced5cf1f98"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "936480965418588f5ced030e2710d7071e7b071e"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "aba7408b9483365bcfade5143e8d878f78dbb14d"
+      },
+      {
+        "path": "artifacts/experience/ACCESSIBILITA.md",
+        "change": "A",
+        "object": "48fec5b6f016f7b10ce7e2db839c9b9df5c04d4f"
+      },
+      {
+        "path": "artifacts/experience/COMPONENTI.md",
+        "change": "A",
+        "object": "c52f389efb230884cd015076c191a5e10cf5c356"
+      },
+      {
+        "path": "artifacts/experience/MODELLO-ESPERIENZA.md",
+        "change": "A",
+        "object": "fb50b0b7eb2a1b0dfed66109aa3f8a6e44e46602"
+      },
+      {
+        "path": "artifacts/experience/MOTION.md",
+        "change": "A",
+        "object": "71d607e4b73b1b7b9a1a2d53c0db25e7f870edd7"
+      },
+      {
+        "path": "artifacts/experience/STANDARD-DESIGN-SYSTEM.md",
+        "change": "A",
+        "object": "f51183c0c9b44fc80b6295db24997aa12c66fa62"
+      },
+      {
+        "path": "artifacts/experience/STANDARD-FLOW.md",
+        "change": "A",
+        "object": "208358e58579cd7b66d5d7ba050d1c540392f794"
+      },
+      {
+        "path": "artifacts/experience/STATI-INTERAZIONI.md",
+        "change": "A",
+        "object": "02b31e2e3f3530acb7141f8d687ec12abd6ffff1"
+      },
+      {
+        "path": "artifacts/experience/TEMPLATE-DESIGN-SYSTEM.md",
+        "change": "A",
+        "object": "ed0876c1422fe2995f3b6c66e391d4ea5f28cd7a"
+      },
+      {
+        "path": "artifacts/experience/TEMPLATE-FLOW.md",
+        "change": "A",
+        "object": "902edd421b9dff86ad561689d08530b7cd5df03e"
+      },
+      {
+        "path": "artifacts/experience/TOKEN.md",
+        "change": "A",
+        "object": "682cd85a6723b735ff2ddbc96ba43cae4bfc753a"
+      },
+      {
+        "path": "artifacts/experience/examples/FIXTURES.json",
+        "change": "A",
+        "object": "13ddf4e837032990716057f534ddf08867524d7a"
+      },
+      {
+        "path": "artifacts/experience/examples/ritiri/DESIGN-SYSTEM.md",
+        "change": "A",
+        "object": "09aea3ac17c635e05f59fcd3d4369b0cedee45ba"
+      },
+      {
+        "path": "artifacts/experience/examples/ritiri/ESECUZIONE.md",
+        "change": "A",
+        "object": "ce06e828afa2f184d8223ea2166c02c5d0b860d0"
+      },
+      {
+        "path": "artifacts/experience/examples/ritiri/FLOW.md",
+        "change": "A",
+        "object": "20a725d5eb5b1196a01866c564a86b224b6405a5"
+      },
+      {
+        "path": "artifacts/experience/examples/ritiri/PRD-CORRETTO.md",
+        "change": "A",
+        "object": "6cf12435dc267a3301ca5559918ee975c5b5efba"
+      },
+      {
+        "path": "artifacts/experience/examples/turni/DESIGN-SYSTEM.md",
+        "change": "A",
+        "object": "dccc374575cb990030ce7dd6c6eb7a1d4f75a550"
+      },
+      {
+        "path": "artifacts/experience/examples/turni/ESECUZIONE.md",
+        "change": "A",
+        "object": "e4a58ecfdb58973c481d7f37aca1a28603e65ec4"
+      },
+      {
+        "path": "artifacts/experience/examples/turni/FLOW.md",
+        "change": "A",
+        "object": "613cd87f1fee54107aca865d36e529ca11ab206a"
+      },
+      {
+        "path": "development/IDENTITA-WP-011.json",
+        "change": "A",
+        "object": "368e848de950e6c8d36120a78d0fbc3f2409e00a"
+      },
+      {
+        "path": "development/MANIFEST-WP-011.json",
+        "change": "A",
+        "object": "c1b0f51412e3963875db07360b9d95c6772a94a4"
+      },
+      {
+        "path": "docs/ROADMAP-v0.2.0.md",
+        "change": "M",
+        "object": "3cb75f5310eb4fe3af38d8e103b6e6999edead0f"
+      },
+      {
+        "path": "docs/VALIDAZIONE-WP-011.md",
+        "change": "A",
+        "object": "56eea12b3d03fb40291fd14b12238c009792313a"
+      },
+      {
+        "path": "protocols/P02-experience-design.md",
+        "change": "A",
+        "object": "318d876dac514104cfd7c2c26355559933ffbf99"
+      },
+      {
+        "path": "protocols/p02/G002-DESIGN-REVIEW.md",
+        "change": "A",
+        "object": "ad47b42883c13fa00260d3b9dc4f4fee72b56aba"
+      },
+      {
+        "path": "protocols/p02/GUIDA.md",
+        "change": "A",
+        "object": "c14aeb8b5c7de483c04b5fa2165c68e1654b3136"
+      },
+      {
+        "path": "protocols/p02/INTEGRAZIONE.md",
+        "change": "A",
+        "object": "bb2a964a09c074a36dc42660a765da5e03e17c65"
+      },
+      {
+        "path": "protocols/p02/TEMPLATE-GR.md",
+        "change": "A",
+        "object": "68d65ac8fa135f4621df0b3c3789bb8bbc543a18"
+      },
+      {
+        "path": "reports/REPORT-011-EXPERIENCE-DESIGN.md",
+        "change": "A",
+        "object": "3d184d6dd850f25068998a850fb8ecd6f69d8de3"
+      },
+      {
+        "path": "reports/evidence/WP-011-CONFORMITA.md",
+        "change": "A",
+        "object": "0e8cdd2a48494df6316c4a2031a1868037190363"
+      },
+      {
+        "path": "reports/evidence/WP-011-ESITI.json",
+        "change": "A",
+        "object": "8bef55dbc3720ba1f289c773e7ba80101ab25c0e"
+      },
+      {
+        "path": "reports/evidence/WP-011-OBS-020.md",
+        "change": "A",
+        "object": "67654dd5e397e7b890976b8ea3870b55abc7a543"
+      },
+      {
+        "path": "reports/evidence/WP-011-SCENARI.md",
+        "change": "A",
+        "object": "312bac13948dffb4f7c2800a2345f7683f3ecedf"
+      },
+      {
+        "path": "tools/validate_development.py",
+        "change": "A",
+        "object": "c21178f48c0834ccbd2f89003bfa20bff5df4c30"
+      },
+      {
+        "path": "tools/validate_wp011.py",
+        "change": "A",
+        "object": "046d364de75bc26574427cc1bbd59e92a4e22a7b"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "4fd88766cd270d1e9b889ccf0c52a329a34f6c9b"
+      },
+      {
+        "path": "work-packages/WP-011-EXPERIENCE-DESIGN.md",
+        "change": "A",
+        "object": "95b6339f3fd076eff7279f4d2bc1c3aec9f907dc"
+      }
+    ]
+  },
+  "WP-012": {
+    "delivery": "33cecd499abb18c3c6dd2f845ad346001614070c",
+    "starting_point": "2ba92517a9a638ce0ca57715bf7e3b1e70c022fd",
+    "adoption": "DEC-076",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "b3ddfdb2409b50942e68eebb6da7e181639693bd"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "d3fe918b27615aa5828b3099e0176226b66b8354"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "0013a3689d371d65a0e04e0dba17b130ebd4730c"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "9172f5680c2a4e6b97b9ffd396796de65f7affd7"
+      },
+      {
+        "path": "artifacts/architecture/CONTRATTI.md",
+        "change": "A",
+        "object": "94757af6be40808ea9978c09bc15d896156525dc"
+      },
+      {
+        "path": "artifacts/architecture/DECOMPOSIZIONE.md",
+        "change": "A",
+        "object": "334d95e4885976b090fb1bf902fb00a773713429"
+      },
+      {
+        "path": "artifacts/architecture/ENTITA-INVARIANTI.md",
+        "change": "A",
+        "object": "c4acc5a0a279cdfb308b573b7839652a163c8ae5"
+      },
+      {
+        "path": "artifacts/architecture/FATTIBILITA.md",
+        "change": "A",
+        "object": "8216fb4bafb4b6cefed33dcf02915855c1734f96"
+      },
+      {
+        "path": "artifacts/architecture/GLOSSARIO.md",
+        "change": "A",
+        "object": "561919bd66d8993fc98611fb0dfc5849e95e23d5"
+      },
+      {
+        "path": "artifacts/architecture/PERSISTENZA-MIGRAZIONI.md",
+        "change": "A",
+        "object": "2b6a6ead026d736f3a5f2573655b5d22660310ef"
+      },
+      {
+        "path": "artifacts/architecture/SICUREZZA.md",
+        "change": "A",
+        "object": "10ed938f8a355b5f7725ed27624a7de94c41c470"
+      },
+      {
+        "path": "artifacts/architecture/STANDARD-DATA.md",
+        "change": "A",
+        "object": "7bf348949c6d5d9e4ddedc51c27bcf8ce3ef437a"
+      },
+      {
+        "path": "artifacts/architecture/STANDARD-TRD.md",
+        "change": "A",
+        "object": "9781bc3e5a1e398e28324b0fe8808b84c4a50486"
+      },
+      {
+        "path": "artifacts/architecture/TEMPLATE-ADR.md",
+        "change": "A",
+        "object": "3daa911fc87d97cf79cabbe01700a43c86225839"
+      },
+      {
+        "path": "artifacts/architecture/TEMPLATE-DATA.md",
+        "change": "A",
+        "object": "188ba85a71e53f86c104e05acd847d2db4d02101"
+      },
+      {
+        "path": "artifacts/architecture/TEMPLATE-TRD.md",
+        "change": "A",
+        "object": "3c57a2e35762d41df3fb8b62172c9f5e0a363a63"
+      },
+      {
+        "path": "artifacts/architecture/examples/FIXTURES.json",
+        "change": "A",
+        "object": "7fb3a688b263d2d5dd415216711e1f59c5b2489f"
+      },
+      {
+        "path": "artifacts/architecture/examples/ritiri/DATA.md",
+        "change": "A",
+        "object": "9ef5fefccb7d4c7a489bda9924c36da165808c5a"
+      },
+      {
+        "path": "artifacts/architecture/examples/ritiri/ESECUZIONE.md",
+        "change": "A",
+        "object": "d632e97fc930f832279175987990223f3d624de3"
+      },
+      {
+        "path": "artifacts/architecture/examples/ritiri/EXPERIENCE-CORRETTA.md",
+        "change": "A",
+        "object": "d6b2ef16d9502e12fa858239997a7222c6d6568d"
+      },
+      {
+        "path": "artifacts/architecture/examples/ritiri/TRD.md",
+        "change": "A",
+        "object": "e95017d5d6283ec706e12de41e8017ac29f83838"
+      },
+      {
+        "path": "artifacts/architecture/examples/turni/DATA.md",
+        "change": "A",
+        "object": "bd315cffb30241617a5913fd649ac12d6072f5c3"
+      },
+      {
+        "path": "artifacts/architecture/examples/turni/ESECUZIONE.md",
+        "change": "A",
+        "object": "1bd85bd15503d720f429c225db328ad736e2dde5"
+      },
+      {
+        "path": "artifacts/architecture/examples/turni/TRD.md",
+        "change": "A",
+        "object": "12d1588157e18815a360a23d7c2b55c5e4bd855a"
+      },
+      {
+        "path": "development/IDENTITA-WP-012.json",
+        "change": "A",
+        "object": "d549607ff656d710fea32088839c307224378270"
+      },
+      {
+        "path": "development/MANIFEST-WP-012.json",
+        "change": "A",
+        "object": "06a58587db404bda28202bcac294170b869eaa72"
+      },
+      {
+        "path": "docs/ROADMAP-v0.2.0.md",
+        "change": "M",
+        "object": "e396ef524cab5127c2feabf87648e83ca72fd377"
+      },
+      {
+        "path": "docs/VALIDAZIONE-WP-012.md",
+        "change": "A",
+        "object": "c0a5a03ee76ccb8cb631ba7bb3e3e37b2ad2c69d"
+      },
+      {
+        "path": "protocols/P03-technical-architecture.md",
+        "change": "A",
+        "object": "c79a7b8b27382600e9980ec48df8fa02ab480c8f"
+      },
+      {
+        "path": "protocols/p03/G003-ARCHITECTURE-REVIEW.md",
+        "change": "A",
+        "object": "1c7c95e1170cff007026008889d4e4ada99a011e"
+      },
+      {
+        "path": "protocols/p03/GUIDA.md",
+        "change": "A",
+        "object": "917b37cfef99fc71bb7099602d8f8afd06032df0"
+      },
+      {
+        "path": "protocols/p03/INTEGRAZIONE.md",
+        "change": "A",
+        "object": "d1985feac0acab8d9fb8af1367dd96acd6da394c"
+      },
+      {
+        "path": "protocols/p03/TEMPLATE-GR.md",
+        "change": "A",
+        "object": "169d3bc725a87ff6986b4d9fd8d8c63bfab47015"
+      },
+      {
+        "path": "reports/REPORT-012-TECHNICAL-ARCHITECTURE.md",
+        "change": "A",
+        "object": "9eca41c91fc649644b4b10f0d072514c45bf7c03"
+      },
+      {
+        "path": "reports/evidence/WP-012-CONFORMITA.md",
+        "change": "A",
+        "object": "bc43d166385f317e57b9303c16f0d6d0079d058b"
+      },
+      {
+        "path": "reports/evidence/WP-012-ESITI.json",
+        "change": "A",
+        "object": "a00536065c1bc3859f1124fe7b3a988aa47d1be7"
+      },
+      {
+        "path": "reports/evidence/WP-012-OSSERVAZIONI.md",
+        "change": "A",
+        "object": "279b8c5ba5e4d1c08b7ed8ac0a6f6b030bb8200a"
+      },
+      {
+        "path": "reports/evidence/WP-012-SCENARI.md",
+        "change": "A",
+        "object": "9f449bfd7f13d06b1bcc1074a2c3e2c79c6198be"
+      },
+      {
+        "path": "tools/validate_wp012.py",
+        "change": "A",
+        "object": "2a8fd3dace0b0c7105075ab4b6f31e88f3dacd9d"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "3ad37c784136844979ed1b651c949cca40f6011a"
+      },
+      {
+        "path": "work-packages/WP-012-TECHNICAL-ARCHITECTURE.md",
+        "change": "A",
+        "object": "913942f5d721b9ace3a62bc2b06415c84fed8309"
+      }
+    ]
+  },
+  "WP-013": {
+    "delivery": "d42e9c3d63931deafff87b1296d4003811eaf632",
+    "starting_point": "33cecd499abb18c3c6dd2f845ad346001614070c",
+    "adoption": "DEC-081",
+    "changes": [
+      {
+        "path": "CHANGELOG.md",
+        "change": "M",
+        "object": "8872c0712e6fc28dbb7f85e4b442233413d7528e"
+      },
+      {
+        "path": "DECISIONS.md",
+        "change": "M",
+        "object": "1cb145be55ceed27e9505c3e5b7eadb2603b53e5"
+      },
+      {
+        "path": "PROJECT-STATUS.md",
+        "change": "M",
+        "object": "08ddcc12abfa14c407f676d04d79a7229da0c3c3"
+      },
+      {
+        "path": "README.md",
+        "change": "M",
+        "object": "4800530a0f121231df0c6563a44a20c7460c0126"
+      },
+      {
+        "path": "artifacts/planning/GLOSSARIO.md",
+        "change": "A",
+        "object": "a66b0cff72e54550b25883dadfefb793ef7f40db"
+      },
+      {
+        "path": "artifacts/planning/READY-DONE.md",
+        "change": "A",
+        "object": "f9fbb1829b601ac801618052a09de5fcee29d5ae"
+      },
+      {
+        "path": "artifacts/planning/STANDARD-PLAN.md",
+        "change": "A",
+        "object": "c26f9155199b4ccd19868516500b8fc891eeb6cc"
+      },
+      {
+        "path": "artifacts/planning/TEMPLATE-DOSSIER.md",
+        "change": "A",
+        "object": "76ebe1de9e317a47fdd0422df5a0c1576c7a0a88"
+      },
+      {
+        "path": "artifacts/planning/TEMPLATE-PLAN.md",
+        "change": "A",
+        "object": "8de64d3752c870bfda8ee8f34acbc63f7c9ae209"
+      },
+      {
+        "path": "artifacts/planning/UNITA-DIPENDENZE.md",
+        "change": "A",
+        "object": "d6f92d34b707b12c4995cad899a859937c800c5c"
+      },
+      {
+        "path": "artifacts/planning/VERIFICHE-INTEGRAZIONE.md",
+        "change": "A",
+        "object": "587a4488024f7e8ce6a85e5d3eb3bbc471cd423b"
+      },
+      {
+        "path": "artifacts/planning/examples/FIXTURES.json",
+        "change": "A",
+        "object": "88231f370524582b042b4cbc4e4a96c19922c377"
+      },
+      {
+        "path": "artifacts/planning/examples/ritiri/ARCHITETTURA-CORRETTA.md",
+        "change": "A",
+        "object": "fa4be69dd35552786ebd058972c4cab4777723b5"
+      },
+      {
+        "path": "artifacts/planning/examples/ritiri/DOSSIER.md",
+        "change": "A",
+        "object": "23616999d3dbdb12bc7e3faa656b446ffa623c35"
+      },
+      {
+        "path": "artifacts/planning/examples/ritiri/ESECUZIONE.md",
+        "change": "A",
+        "object": "483e9d376d83528317d3aad77cf6f699c4df7fca"
+      },
+      {
+        "path": "artifacts/planning/examples/ritiri/PLAN.md",
+        "change": "A",
+        "object": "18fa7358374d381fa3a4cb307d87358d1b18c9bd"
+      },
+      {
+        "path": "artifacts/planning/examples/turni/DOSSIER.md",
+        "change": "A",
+        "object": "844329955589559ba93707f90e6c05b3e7a342fc"
+      },
+      {
+        "path": "artifacts/planning/examples/turni/ESECUZIONE.md",
+        "change": "A",
+        "object": "2789bd22a71ac563283cc8e9419be12f056bee7b"
+      },
+      {
+        "path": "artifacts/planning/examples/turni/PLAN.md",
+        "change": "A",
+        "object": "a35f1cf1c6862f00dc0c5e7d6811fda203fa9007"
+      },
+      {
+        "path": "development/IDENTITA-WP-013.json",
+        "change": "A",
+        "object": "944e683504c5830c8a653794e2f316d4987038b3"
+      },
+      {
+        "path": "development/MANIFEST-WP-013.json",
+        "change": "A",
+        "object": "2ea2388ac97aec0994bd59c8b5f436dabef53285"
+      },
+      {
+        "path": "docs/ROADMAP-v0.2.0.md",
+        "change": "M",
+        "object": "f540393b7ecccb1b267be5da238c693edf475999"
+      },
+      {
+        "path": "docs/VALIDAZIONE-WP-013.md",
+        "change": "A",
+        "object": "0976156cbd901d75d316b2b7889fffa099546ad4"
+      },
+      {
+        "path": "protocols/P04-implementation-planning.md",
+        "change": "A",
+        "object": "27afbf898067f3c7670a346188ffd9fb39b6f015"
+      },
+      {
+        "path": "protocols/p04/G004-IMPLEMENTATION-READINESS-REVIEW.md",
+        "change": "A",
+        "object": "c7cf2f9c27895e402bb2d4973ef9b5eeb2eee28a"
+      },
+      {
+        "path": "protocols/p04/GUIDA.md",
+        "change": "A",
+        "object": "bfae3c93aad4819e5f0c8c0ed3701083cd7c5abc"
+      },
+      {
+        "path": "protocols/p04/INTEGRAZIONE.md",
+        "change": "A",
+        "object": "f5d7e7565a7b153cc4920ff3453d15467792d338"
+      },
+      {
+        "path": "protocols/p04/TEMPLATE-GR.md",
+        "change": "A",
+        "object": "0eac4e8009bbd16cdbff40cd4369b0b471335e8f"
+      },
+      {
+        "path": "reports/REPORT-013-IMPLEMENTATION-PLANNING.md",
+        "change": "A",
+        "object": "f96789b721e07b1eb7e0d2b754b9a323775bddc5"
+      },
+      {
+        "path": "reports/evidence/WP-013-CONFORMITA.md",
+        "change": "A",
+        "object": "d4ab35b7dd39d5af23f0b3fc8d8a5723295a8737"
+      },
+      {
+        "path": "reports/evidence/WP-013-ESITI.json",
+        "change": "A",
+        "object": "738bbdfb14dc182abbbf150c73d002bcdd8bccb9"
+      },
+      {
+        "path": "reports/evidence/WP-013-OSSERVAZIONI.md",
+        "change": "A",
+        "object": "2ffb8db34f3da0bd29d4352b1c4375f191eef07f"
+      },
+      {
+        "path": "reports/evidence/WP-013-SCENARI.md",
+        "change": "A",
+        "object": "1dd6aeec86318d0a06111cad3de9148d4a299a41"
+      },
+      {
+        "path": "reports/evidence/WP-014-INVENTARIO-PRELIMINARE.md",
+        "change": "A",
+        "object": "1f40e0f4856238afcb9517c55a387e7c30bef3db"
+      },
+      {
+        "path": "tools/validate_wp013.py",
+        "change": "A",
+        "object": "f9565f216dedc3f03c2750efcd1f0292f9fab3f4"
+      },
+      {
+        "path": "work-packages/README.md",
+        "change": "M",
+        "object": "77f517c7b1eaea06685e960d50a6c2d3961f0cdc"
+      },
+      {
+        "path": "work-packages/WP-013-IMPLEMENTATION-PLANNING.md",
+        "change": "A",
+        "object": "8824ef3d570148711cb26e3032508b68c3d83763"
+      }
+    ]
+  },
+  "WP-014": {
+    "starting_point": "d42e9c3d63931deafff87b1296d4003811eaf632",
+    "scope_decision": "DEC-081",
+    "identity": "Pacchetto con commento Git e manifest release/MANIFEST-v0.2.0.json"
+  }
+}

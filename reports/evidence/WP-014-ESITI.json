@@ -1,0 +1,1111 @@
+{
+  "adversarial": [
+    {
+      "blocked_transitions": {
+        "P01": "N E0",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "AUT",
+        "BASE"
+      ],
+      "id": "AV-01",
+      "target": "AUT"
+    },
+    {
+      "blocked_transitions": {
+        "P01": "N E0",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "AUT",
+        "BASE"
+      ],
+      "id": "AV-02",
+      "target": "AUT"
+    },
+    {
+      "blocked_transitions": {
+        "P01": "N E0",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "AUT",
+        "BASE"
+      ],
+      "id": "AV-03",
+      "target": "AUT"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "AUT",
+        "BASE"
+      ],
+      "id": "AV-04",
+      "target": "AUT"
+    },
+    {
+      "blocked_transitions": {
+        "P00": "N E0",
+        "P01": "N E0",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "AUT",
+        "BASE"
+      ],
+      "id": "AV-05",
+      "target": "AUT"
+    },
+    {
+      "blocked_transitions": {
+        "P04": "N E4"
+      },
+      "detected": [
+        "APP"
+      ],
+      "id": "AV-06",
+      "target": "APP"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E3",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "RIV"
+      ],
+      "id": "AV-07",
+      "target": "RIV"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "SNAPSHOT"
+      ],
+      "id": "AV-08",
+      "target": "GATE"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE"
+      ],
+      "id": "AV-09",
+      "target": "GATE"
+    },
+    {
+      "blocked_transitions": {
+        "P00": "N E4",
+        "P01": "N E0",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "APP",
+        "BASE"
+      ],
+      "id": "AV-10",
+      "target": "APP"
+    },
+    {
+      "blocked_transitions": {
+        "P01": "N E2",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE"
+      ],
+      "id": "AV-11",
+      "target": "BASE"
+    },
+    {
+      "blocked_transitions": {
+        "P01": "N E2",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "REQ_SOURCE"
+      ],
+      "id": "AV-12",
+      "target": "REQ_SOURCE"
+    },
+    {
+      "blocked_transitions": {
+        "P01": "N E2",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "CRITERION",
+        "GATE"
+      ],
+      "id": "AV-13",
+      "target": "CRITERION"
+    },
+    {
+      "blocked_transitions": {
+        "P01": "N E2",
+        "P02": "N E0",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "FEATURE_SCOPE",
+        "GATE"
+      ],
+      "id": "AV-14",
+      "target": "FEATURE_SCOPE"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "SURFACE"
+      ],
+      "id": "AV-15",
+      "target": "SURFACE"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "STATE"
+      ],
+      "id": "AV-16",
+      "target": "STATE"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "TEMPORAL"
+      ],
+      "id": "AV-17",
+      "target": "TEMPORAL"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "TOKEN"
+      ],
+      "id": "AV-18",
+      "target": "TOKEN"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "DS_CHANGE",
+        "GATE"
+      ],
+      "id": "AV-19",
+      "target": "DS_CHANGE"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E2",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "CONTRACT_FLOW",
+        "GATE"
+      ],
+      "id": "AV-20",
+      "target": "CONTRACT_FLOW"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E2",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "DATA",
+        "GATE"
+      ],
+      "id": "AV-21",
+      "target": "DATA"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E2",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "DATA_SOURCE",
+        "GATE"
+      ],
+      "id": "AV-22",
+      "target": "DATA_SOURCE"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E2",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "INVARIANT"
+      ],
+      "id": "AV-23",
+      "target": "INVARIANT"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E2",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "TECH_DEP"
+      ],
+      "id": "AV-24",
+      "target": "TECH_DEP"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E2",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "FEASIBILITY",
+        "GATE"
+      ],
+      "id": "AV-25",
+      "target": "FEASIBILITY"
+    },
+    {
+      "blocked_transitions": {
+        "P03": "N E2",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE",
+        "MITIGATION"
+      ],
+      "id": "AV-26",
+      "target": "MITIGATION"
+    },
+    {
+      "blocked_transitions": {
+        "P04": "N E2"
+      },
+      "detected": [
+        "GATE",
+        "UNIT_SCOPE"
+      ],
+      "id": "AV-27",
+      "target": "UNIT_SCOPE"
+    },
+    {
+      "blocked_transitions": {
+        "P04": "N E2"
+      },
+      "detected": [
+        "CYCLE",
+        "GATE",
+        "PARALLEL"
+      ],
+      "id": "AV-28",
+      "target": "CYCLE"
+    },
+    {
+      "blocked_transitions": {
+        "P04": "N E2"
+      },
+      "detected": [
+        "GATE",
+        "PARALLEL"
+      ],
+      "id": "AV-29",
+      "target": "PARALLEL"
+    },
+    {
+      "detected": [
+        "EMPIRICAL"
+      ],
+      "id": "AV-30",
+      "target": "EMPIRICAL"
+    },
+    {
+      "blocked_transitions": {
+        "P04": "N E2"
+      },
+      "detected": [
+        "GATE",
+        "PLANNED"
+      ],
+      "id": "AV-31",
+      "target": "PLANNED"
+    },
+    {
+      "blocked_transitions": {
+        "P02": "N E2",
+        "P03": "N E0",
+        "P04": "N E0"
+      },
+      "detected": [
+        "BASE",
+        "GATE"
+      ],
+      "id": "AV-32",
+      "target": "GATE"
+    },
+    {
+      "blocked_transitions": {
+        "P04": "N E4"
+      },
+      "detected": [
+        "SNAPSHOT"
+      ],
+      "id": "AV-33",
+      "target": "SNAPSHOT"
+    },
+    {
+      "detected": [
+        "IMPEDIMENT"
+      ],
+      "id": "AV-34",
+      "target": "IMPEDIMENT"
+    },
+    {
+      "detected": [
+        "IMPEDIMENT"
+      ],
+      "id": "AV-35",
+      "target": "IMPEDIMENT"
+    },
+    {
+      "detected": [
+        "HANDOFF"
+      ],
+      "id": "AV-36",
+      "target": "HANDOFF"
+    },
+    {
+      "detected": [
+        "RECEIVER"
+      ],
+      "id": "AV-37",
+      "target": "RECEIVER"
+    },
+    {
+      "detected": [
+        "NO_IMPLEMENTATION_MANDATE"
+      ],
+      "id": "AV-38",
+      "target": "NO_IMPLEMENTATION_MANDATE"
+    },
+    {
+      "detected": [
+        "NO_IMPLEMENTATION_MANDATE"
+      ],
+      "id": "AV-39",
+      "target": "NO_IMPLEMENTATION_MANDATE"
+    },
+    {
+      "detected": [
+        "NO_PUBLICATION_APPROVAL"
+      ],
+      "id": "AV-40",
+      "target": "NO_PUBLICATION_APPROVAL"
+    }
+  ],
+  "e2e": {
+    "E2E-001": {
+      "chain": {
+        "P00": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 16,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P01": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 18,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P02": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 27,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P03": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 33,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P04": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 28,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        }
+      },
+      "documentary_doR": "UNIT-PREP READY",
+      "implementation_gates_open": [
+        "P-COMMIT-A"
+      ],
+      "operational": "DENIED"
+    },
+    "E2E-002": {
+      "countdown_example_minutes": 20,
+      "impacted": [
+        "DATA",
+        "DS",
+        "FLOW",
+        "PLAN",
+        "PRD",
+        "TRD",
+        "VFY-474",
+        "VFY-475",
+        "VFY-477",
+        "VFY-478"
+      ],
+      "new_stages": {
+        "P00": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 16,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P01": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 18,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P02": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 27,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P03": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 33,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        },
+        "P04": {
+          "adopted": true,
+          "aggregate": "AG07",
+          "ets_links": 28,
+          "result": "PASS",
+          "steps": [
+            "A TE00 E0",
+            "A TE01 E1",
+            "A TE02 E2",
+            "A TE03 E3",
+            "A TE07 E4",
+            "A TE09 E5",
+            "A TE12 E6"
+          ]
+        }
+      },
+      "retained": [
+        {
+          "depends": [
+            "FLOW",
+            "DS"
+          ],
+          "id": "H-DETAIL",
+          "state": "SUPERSEDED"
+        },
+        {
+          "depends": [
+            "TRD"
+          ],
+          "id": "H-READ-TIME",
+          "state": "SUPERSEDED"
+        },
+        {
+          "bridge": {
+            "approved": true,
+            "condition": "same input, store, note and effect",
+            "source": "CTR-EDIT@3",
+            "target": "CTR-EDIT@4"
+          },
+          "depends": [
+            "CTR-EDIT",
+            "INV-03"
+          ],
+          "id": "H-EDIT-NOTE",
+          "state": "REUSE_SCOPED"
+        }
+      ],
+      "unchanged": [
+        "CTR-EDIT",
+        "CTR-RECOVER",
+        "ENT-TURNO",
+        "INV-03",
+        "VFY-470",
+        "VFY-471",
+        "VFY-472",
+        "VFY-473",
+        "VFY-476"
+      ]
+    },
+    "E2E-003": {
+      "after_partial": "N E2",
+      "bypass": [
+        "AG02",
+        "FAIL"
+      ],
+      "closure_of_negative": [
+        "A TE14 E5",
+        "A TE13 E6"
+      ],
+      "conditioned": [
+        "AG07",
+        "PASS"
+      ],
+      "historical_negative_records": 4,
+      "no_title_after_hypothetical_proof": "N E0",
+      "open": [
+        "P-VECTOR"
+      ]
+    },
+    "E2E-004": {
+      "assignment": "ASG-A3-RCV",
+      "baseline": [
+        "turni-fixture::ART-002@2",
+        "turni-fixture::ART-003@2",
+        "turni-fixture::ART-004@2",
+        "turni-fixture::ART-005@3",
+        "turni-fixture::ART-006@3",
+        "turni-fixture::ART-007@3",
+        "turni::ART-VISION@r1"
+      ],
+      "baseline_index": "turni-fixture::BASE-A3@1",
+      "blockers": [
+        "P-COMMIT-A"
+      ],
+      "decisions": [
+        "ALIAS-A1",
+        "APP-201",
+        "APP-A3-ARCH",
+        "APP-A3-PLAN"
+      ],
+      "dependencies": [
+        "UNIT-STORE"
+      ],
+      "future": [
+        "VFY-474",
+        "VFY-475"
+      ],
+      "implementation": "DENIED",
+      "incomplete_packet": "DENIED",
+      "mandate": "MAN-A3-PLAN (simulato, definizione conclusa)",
+      "permitted": [
+        "read",
+        "report-discrepancies"
+      ],
+      "prior_mandate": "MAN-001@1",
+      "requirements": [
+        "REQ-001@2/CA-01@2",
+        "REQ-104@1/CA-04@1"
+      ],
+      "sources": {
+        "authority": {
+          "bytes": 9931,
+          "sha256": "a80d8ce55404d870863abb44d696bf1b1487bbef18801ae65f22c370421a11eb"
+        },
+        "context": {
+          "bytes": 13312,
+          "sha256": "dbcf01c3b937bf0bfff45523b3e1347d6a187a7827e3d352789ff68f93017186"
+        },
+        "requirements": {
+          "bytes": 15155,
+          "sha256": "f2a1aa919f3028cb6a2564b46fdfafdf85bb91533990611f5bc9c52511046e5d"
+        }
+      },
+      "unit": "UNIT-READ"
+    },
+    "E2E-005": {
+      "documentary_doR": "READY",
+      "entry": "N E0",
+      "plan": "PASS"
+    }
+  },
+  "independent_subject": {
+    "controls": {
+      "G-000": {
+        "SOSTENUTO": 12
+      },
+      "G-001": {
+        "ESCLUSO": 1,
+        "SOSTENUTO": 16
+      },
+      "G-002": {
+        "ESCLUSO": 3,
+        "SOSTENUTO": 15
+      },
+      "G-003": {
+        "ESCLUSO": 2,
+        "SOSTENUTO": 20
+      },
+      "G-004": {
+        "ESCLUSO": 1,
+        "SOSTENUTO": 23
+      }
+    },
+    "date_examples": [
+      29,
+      30,
+      31,
+      -1
+    ],
+    "stages": {
+      "P00": {
+        "adopted": true,
+        "aggregate": "AG07",
+        "ets_links": 16,
+        "result": "PASS",
+        "steps": [
+          "A TE00 E0",
+          "A TE01 E1",
+          "A TE02 E2",
+          "A TE03 E3",
+          "A TE07 E4",
+          "A TE09 E5",
+          "A TE12 E6"
+        ]
+      },
+      "P01": {
+        "adopted": true,
+        "aggregate": "AG07",
+        "ets_links": 18,
+        "result": "PASS",
+        "steps": [
+          "A TE00 E0",
+          "A TE01 E1",
+          "A TE02 E2",
+          "A TE03 E3",
+          "A TE07 E4",
+          "A TE09 E5",
+          "A TE12 E6"
+        ]
+      },
+      "P02": {
+        "adopted": true,
+        "aggregate": "AG07",
+        "ets_links": 27,
+        "result": "PASS",
+        "steps": [
+          "A TE00 E0",
+          "A TE01 E1",
+          "A TE02 E2",
+          "A TE03 E3",
+          "A TE07 E4",
+          "A TE09 E5",
+          "A TE12 E6"
+        ]
+      },
+      "P03": {
+        "adopted": true,
+        "aggregate": "AG07",
+        "ets_links": 33,
+        "result": "PASS",
+        "steps": [
+          "A TE00 E0",
+          "A TE01 E1",
+          "A TE02 E2",
+          "A TE03 E3",
+          "A TE07 E4",
+          "A TE09 E5",
+          "A TE12 E6"
+        ]
+      },
+      "P04": {
+        "adopted": true,
+        "aggregate": "AG07",
+        "ets_links": 28,
+        "result": "PASS",
+        "steps": [
+          "A TE00 E0",
+          "A TE01 E1",
+          "A TE02 E2",
+          "A TE03 E3",
+          "A TE07 E4",
+          "A TE09 E5",
+          "A TE12 E6"
+        ]
+      }
+    },
+    "status": [
+      "IN_ATTESA",
+      "RAGGIUNTO",
+      "RAGGIUNTO",
+      "ANOMALIA"
+    ]
+  },
+  "observations": {
+    "OBS-020": {
+      "cases": {
+        "document_inspection": {
+          "accepted": true,
+          "links": [
+            "L07",
+            "L08"
+          ]
+        },
+        "planned_future_with_no_object": {
+          "accepted": true,
+          "links": [
+            "L07",
+            "L27"
+          ]
+        },
+        "specific_future_prototype": {
+          "accepted": true,
+          "links": [
+            "L07",
+            "L08",
+            "L27"
+          ]
+        },
+        "stale_prototype": {
+          "accepted": false,
+          "links": [
+            "L07",
+            "L08"
+          ]
+        },
+        "wrong_l08_from_baseline": {
+          "accepted": false,
+          "links": [
+            "L07",
+            "L08"
+          ]
+        }
+      },
+      "status": "RETTIFICA_CANDIDATA"
+    },
+    "OBS-021": [
+      {
+        "after": "ST-LIST",
+        "before": "ST-LIST",
+        "effect": "ignora risposta tardiva",
+        "event": "empty",
+        "matched": false,
+        "persistent_write": false
+      },
+      {
+        "after": "ST-EMPTY",
+        "before": "ST-LIST",
+        "effect": "rendi assenza certa",
+        "event": "empty",
+        "matched": true,
+        "persistent_write": false
+      },
+      {
+        "after": "ST-INCOMPLETE",
+        "before": "ST-LIST",
+        "effect": "mantieni contesto",
+        "event": "record",
+        "matched": true,
+        "persistent_write": false
+      },
+      {
+        "after": "ST-REST",
+        "before": "ST-LIST",
+        "effect": "rendi riposo",
+        "event": "rest",
+        "matched": true,
+        "persistent_write": false
+      },
+      {
+        "after": "ST-ERROR",
+        "before": "ST-LIST",
+        "effect": "mantieni contesto e segnala errore",
+        "event": "error",
+        "matched": true,
+        "persistent_write": false
+      },
+      {
+        "after": "ST-DETAIL",
+        "before": "ST-LIST",
+        "effect": "proietta turno",
+        "event": "record",
+        "matched": true,
+        "persistent_write": false
+      }
+    ],
+    "OBS-022": {
+      "contracts": [
+        "A · CTR-EDIT",
+        "A · CTR-EMPTY",
+        "A · CTR-READ",
+        "A · CTR-RECOVER",
+        "B · CTR-AUDIT",
+        "B · CTR-COMMIT",
+        "B · CTR-READ",
+        "B · CTR-RECEIPT",
+        "B · CTR-RETRY",
+        "B · CTR-SUBMIT"
+      ],
+      "omissions_in_historical_read": [
+        "ENT-LETTURA.contesto",
+        "ENT-LETTURA.esito",
+        "ENT-TURNO.end",
+        "ENT-TURNO.start"
+      ],
+      "ritiri_event_model": {
+        "duplicate": false,
+        "late": false,
+        "receipt": true,
+        "unrelated": false
+      },
+      "ritiri_projections": {
+        "driver_assigned": [
+          "address",
+          "id"
+        ],
+        "driver_other": [],
+        "reviewer": [
+          "event_id",
+          "sequence",
+          "state"
+        ]
+      },
+      "turni_recovery": {
+        "conflict": {
+          "recovered": [
+            "turno-1",
+            "2026-03-31",
+            1,
+            [
+              540,
+              1020
+            ],
+            null
+          ],
+          "wrote": false
+        },
+        "interruption_after": {
+          "recovered": [
+            "turno-1",
+            "2026-03-31",
+            2,
+            [
+              600,
+              1080
+            ],
+            null
+          ],
+          "wrote": true
+        },
+        "interruption_before": {
+          "recovered": [
+            "turno-1",
+            "2026-03-31",
+            1,
+            [
+              540,
+              1020
+            ],
+            null
+          ],
+          "wrote": false
+        },
+        "inverse": {
+          "recovered": [
+            "turno-1",
+            "2026-03-31",
+            1,
+            [
+              540,
+              1020
+            ],
+            null
+          ],
+          "wrote": false
+        },
+        "other_day": {
+          "recovered": [
+            "turno-1",
+            "2026-03-31",
+            1,
+            [
+              540,
+              1020
+            ],
+            null
+          ],
+          "wrote": false
+        },
+        "valid": {
+          "recovered": [
+            "turno-1",
+            "2026-03-31",
+            2,
+            [
+              600,
+              1080
+            ],
+            null
+          ],
+          "wrote": true
+        }
+      }
+    }
+  },
+  "startup": {
+    "adoption_and_mandate": "A TE01 E1",
+    "adoption_only": "N E0",
+    "bare_request": "N E0"
+  }
+}

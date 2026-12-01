@@ -1,0 +1,62 @@
+{
+  "P00": {
+    "state": "adopted",
+    "path": "protocols/P00-product-initiation.md",
+    "decision": "DEC-047",
+    "revision": "WP-007/P00-R1"
+  },
+  "G-000": {
+    "state": "adopted",
+    "path": "protocols/p00/G0-CONCEPT-REVIEW.md",
+    "decision": "DEC-047",
+    "revision": "WP-007/P00-R1"
+  },
+  "P01": {
+    "state": "adopted",
+    "path": "protocols/P01-requirements-engineering.md",
+    "decision": "DEC-066",
+    "revision": "WP-010/P01-R1"
+  },
+  "G-001": {
+    "state": "adopted",
+    "path": "protocols/p01/G001-REQUIREMENTS-REVIEW.md",
+    "decision": "DEC-066",
+    "revision": "WP-010/P01-R1"
+  },
+  "P02": {
+    "state": "adopted",
+    "path": "protocols/P02-experience-design.md",
+    "decision": "DEC-071",
+    "revision": "WP-011/P02-R1"
+  },
+  "G-002": {
+    "state": "adopted",
+    "path": "protocols/p02/G002-DESIGN-REVIEW.md",
+    "decision": "DEC-071",
+    "revision": "WP-011/P02-R1"
+  },
+  "P03": {
+    "state": "adopted",
+    "path": "protocols/P03-technical-architecture.md",
+    "decision": "DEC-076",
+    "revision": "WP-012/P03-R1"
+  },
+  "G-003": {
+    "state": "adopted",
+    "path": "protocols/p03/G003-ARCHITECTURE-REVIEW.md",
+    "decision": "DEC-076",
+    "revision": "WP-012/P03-R1"
+  },
+  "P04": {
+    "state": "adopted",
+    "path": "protocols/P04-implementation-planning.md",
+    "decision": "DEC-081",
+    "revision": "WP-013/P04-R1"
+  },
+  "G-004": {
+    "state": "adopted",
+    "path": "protocols/p04/G004-IMPLEMENTATION-READINESS-REVIEW.md",
+    "decision": "DEC-081",
+    "revision": "WP-013/P04-R1"
+  }
+}
