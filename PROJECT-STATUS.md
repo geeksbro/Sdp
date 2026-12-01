@@ -2,7 +2,7 @@
 
 | Voce | Stato |
 | --- | --- |
-| Versioni | **0.1.0 Foundation** pubblicata. **0.2.0 Product & Engineering Definition** candidata. |
+| Versioni | **0.1.0 Foundation** pubblicata. **0.2.0 Product & Engineering Definition** approvata in DEC-086. Il [registro release](https://github.com/geeksbro/Sdp/releases/tag/v0.2.0) attesta la pubblicazione. |
 | WP-001 | Approvato in revisione documentale con osservazioni non bloccanti, come comunicato nel mandato di WP-002 del 27 novembre 2026. |
 | WP-002 | Approvato tramite WP-002-R1. La prima consegna aveva ricevuto **CHANGES REQUESTED**. [Rapporto storico](reports/REPORT-002-MASTER-PROTOCOL.md) |
 | WP-002-R1 | **APPROVATO** dal Project Owner dopo revisione indipendente, come comunicato nel mandato WP-003. [Rapporto della revisione correttiva](reports/REPORT-002-R1-MASTER-PROTOCOL-REVISION.md) |
@@ -21,8 +21,8 @@
 | WP-011 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P02, standard Flow e DS e G-002 adottati in DEC-071 per la baseline di sviluppo. [Rapporto](reports/REPORT-011-EXPERIENCE-DESIGN.md) |
 | WP-012 | **APPROVATO** dopo **REVIEW PASSED** indipendente. P03, standard TRD/Data e G-003 adottati in DEC-076 nello sviluppo. [Rapporto](reports/REPORT-012-TECHNICAL-ARCHITECTURE.md) |
 | WP-013 | **APPROVATO** dopo **REVIEW PASSED**. P04, Implementation Plan Standard e G-004 adottati in DEC-081 nella baseline di sviluppo. [Rapporto](reports/REPORT-013-IMPLEMENTATION-PLANNING.md) |
-| WP-014 | **READY FOR REVIEW** sul branch locale `development/v0.2.0`. [Mandato](work-packages/WP-014-INTEGRATED-VALIDATION.md) · [Rapporto](reports/REPORT-014-INTEGRATED-VALIDATION.md) |
-| Confine del mandato | DEC-081 autorizza WP-014. La versione richiede giudizio indipendente, approvazione umana e un mandato separato per la pubblicazione. |
+| WP-014 | **APPROVATO** dopo **REVIEW PASSED** indipendente. DEC-086 identifica il candidato revisionato. [Mandato](work-packages/WP-014-INTEGRATED-VALIDATION.md) · [Rapporto storico](reports/REPORT-014-INTEGRATED-VALIDATION.md) |
+| Confine del mandato | DEC-086 autorizza la pubblicazione condizionata alla CI e all’audit sul commit definitivo. I lavori successivi richiedono un nuovo mandato. |
 
 ## Disponibile
 
@@ -39,6 +39,6 @@
 
 Il tag `v0.1.0` identifica il commit definitivo dopo la validazione GitHub Actions. L’atto e i limiti di destinazione sono registrati in DEC-053 e DEC-054. [Repository GitHub](https://github.com/geeksbro/Sdp) · [Note v0.1.0](release/NOTES-v0.1.0.md)
 
-## Candidato v0.2.0
+## SDP v0.2.0
 
-DEC-060 adotta Product Context. DEC-066, DEC-071, DEC-076 e DEC-081 adottano P01–P04, i relativi standard e gate. Pronti per revisione integrata 6/6 Work Package (100%), indipendentemente revisionati e approvati 5/6 (83,3%). L’idoneità della nuova versione e il trasferimento sul remoto dipendono da atti futuri. [Protocolli](docs/PROTOCOLLI-v0.2.0.md) · [Artefatti](docs/ARTEFATTI-v0.2.0.md) · [Validazione](docs/VALIDAZIONE-v0.2.0-CANDIDATO.md) · [Note candidate](release/NOTES-v0.2.0.md)
+Quattordici Work Package approvati, di cui sei nella linea v0.2.0. Il candidato revisionato è `d8b7962a20ed8998a22257a924e34f559519c73b`. Il commit che contiene questa registrazione prepara il rilascio. Il commit sottoposto a CI e il commit del tag devono coincidere. La [release ufficiale v0.2.0](https://github.com/geeksbro/Sdp/releases/tag/v0.2.0) è la fonte per identità ed esito della pubblicazione. [Protocolli](docs/PROTOCOLLI-v0.2.0.md) · [Artefatti](docs/ARTEFATTI-v0.2.0.md) · [Validazione](docs/VALIDAZIONE-v0.2.0-CANDIDATO.md) · [Note v0.2.0](release/NOTES-v0.2.0.md)

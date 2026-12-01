@@ -2,7 +2,12 @@
 
 Le voci riportano i cambiamenti consegnati per ciascuna versione.
 
-## 0.2.0 (candidato)
+## 0.2.0 — Product & Engineering Definition
+
+### Approvazione e rilascio · 2026-12-01
+
+- Approvati WP-014 dopo revisione indipendente e SDP v0.2.0 in DEC-086. Identità e fonti adottate preservate.
+- Preparati manifest, guide e note definitive. Il [registro release GitHub](https://github.com/geeksbro/Sdp/releases/tag/v0.2.0) identifica il commit, il tag e la validazione pubblicata.
 
 ### WP-014 — Integrated Validation & Release Readiness · 2026-12-01
 

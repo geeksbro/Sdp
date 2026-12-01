@@ -19,6 +19,6 @@ Un Work Package è un’unità di lavoro con mandato e criteri di accettazione p
 | WP-011 | [P02 — Experience Design](WP-011-EXPERIENCE-DESIGN.md) | 0.2.0 (sviluppo) | [Rapporto di implementazione](../reports/REPORT-011-EXPERIENCE-DESIGN.md) |
 | WP-012 | [P03 — Technical Architecture](WP-012-TECHNICAL-ARCHITECTURE.md) | 0.2.0 (sviluppo) | [Rapporto di implementazione](../reports/REPORT-012-TECHNICAL-ARCHITECTURE.md) |
 | WP-013 | [P04 — Implementation Planning](WP-013-IMPLEMENTATION-PLANNING.md) | 0.2.0 (sviluppo) | [Rapporto di implementazione](../reports/REPORT-013-IMPLEMENTATION-PLANNING.md) |
-| WP-014 | [Integrated Validation & Release Readiness](WP-014-INTEGRATED-VALIDATION.md) | 0.2.0 (candidato) | [Rapporto di validazione](../reports/REPORT-014-INTEGRATED-VALIDATION.md) |
+| WP-014 | [Integrated Validation & Release Readiness](WP-014-INTEGRATED-VALIDATION.md) | 0.2.0 (approvato in DEC-086) | [Rapporto di validazione](../reports/REPORT-014-INTEGRATED-VALIDATION.md) |
 
 Lo [stato del progetto](../PROJECT-STATUS.md) indica il Work Package corrente e il confine dell’autorizzazione.

@@ -9,6 +9,6 @@ La Foundation v0.1.0 governa autorità, stati, qualità ed evidenze. Questa line
 | WP-011 | P02, Flow/DS e G-002 | Adozione DEC-071 |
 | WP-012 | P03, TRD/Data e G-003 | Adozione DEC-076 |
 | WP-013 | P04, Implementation Plan e G-004 | Adozione DEC-081 |
-| WP-014 | Validazione integrata e candidato v0.2.0 | READY FOR REVIEW, revisione indipendente e approvazione pendenti |
+| WP-014 | Validazione integrata e candidato v0.2.0 | REVIEW PASSED e approvato in DEC-086 |
 
-La pubblicazione richiede la decisione finale del Project Owner e mandato sulla destinazione, compatibilità, commit e tag esatti. La [roadmap successiva](ROADMAP-DOPO-v0.2.0.md) propone un uso sperimentale di SDP prima di aggiungere protocolli. [Rapporto WP-014](../reports/REPORT-014-INTEGRATED-VALIDATION.md)
+DEC-086 approva la versione e autorizza il rilascio sul repository privato dopo audit e CI sul commit esatto. Il [registro release](https://github.com/geeksbro/Sdp/releases/tag/v0.2.0) identifica tag e riscontri. La [roadmap successiva](ROADMAP-DOPO-v0.2.0.md) propone un uso sperimentale di SDP prima di aggiungere protocolli. [Rapporto WP-014](../reports/REPORT-014-INTEGRATED-VALIDATION.md)

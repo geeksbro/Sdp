@@ -20,7 +20,7 @@ Per SDP il clone completo serve a verificare commit, manifest, adozioni e tag. X
 
 ## Consultare e verificare la versione
 
-Oggi la release disponibile è `v0.1.0`. Puoi usare `git switch --detach v0.1.0` e `python3 tools/validate_foundation.py`. I comandi per v0.2.0 seguenti diventano utilizzabili dopo pubblicazione e copertura del tuo accesso. Controlla che il commit coincida con quello comunicato nell’approvazione della release e conserva il riscontro.
+Per la versione approvata usa il tag `v0.2.0` e il commit indicato nelle [note ufficiali](https://github.com/geeksbro/Sdp/releases/tag/v0.2.0). Per riprodurre la Foundation usa `git switch --detach v0.1.0` e `python3 tools/validate_foundation.py`.
 
 ```sh
 gh release view v0.2.0 --repo geeksbro/Sdp
@@ -28,10 +28,11 @@ git fetch --tags origin
 git switch --detach v0.2.0
 git rev-parse 'v0.2.0^{commit}'
 git status --short
+git fsck --full --no-reflogs
 python3 tools/validate_v020.py --require-git --json
 ```
 
-Consulta gli esiti e il codice di uscita. Annota modello Mac, macOS, versione esatta di Python, commit e sezioni osservate. Per il pacchetto di revisione locale senza Git usa la [modalità archivio](VALIDAZIONE-v0.2.0-CANDIDATO.md), che indica le prove non esercitabili.
+Consulta gli esiti e il codice di uscita. Annota modello Mac, macOS, versione esatta di Python, commit e sezioni osservate. Per un archivio estratto senza Git usa la [modalità archivio](VALIDAZIONE-v0.2.0-CANDIDATO.md), che indica le prove non esercitabili.
 
 ## Adottarla in un prodotto
 
